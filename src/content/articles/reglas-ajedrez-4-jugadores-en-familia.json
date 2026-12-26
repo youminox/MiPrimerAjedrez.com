@@ -1,0 +1,170 @@
+{
+  "id": 112,
+  "slug": "reglas-ajedrez-4-jugadores-en-familia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-ninos-tematicos",
+  "title": "Cómo se Juega al Ajedrez para 4 Jugadores (Equipos y Todos contra Todos)",
+  "metaDescription": "Reglas básicas del tablero en cruz, orden de turnos horario, eliminación de reyes y consejos para partidas familiares divertidas.",
+  "primaryKeyword": "como se juega ajedrez de 4 jugadores reglas",
+  "secondaryKeywords": [
+    "como se juega ajedrez de 4 jugadores reglas paso a paso",
+    "como se juega ajedrez de 4 jugadores reglas ejemplos",
+    "como se juega ajedrez de 4 jugadores reglas principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como se juega ajedrez de 4 jugadores reglas con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Four Player Chess Set",
+    "Cayro Madera Deluxe"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Tablero en Cruz (160 Casillas)",
+    "kingHeightOrStandard": "4 Ejércitos (Rojo, Azul, Amarillo, Verde)",
+    "levelOrAudience": "Familias, Grupos y Clubes",
+    "techOrMaterial": "Equipos 2v2 o Todos contra Todos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ajedrez para 4 jugadores se juega en un tablero en forma de cruz de 160 casillas (un cuadrado de 8x8 central ampliado con 4 alas de 3x8) donde cada jugador controla un ejército de color distinto. Los turnos avanzan en sentido horario y puedes jugar en modo 'Todos contra Todos' (por puntos o eliminación) o en modo 'Equipos 2 contra 2' (jugadores enfrentados son aliados).",
+  "verdictBullets": [
+    "Cada jugador mueve sus piezas con las reglas tradicionales del ajedrez, adaptando la coronación de peones al centro.",
+    "Los turnos siguen siempre el sentido de las agujas del reloj: Rojo → Azul → Amarillo → Verde.",
+    "En modo Equipos (2v2), los jugadores sentados frente a frente son compañeros y no pueden capturarse entre sí.",
+    "En modo Todos contra Todos, el último jugador en pie gana (o quien sume más puntos por capturas y jaques mate)."
+  ],
+  "comparisonTable": {
+    "caption": "Comparativa de los dos modos principales del ajedrez para 4 jugadores",
+    "headers": [
+      "Aspecto",
+      "Modo Equipos (2 contra 2)",
+      "Modo Todos contra Todos (FFA)"
+    ],
+    "rows": [
+      [
+        "Alianzas",
+        "Fijas: jugadores opuestos son pareja",
+        "Ninguna (diplomacia informal o libre)"
+      ],
+      [
+        "Cómo se gana",
+        "Dando jaque mate a cualquiera de los dos rivales (o a ambos según regla)",
+        "Por eliminación del último rey o puntuación total"
+      ],
+      [
+        "Capturas entre aliados",
+        "Prohibidas (las piezas amigas bloquean el paso)",
+        "Todos los demás colores son enemigos"
+      ],
+      [
+        "Ideal para",
+        "Tardes familiares equilibradas y padres con hijos",
+        "Partidas caóticas y divertidas entre amigos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tablero de Ajedrez para 4 Jugadores (Four Player Chess Set)",
+      "badge": "Especial Grupos",
+      "bestFor": "Familias y grupos de amigos que quieren jugar todos juntos a la vez",
+      "sizeOrFormat": "Tablero en cruz ~50 x 50 cm con 4 juegos de 16 piezas",
+      "materialOrTech": "Vinilo enrollable o cartón grueso con piezas de 4 colores",
+      "levelOrStandard": "Recreativo Familiar",
+      "priceRange": "28 - 45 €/$",
+      "keySpecs": [
+        "160 casillas reglamentarias de ajedrez a 4 bandas",
+        "4 ejércitos diferenciados por colores vivos",
+        "Fácil de guardar enrollado o plegado"
+      ],
+      "pros": [
+        "Permite que cuatro personas jueguen simultáneamente sin que nadie mire desde fuera",
+        "Muy divertido para campamentos, clubes juveniles y sobremesas",
+        "Las piezas suelen ser compatibles con formatos Staunton medianos"
+      ],
+      "cons": [
+        "Las partidas todos contra todos pueden alargarse si se juega a eliminación pura",
+        "Requiere una mesa cuadrada amplia para que los 4 jugadores estén cómodos"
+      ],
+      "analysis": "Contar con un tablero específico de 160 casillas en cruz evita improvisaciones con tableros normales y permite disfrutar de inmediato tanto de partidas por parejas (padres e hijos mezclados en dos equipos) como de torneos rápidos por puntos. Los modelos enrollables de vinilo con 4 juegos de piezas de colores ofrecen la mejor durabilidad para tardes en familia.",
+      "queryES": "ajedrez 4 jugadores tablero",
+      "queryUS": "4 player chess set board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-es-el-tablero-en-cruz",
+      "heading": "El tablero en cruz de 160 casillas y colocación inicial",
+      "level": 2,
+      "paragraphs": [
+        "El tablero para 4 jugadores parte de la cuadrícula clásica de 8x8 y añade cuatro alas de 3 filas por 8 columnas en cada lado, sumando 160 casillas en total (faltan las cuatro esquinas de 3x3). Cada jugador se sienta frente a una de las cuatro alas.",
+        "La colocación de las piezas sigue la misma lógica que en el ajedrez clásico, pero ojo con el rey y la dama: en la variante más extendida (estándar internacional de 4 jugadores), cada jugador coloca su dama en la casilla de su propio color o siguiendo la simetría rotacional del tablero para que las damas de jugadores opuestos queden enfrentadas en diagonal o columna según el lado."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Antes de empezar, acordad una única regla de colocación para los cuatro: 'la dama siempre a la izquierda del rey' o 'la dama en la casilla clara/oscura correspondiente'. Así nadie se confunde."
+      }
+    },
+    {
+      "id": "orden-de-turnos-y-jaque-real",
+      "heading": "Orden de turnos horario y cuándo se ejecuta el jaque mate",
+      "level": 2,
+      "paragraphs": [
+        "Los turnos avanzan siempre en el sentido de las agujas del reloj (por ejemplo: Rojo, Azul, Amarillo, Verde). Este detalle cambia una regla fundamental respecto al ajedrez normal: si Rojo da jaque mate al jugador Amarillo, la partida no termina en el acto para Amarillo si Azul (que juega antes que Amarillo) puede capturar la pieza atacante de Rojo o interponerse en el modo por equipos.",
+        "Por eso, en ajedrez de 4 jugadores se considera que un rey está verdaderamente en jaque mate cuando llega su propio turno y no tiene ningún movimiento legal para escapar del jaque."
+      ]
+    },
+    {
+      "id": "que-pasa-cuando-eliminan-a-un-jugador",
+      "heading": "Qué ocurre cuando un jugador recibe jaque mate",
+      "level": 2,
+      "paragraphs": [
+        "En el modo Todos contra Todos, cuando un jugador recibe mate al llegar su turno, queda eliminado de la partida. ¿Qué pasa con sus piezas? En la regla más limpia para jugar en familia, el rey eliminado se retira del tablero y todas sus piezas restantes se vuelven grises o 'muertas': permanecen quietas como obstáculos o pueden ser capturadas sin otorgar puntos.",
+        "Otra regla popular en casa permite que quien da el jaque mate sume un bonus de +20 puntos y siga jugando por la victoria total contra los dos supervivientes."
+      ],
+      "bullets": [
+        "Equipos 2v2: la forma más equilibrada y rápida para jugar en familia.",
+        "Coronación de peones: en modo familia, un peón suele coronar al llegar a la fila 8 (cruzando el centro) o al llegar al fondo opuesto según el reglamento elegido; acordadlo al inicio.",
+        "Si un jugador está en ahogado al llegar su turno, queda eliminado en modo puntos o recibe medio reparto según variante."
+      ]
+    },
+    {
+      "id": "consejos-para-partidas-familiares-divertidas",
+      "heading": "Consejos para que la partida familiar sea ágil y divertida",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas con niños o con familiares de distintos niveles, el modo 2 contra 2 mezclando un jugador más experimentado con un principiante en cada pareja es la fórmula perfecta. Además, permite comentar jugadas en voz alta sin revelar planes secretos si se juega de forma distendida.",
+        "Evita alianzas eternas '3 contra 1' en el modo libre porque frustran al jugador atacado; establecer un límite de tiempo por jugada (por ejemplo, 30 segundos) mantiene el ritmo vivo y evita que un turno tarde cinco minutos en dar la vuelta a la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde coronan los peones en el ajedrez de 4 jugadores?",
+      "answer": "En la regla estándar moderna (como la popularizada online), los peones coronan al alcanzar la 8ª fila desde su propia base (es decir, justo en la fila del centro del tablero opuesto), aunque en reglas clásicas familiares también puede acordarse que coronen al llegar al borde final de la cruz."
+    },
+    {
+      "question": "¿Pueden jugar 4 personas con un tablero normal de 8x8?",
+      "answer": "No con las reglas del tablero en cruz, porque faltan las alas laterales para situar los cuatro ejércitos. Para 4 jugadores en un tablero normal se juega 'Pasapiezas' (Bughouse), que usa dos tableros normales de 8x8 enfrentados por parejas."
+    },
+    {
+      "question": "¿Qué pasa si dos jugadores hacen un trato en modo Todos contra Todos?",
+      "answer": "En partidas amistosas familiares suele permitirse pactar treguas temporales para frenar al jugador que va ganando, aunque en torneos de 4 jugadores por puntos está prohibido pactar jugadas explícitas de antemano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juegos-ajedrez-para-ninos",
+    "story-time-chess-juego-analisis",
+    "lego-40719-ajedrez-tradicional-analisis",
+    "mejores-ajedreces-tematicos-coleccion",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

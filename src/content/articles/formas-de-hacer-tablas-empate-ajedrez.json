@@ -1,0 +1,190 @@
+{
+  "id": 149,
+  "slug": "formas-de-hacer-tablas-empate-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Las 6 Formas Oficiales de Hacer Tablas (Empate) en Ajedrez",
+  "metaDescription": "Rey ahogado, triple repetición de posición, regla de las 50 jugadas, material insuficiente, acuerdo mutuo y jaque continuo explicados con ejemplos.",
+  "primaryKeyword": "todas las formas de hacer tablas empate en ajedrez",
+  "secondaryKeywords": [
+    "todas las formas de hacer tablas empate en ajedrez paso a paso",
+    "todas las formas de hacer tablas empate en ajedrez ejemplos",
+    "todas las formas de hacer tablas empate en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver todas las formas de hacer tablas empate en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Aquamarine Games Magnético",
+    "DGT 2500"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglamento Oficial FIDE",
+    "kingHeightOrStandard": "6 Tipos de Empate (0,5 - 0,5)",
+    "levelOrAudience": "Todos los Niveles",
+    "techOrMaterial": "Reglas de Torneo y Online"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En ajedrez existen seis formas principales de terminar una partida en tablas (empate, sumando 0,5 puntos cada jugador): 1) Rey ahogado, 2) Triple repetición de la misma posición, 3) Regla de los 50 movimientos sin capturas ni avances de peón, 4) Insuficiencia de material para dar mate, 5) Mutuo acuerdo entre ambos jugadores y 6) Jaque continuo (que en la práctica desemboca en triple repetición o acuerdo).",
+  "verdictBullets": [
+    "El rey ahogado y el material insuficiente son tablas automáticas e inmediatas sin necesidad de reclamar.",
+    "La triple repetición exige que la posición sea idéntica tres veces (mismo turno y mismos derechos de enroque/captura al paso).",
+    "La regla de las 50 jugadas cuenta 50 movimientos completos de blancas y negras sin mover peones ni capturar piezas.",
+    "El acuerdo mutuo se ofrece después de hacer tu jugada y antes de pulsar el reloj."
+  ],
+  "comparisonTable": {
+    "caption": "Resumen oficial de las 6 formas de tablas según el reglamento FIDE",
+    "headers": [
+      "Tipo de Tablas",
+      "¿Es Automática?",
+      "Condición Exacta",
+      "Ejemplo Frecuente",
+      "Cómo se Aplica en Torneo"
+    ],
+    "rows": [
+      [
+        "1. Rey Ahogado",
+        "Sí (inmediata)",
+        "Sin jaque y sin jugadas legales",
+        "Rey solo en h8 con Dama rival en g6",
+        "Finaliza la partida al instante"
+      ],
+      [
+        "2. Triple Repetición",
+        "No (se reclama; automática a la 5ª)",
+        "Misma posición 3 veces con mismo turno",
+        "Baile de Caballos o jaque perpetuo",
+        "Se reclama al árbitro antes de mover"
+      ],
+      [
+        "3. Regla de 50 Jugadas",
+        "No (se reclama; automática a las 75)",
+        "50 jugadas seguidas sin captura ni peón",
+        "Final difícil de Torre y Alfil vs Torre",
+        "Contar en planilla y avisar al árbitro"
+      ],
+      [
+        "4. Material Insuficiente",
+        "Sí (inmediata)",
+        "Es imposible dar mate con jugadas legales",
+        "Rey vs Rey, Rey+Alfil vs Rey",
+        "Finaliza automáticamente (½-½)"
+      ],
+      [
+        "5. Mutuo Acuerdo",
+        "Por pacto",
+        "Ambos jugadores aceptan empatar",
+        "Final de Torres completamente igualado",
+        "Ofrecer tras mover y antes de dar al reloj"
+      ],
+      [
+        "6. Jaque Continuo",
+        "Vía repetición o acuerdo",
+        "Serie infinita de jaques inevitables",
+        "Dama sola dando jaques en g4-h4",
+        "Se repite 3 veces y se reclama"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquamarine Games Ajedrez Magnético Plegable",
+      "badge": "Práctico para Repasar Finales",
+      "bestFor": "Aficionados y familias que quieren practicar finales de tablas y reglas en casa o viaje",
+      "sizeOrFormat": "25 x 25 cm a 32 x 32 cm según modelo",
+      "materialOrTech": "Plástico resistente o madera ligera con imanes",
+      "levelOrStandard": "Iniciación y Recreativo",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "Piezas imantadas estables para montar posiciones de ahogado y repetición",
+        "Formato ligero fácil de llevar al parque o de viaje",
+        "Diseño Staunton claro y tradicional",
+        "Almacenaje interior práctico"
+      ],
+      "pros": [
+        "Precio económico para tener siempre un tablero a mano",
+        "Ideal para enseñar visualmente qué es material insuficiente o rey ahogado",
+        "Resistente a golpes cotidianos"
+      ],
+      "cons": [
+        "No es un tablero de tamaño oficial de club",
+        "Piezas ligeras orientadas a ocio"
+      ],
+      "analysis": "Comprender las seis reglas de tablas resulta mucho más sencillo cuando reproduces los ejemplos sobre un tablero físico. El set magnético de Aquamarine Games ofrece una solución económica y muy práctica para montar finales de Rey y Alfil contra Rey o demostrar cómo funciona un jaque continuo en el salón o de viaje, evitando que las piezas se muevan por accidente.",
+      "queryES": "Aquamarine Games ajedrez magnetico",
+      "queryUS": "magnetic folding travel chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rey-ahogado-y-material-insuficiente",
+      "heading": "1 y 2. Rey ahogado y material insuficiente (tablas automáticas)",
+      "level": 2,
+      "paragraphs": [
+        "El rey ahogado ocurre cuando el jugador al que le toca mover no está en jaque, pero todas sus piezas y peones están bloqueados y cualquier movimiento pondría a su Rey en jaque. Es un empate inmediato que suele salvar a quien va perdiendo por descuido del ganador.",
+        "El material insuficiente se produce cuando ninguno de los dos bandos tiene piezas suficientes para construir un jaque mate, aunque el rival colaborase activamente. Los casos oficiales son: Rey contra Rey, Rey y Alfil contra Rey, Rey y Caballo contra Rey, y Rey y Alfil contra Rey y Alfil cuando ambos alfiles corren por casillas del mismo color. Ojo: Rey y dos Caballos contra Rey NO es material insuficiente automático (aunque no se puede forzar el mate, sí es legalmente posible si el rival se encierra en una esquina)."
+      ],
+      "callout": {
+        "label": "Regla de Caída de Bandera",
+        "text": "Si se te acaba el tiempo en el reloj, pero tu rival no tiene material suficiente para darte mate de ninguna forma legal (por ejemplo, solo le queda un Caballo y a ti un Rey), la partida NO la pierdes: es tablas."
+      }
+    },
+    {
+      "id": "triple-repeticion-y-jaque-continuo",
+      "heading": "3 y 4. Triple repetición de posición y jaque continuo",
+      "level": 2,
+      "paragraphs": [
+        "La triple repetición establece que la partida es tablas si exactamente la misma posición aparece tres veces en el tablero (no hace falta que sea en jugadas consecutivas), con el mismo jugador al turno y las mismas posibilidades de enroque y captura al paso.",
+        "De aquí nace en la práctica el llamado jaque continuo (o jaque perpetuo): cuando un jugador con desventaja material logra dar jaques sin parar al Rey enemigo (por ejemplo, con una Dama alternando entre g4 y h4) sin que el Rey pueda escapar de la serie. Online suele reclamarse o activarse automáticamente a la tercera repetición; en torneo presencial debes detener el reloj y reclamar al árbitro antes de ejecutar la jugada que repite por tercera vez (o tras producirse)."
+      ]
+    },
+    {
+      "id": "regla-de-las-50-jugadas",
+      "heading": "5. La regla de las 50 jugadas (y las 75 automáticas)",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que un jugador alargue eternamente un final sin progreso, si transcurren 50 movimientos consecutivos de ambos bandos (50 jugadas blancas y 50 negras) sin que se haya capturado ninguna pieza ni movido ningún peón, cualquier jugador puede reclamar tablas.",
+        "Cada vez que se mueve un peón o se captura una pieza, el contador vuelve a cero. Si nadie reclama al llegar a 50 y la partida alcanza 75 jugadas seguidas sin capturas ni avances de peón, el árbitro (o la plataforma online) declara tablas de forma automática."
+      ]
+    },
+    {
+      "id": "tablas-por-mutuo-acuerdo",
+      "heading": "6. Tablas por mutuo acuerdo (protocolo correcto en torneo)",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier momento de la partida, dos jugadores pueden acordar el empate si consideran que ninguno puede progresar. Sin embargo, en torneos presenciales existe una etiqueta estricta: debes ofrecer tablas DESPUÉS de realizar tu jugada sobre el tablero y ANTES de pulsar el reloj del adversario.",
+        "Tu rival no tiene obligación de aceptar ni de responder al instante: puede pensar durante su propio tiempo y, si realiza una jugada en el tablero en lugar de aceptar, la oferta de tablas queda rechazada automáticamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si repito la misma jugada tres veces seguidas pero el derecho a enrocar cambió la primera vez, es triple repetición?",
+      "answer": "No. Para que cuente como triple repetición oficial, además de estar todas las piezas en las mismas casillas y tocarle mover al mismo bando, deben ser idénticos los derechos de enroque y de captura al paso."
+    },
+    {
+      "question": "¿Es tablas si quedan Rey y Caballo contra Rey y Caballo?",
+      "answer": "Aunque parezca imposible dar mate, legalmente SÍ existe una posición de mate (con ayuda del rival en una esquina), por lo que en torneo presencial no es material insuficiente automático hasta que se acuerden tablas o pasen 50 jugadas. En Chess.com y Lichess algunas configuraciones sí lo declaran tablas según reglas de la plataforma."
+    },
+    {
+      "question": "¿Puedo ofrecer tablas en cada jugada para distraer a mi oponente?",
+      "answer": "No. El reglamento FIDE prohíbe ofrecer tablas de forma repetitiva para molestar o desconcentrar al rival; el árbitro puede sancionarte por conducta antideportiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

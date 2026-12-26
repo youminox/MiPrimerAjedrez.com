@@ -1,0 +1,216 @@
+{
+  "id": 201,
+  "slug": "ataque-higado-frito-fried-liver-attack",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Ataque Hígado Frito (Fried Liver): Ejecución y Defensa Polerio/Traxler",
+  "metaDescription": "Paso a paso del sacrificio Cxf7 en la Defensa de los Dos Caballos y cómo las negras castigan 4.Cg5 con 5...Ca5 o el contraataque Traxler.",
+  "primaryKeyword": "ataque higado frito fried liver ajedrez",
+  "secondaryKeywords": [
+    "ataque higado frito fried liver ajedrez paso a paso",
+    "ataque higado frito fried liver ajedrez ejemplos",
+    "ataque higado frito fried liver ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver ataque higado frito fried liver ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Cómo Ganar a tu Papá al Ajedrez",
+    "1001 Ejercicios de Táctica"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "1.e4 e5 2.Cf3 Cc6 3.Ac4 Cf6 4.Cg5",
+    "kingHeightOrStandard": "Apertura Italiana / Dos Caballos",
+    "levelOrAudience": "800 - 1800 ELO",
+    "techOrMaterial": "Táctica y Sacrificio en f7"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1632,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ataque Hígado Frito (Fried Liver Attack) surge en la Defensa de los Dos Caballos tras 1.e4 e5 2.Cf3 Cc6 3.Ac4 Cf6 4.Cg5 d5 5.exd5 Cxd5?! 6.Cxf7!. Las blancas sacrifican un caballo en f7 para arrastrar al rey negro al centro con 6...Rxf7 7.Df3+ Re6 8.Cc3. La mejor forma de evitarlo con negras es jugar 5...Ca5 (Defensa Polerio) o el agudo Contraataque Traxler (4...Ac5).",
+  "verdictBullets": [
+    "La jugada crítica que permite el sacrificio blanco es el error 5...Cxd5?! en lugar de 5...Ca5.",
+    "Tras 6.Cxf7 Rxf7 7.Df3+ Re6 8.Cc3, el caballo de d5 queda clavado y bajo triple presión.",
+    "Con 5...Ca5 6.Ab5+ c6 7.dxc6 bxc6, las negras entregan un peón a cambio de iniciativa y desarrollo fluido.",
+    "El Contraataque Traxler (4...Ac5) ignora f7 para contraatacar f2 con 5.Cxf7 Axf2+!."
+  ],
+  "comparisonTable": {
+    "caption": "Respuestas principales de las negras frente a 4.Cg5 en la Defensa de los Dos Caballos",
+    "headers": [
+      "Variante",
+      "Jugada clave",
+      "Idea principal",
+      "Valoración teórica",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Hígado Frito aceptado",
+        "5...Cxd5?! 6.Cxf7",
+        "Captura el peón de d5 permitiendo el sacrificio en f7",
+        "Ventaja clara blanca (+1.5 aprox.)",
+        "Evitar con negras; buscar con blancas"
+      ],
+      [
+        "Defensa Polerio",
+        "5...Ca5 6.Ab5+ c6",
+        "Desvía el alfil de c4 y gana tiempos en el flanco de dama",
+        "Igualdad dinámica con compensación negra",
+        "Jugadores posicionales y de club"
+      ],
+      [
+        "Variante Fritz / Ulvestad",
+        "5...Cd4 / 5...b5",
+        "Complicaciones tácticas inmediatas sin ceder la iniciativa",
+        "Juego agudo, doble filo",
+        "Jugadores tácticos que buscan sorpresa"
+      ],
+      [
+        "Contraataque Traxler",
+        "4...Ac5 5.Cxf7 Axf2+",
+        "Sacrificio mutuo en f2 para cazar al rey blanco",
+        "Refutable con 5.Axf7+, letal si 5.Cxf7",
+        "Partidas rápidas y blitz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cómo Ganar a tu Papá al Ajedrez (Murray Chandler)",
+      "badge": "Referencia Táctica Juvenil",
+      "bestFor": "Principiantes y jóvenes (700-1300 ELO) que desean dominar patrones como el ataque doble en f7",
+      "sizeOrFormat": "Tapa blanda, 128 páginas con diagramas grandes",
+      "materialOrTech": "Libro didáctico ilustrado en español",
+      "levelOrStandard": "Iniciación a club escolar",
+      "priceRange": "15 - 20 €/$",
+      "keySpecs": [
+        "50 trucos y jaques mate explicados paso a paso",
+        "Incluye ejercicios prácticos al final de cada bloque",
+        "Notación algebraica sencilla y lenguaje claro"
+      ],
+      "pros": [
+        "Explica de forma visual la debilidad crónica de la casilla f7/f2",
+        "Ideal para estudiar en familia o con alumnos de primaria",
+        "Ejemplos cortos fáciles de recordar en partidas reales"
+      ],
+      "cons": [
+        "No profundiza en líneas teóricas de 15 jugadas",
+        "Se queda corto por encima de 1500 ELO"
+      ],
+      "analysis": "Murray Chandler dedica varios capítulos a los ataques prematuros sobre la casilla f7, la más vulnerable al inicio de la partida porque solo está defendida por el rey. Aunque el libro no es un tratado de aperturas sobre la Defensa de los Dos Caballos, sí enseña exactamente el tipo de clavadas, ataques dobles y desviaciones que dan vida al Ataque Hígado Frito y a las celadas similares en 1.e4 e5. Para un jugador que está memorizando 1.e4 e5 2.Cf3 Cc6 3.Ac4, interiorizar estos patrones tácticos evita caer en errores de cálculo habituales en partidas de diez minutos.",
+      "queryES": "como ganar a tu papa al ajedrez murray chandler",
+      "queryUS": "how to beat your dad at chess murray chandler"
+    },
+    {
+      "name": "1001 Ejercicios de Táctica (Franco / Nunn / Varios)",
+      "badge": "Entrenamiento de Cálculo",
+      "bestFor": "Jugadores de 1000 a 1800 ELO que quieren calcular variantes forzadas con precisión",
+      "sizeOrFormat": "Libro de ejercicios graduados por dificultad",
+      "materialOrTech": "Papel editorial con soluciones comentadas",
+      "levelOrStandard": "Club intermedio",
+      "priceRange": "18 - 25 €/$",
+      "keySpecs": [
+        "Más de mil posiciones clasificadas por motivo táctico",
+        "Incluye capítulos de ataque al rey en el centro y clavadas",
+        "Permite entrenar sin tablero o con piezas físicas"
+      ],
+      "pros": [
+        "Mejora directa en el cálculo de sacrificios como 6.Cxf7",
+        "Desarrolla el instinto para detectar reyes expuestos en e6",
+        "Excelente relación cantidad-calidad de entrenamiento"
+      ],
+      "cons": [
+        "Exige disciplina diaria y hoja de papel para anotar",
+        "Poca explicación verbal en ejercicios básicos"
+      ],
+      "analysis": "La diferencia entre ejecutar correctamente el Ataque Hígado Frito o quedarse con pieza de menos sin ataque radica en la capacidad de cálculo concreto. Un manual de mil ejercicios tácticos obliga al jugador a visualizar jugadas intermedias, clavadas sobre la columna d y jaques descubiertos. Practicar veinte minutos diarios de táctica pura transforma la apertura italiana en un terreno donde las blancas detectan al instante cuándo el rey negro en e6 está a un tiempo del mate.",
+      "queryES": "1001 ejercicios de tactica ajedrez libro",
+      "queryUS": "1001 chess exercises for beginners book"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-de-jugadas-y-logica",
+      "heading": "Orden de jugadas exacto y lógica detrás de 4.Cg5",
+      "level": 2,
+      "paragraphs": [
+        "El Ataque Hígado Frito (conocido históricamente como Fegatello en italiano) nace tras la secuencia 1.e4 e5 2.Cf3 Cc6 3.Ac4 Cf6 4.Cg5. A primera vista, mover el caballo dos veces en la apertura parece vulnerar los principios clásicos de desarrollo, pero las blancas explotan un defecto concreto de la posición negra: las piezas negras todavía no defienden la casilla f7.",
+        "Al situar el caballo en g5 junto al alfil en c4, las blancas amenazan capturar en f7 tanto con el caballo (atacando simultáneamente a la dama en d8 y a la torre en h8) como con el alfil (dando jaque y privando del enroque). Por este motivo, las negras están prácticamente obligadas a bloquear la diagonal c4-f7 mediante 4...d5, entregando temporalmente un peón central para cortar la acción del alfil blanco."
+      ],
+      "callout": {
+        "label": "Dato FIDE / Historia",
+        "text": "La primera partida registrada con el sacrificio 6.Cxf7 se atribuye a Giulio Cesare Polerio en Roma alrededor de 1610. El nombre 'Fegatello' alude a un plato tradicional italiano de hígado frito, en referencia a lo 'cocinado' que queda el rey negro."
+      }
+    },
+    {
+      "id": "ejecucion-del-sacrificio-6-cxf7",
+      "heading": "Cómo ejecutan las blancas el sacrificio 6.Cxf7!",
+      "level": 2,
+      "paragraphs": [
+        "Después de 4...d5 5.exd5, la respuesta natural de un aficionado suele ser recapturar el peón con 5...Cxd5?!, confiando en que el caballo centralizado está bien defendido por la dama en d8. Sin embargo, esa captura habilita inmediatamente 6.Cxf7!. Si las negras no aceptan el regalo, perderán la torre de h8 o la dama; por tanto, 6...Rxf7 es forzosa.",
+        "A continuación llega el golpe clave: 7.Df3+!. La dama blanca da jaque y ataca por segunda vez al caballo de d5. Si el rey negro retrocede a g8 o e8, las blancas capturan en d5 con ventaja decisiva y ataque imparable. La única forma de sostener el caballo es 7...Re6, exponiendo al monarca en pleno centro del tablero, donde las blancas aumentan la presión con 8.Cc3."
+      ],
+      "bullets": [
+        "Tras 8.Cc3, las negras suelen responder 8...Cb4 (defendiendo d5 y amenazando Cxc2+) o 8...Cce7 (sosteniendo d5 con el otro caballo).",
+        "Contra 8...Cb4, la línea principal blanca es 9.De4 c6 10.a3 Ca6 11.d4, abriendo líneas centrales contra el rey varado en e6.",
+        "Contra 8...Cce7, las blancas golpean el centro con 9.d4! c6 10.Ag5, aprovechando la clavada total sobre la diagonal h4-d8 y la columna d.",
+        "También existe la alternativa 6.d4 (Ataque Lolli), igualmente peligrosa si las negras no conocen la defensa exacta."
+      ]
+    },
+    {
+      "id": "defensa-polerio-5-ca5",
+      "heading": "La refutación posicional: Defensa Polerio (5...Ca5)",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar por completo el Ataque Hígado Frito sin renunciar a 3...Cf6, la respuesta recomendada por la teoría moderna es 5...Ca5!. En lugar de recuperar el peón de inmediato, las negras atacan al alfil blanco de c4 y desmantelan la batería que apuntaba contra f7.",
+        "La continuación principal sigue con 6.Ab5+ c6 7.dxc6 bxc6 8.Ae2 h6 9.Cf3 e4 10.Ce5. En esta estructura, las negras tienen un peón menos, pero disfrutan de una pareja de alfiles muy activa, ventaja de espacio central con el peón en e4 y desarrollo rapidísimo de sus piezas menores. El caballo blanco de g5 ha tenido que perder varios tiempos para reubicarse, y las negras atacan con comodidad mediante ...Ad6, ...Dc7 y ...O-O."
+      ]
+    },
+    {
+      "id": "contraataque-traxler-4-ac5",
+      "heading": "El Contraataque Traxler (4...Ac5): locura táctica",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres responder al fuego con fuego en partidas rápidas, existe 4...Ac5!?, conocido como Contraataque Traxler o Variante Wilkes-Barre. Las negras dejan intencionadamente sin defensa la casilla f7 porque planean un sacrificio espejo en f2.",
+        "Si las blancas caen en la tentación y juegan 5.Cxf7?, las negras responden 5...Axf2+! 6.Rxf2 Cxe4+ 7.Rg1 Dh4, lanzando un ataque feroz sobre el rey blanco con la dama y el caballo. No obstante, las blancas disponen de una respuesta mucho más sobria y fuerte: 5.Axf7+! Re7 6.Ad5 (o 6.Ab3), conservando un peón de más sano y dejando al rey negro sin enroque sin ceder la iniciativa."
+      ]
+    },
+    {
+      "id": "errores-tipicos-principiantes",
+      "heading": "Tres errores habituales que debes evitar en ambos bandos",
+      "level": 2,
+      "paragraphs": [
+        "Con piezas blancas, el error más frecuente tras jugar 6.Cxf7 Rxf7 7.Df3+ Re6 8.Cc3 es precipitarse con jugadas de peón sin sentido o olvidar la amenaza negra ...Cb4 seguido de ...Cxc2+. Defender c2 a tiempo con 9.De4 o 9.Ab3 y atacar el centro con d4 resulta fundamental antes de permitir que el caballo negro salte.",
+        "Con piezas negras, intentar defender f7 con 4...Cxe4?? tras 4.Cg5 es un error grave por 5.Axf7+ Re7 6.d4, y si 5.Cxe4 d5 el blanco iguala o queda mejor, aunque 5.Axf7+ es la más incisiva. Asimismo, jugar 5...b5 (Variante Ulvestad) o 5...Cd4 (Variante Fritz) sin conocer la réplica 6.Af1 o 6.c3 suele acabar en desastre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Ataque Hígado Frito es bueno en torneos serios?",
+      "answer": "La jugada 4.Cg5 es completamente válida y ha sido empleada incluso en la élite para presionar a jugadores que no recuerdan la Defensa Polerio. Aunque 5...Ca5 ofrece buena compensación a las negras, la posición resultante sigue siendo compleja y exige precisión táctica en ambos bandos."
+    },
+    {
+      "question": "¿Qué hago si las negras juegan 3...Ac5 en vez de 3...Cf6?",
+      "answer": "Si las negras responden 3...Ac5, estás ante la Apertura Italiana clásica (Giuoco Piano) y no puedes jugar 4.Cg5 porque la dama negra en d8 vigila la casilla g5 tras la captura de un peón o simplemente 4...O-O defiende f7 con la torre."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Ataque Hígado Frito y el Ataque Lolli?",
+      "answer": "Ambos surgen tras 4.Cg5 d5 5.exd5 Cxd5?!. En el Hígado Frito las blancas sacrifican de inmediato con 6.Cxf7, mientras que en el Ataque Lolli juegan 6.d4 preparando el enroque rápido y manteniendo la clavada sobre el caballo de d5 antes de sacrificar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

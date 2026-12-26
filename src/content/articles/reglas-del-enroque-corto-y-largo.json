@@ -1,0 +1,211 @@
+{
+  "id": 34,
+  "slug": "reglas-del-enroque-corto-y-largo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Reglas del Enroque Corto y Largo: Los 5 Casos en los que NO es Legal",
+  "metaDescription": "Aprende exactamente cuándo puedes enrocar (O-O y O-O-O), por qué la Torre sí puede estar amenazada y por qué el Rey no puede cruzar jaque.",
+  "primaryKeyword": "reglas del enroque en ajedrez cuando no se puede",
+  "secondaryKeywords": [
+    "reglas del enroque en ajedrez cuando no se puede paso a paso",
+    "reglas del enroque en ajedrez cuando no se puede ejemplos",
+    "reglas del enroque en ajedrez cuando no se puede principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver reglas del enroque en ajedrez cuando no se puede con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Amerous 15 Pulgadas",
+    "Peradix ABS 25 cm"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "O-O (corto) / O-O-O (largo)",
+    "kingHeightOrStandard": "Reglamento Oficial FIDE",
+    "levelOrAudience": "Principiantes y Club",
+    "techOrMaterial": "Jugada Especial de Rey"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El enroque es la única jugada en la que mueves dos piezas a la vez (Rey y Torre): el Rey avanza dos casillas hacia la Torre y esta salta al otro lado del Rey. Es ilegal en cinco casos: si el Rey ya se movió antes, si esa Torre ya se movió, si hay piezas entre ambos, si el Rey está en jaque o si el Rey pasa o termina en una casilla amenazada.",
+  "verdictBullets": [
+    "En el enroque corto (O-O), el Rey va de e1 a g1 y la Torre de h1 a f1.",
+    "En el enroque largo (O-O-O), el Rey va de e1 a c1 y la Torre de a1 a d1.",
+    "SÍ puedes enrocar aunque la Torre esté atacada o pase por una casilla atacada (caso de b1 en O-O-O).",
+    "En torneo debes tocar primero el Rey y luego la Torre; si tocas la Torre primero se considera jugada de Torre."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias exactas entre enroque corto (O-O) y enroque largo (O-O-O)",
+    "headers": [
+      "Concepto",
+      "Enroque Corto (O-O)",
+      "Enroque Largo (O-O-O)",
+      "Observación Clave"
+    ],
+    "rows": [
+      [
+        "Casilla final del Rey (Blancas)",
+        "g1 (desde e1)",
+        "c1 (desde e1)",
+        "Siempre avanza exactamente 2 casillas"
+      ],
+      [
+        "Casilla final de la Torre (Blancas)",
+        "f1 (desde h1)",
+        "d1 (desde a1)",
+        "La Torre salta al otro lado del Rey"
+      ],
+      [
+        "Casillas que deben estar libres",
+        "f1 y g1",
+        "b1, c1 y d1",
+        "En b1 no puede haber pieza, pero sí puede estar atacada"
+      ],
+      [
+        "Casillas que NO pueden estar atacadas",
+        "e1, f1 y g1",
+        "e1, d1 y c1",
+        "Solo se evalúa el recorrido del Rey"
+      ],
+      [
+        "Uso estratégico habitual",
+        "Más rápido y seguro",
+        "Activa rápido la Torre en columna d",
+        "Enroques opuestos generan ataques feroces"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amerous Ajedrez Magnético de Madera 15 Pulgadas (38 cm)",
+      "badge": "Ideal para Practicar en Casa",
+      "bestFor": "Familias y aficionados que practican aperturas y reglas especiales en un tablero cómodo",
+      "sizeOrFormat": "Tablero plegable de 38 x 38 cm con imanes ocultos y 2 damas extra",
+      "materialOrTech": "Madera magnética con ranuras interiores de espuma",
+      "levelOrStandard": "Principiantes y jugadores viajeros",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Imanes integrados suaves para que el Rey y la Torre no resbalen al enrocar",
+        "Tamaño generoso de 38 cm muy cómodo frente a tableros mini",
+        "Incluye dos damas adicionales para coronaciones",
+        "Cierre metálico robusto y almacenamiento acolchado"
+      ],
+      "pros": [
+        "Mantiene las piezas estables si mueves el tablero de la mesa al sofá",
+        "Escaques suficientemente amplios para manos adultas",
+        "Acabado de madera agradable sin aspecto de juguete"
+      ],
+      "cons": [
+        "No incluye coordenadas impresas en los bordes",
+        "Fuerza magnética moderada: sujeta bien en plano, no boca abajo"
+      ],
+      "analysis": "El Amerous de 15 pulgadas es un tablero magnífico para practicar los fundamentos del juego como el enroque corto y largo sin la incomodidad de los tableros diminutos de bolsillo. Gracias a sus imanes discretos, al mover el Rey dos casillas y saltar la Torre por encima las piezas quedan firmemente asentadas en `g1` y `f1`. Sus 38 centímetros permiten visualizar con claridad toda la diagonal `a2-g8` o `h2-b8` para comprobar rápidamente si un alfil rival impide el enroque.",
+      "queryES": "amerous ajedrez magnetico madera 15 pulgadas",
+      "queryUS": "amerous magnetic wooden chess set 15 inch"
+    },
+    {
+      "name": "Peradix Ajedrez Magnético Plegable ABS 25 cm",
+      "badge": "Portátil Económico",
+      "bestFor": "Niños y viajes en tren o avión con presupuesto ajustado",
+      "sizeOrFormat": "Tablero compacto de 25 x 25 cm con piezas magnéticas de plástico",
+      "materialOrTech": "Plástico ABS resistente con base imantada",
+      "levelOrStandard": "Viaje e iniciación",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Peso ligero ideal para mochila escolar o maleta",
+        "Imanes firmes que evitan perder la posición con baches",
+        "Superficie lavable resistente a golpes",
+        "Precio muy accesible para primer tablero de viaje"
+      ],
+      "pros": [
+        "Cabe en cualquier mochila y aguanta trato infantil sin romperse",
+        "Buena sujeción magnética para jugar en trayectos",
+        "Precio imbatible para practicar reglas básicas en cualquier parte"
+      ],
+      "cons": [
+        "Escaques pequeños para partidas largas entre adultos",
+        "Tacto plástico ligero frente a la madera"
+      ],
+      "analysis": "Si necesitas un segundo tablero económico para llevar de excursión o repasar aperturas en vacaciones, el Peradix de 25 cm cumple su función con solvencia. Sus imanes evitan que un movimiento brusco descoloque las piezas en medio de una partida.",
+      "queryES": "peradix ajedrez magnetico 25 cm",
+      "queryUS": "peradix magnetic chess set 10 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "los-5-casos-donde-no-es-legal-enrocar",
+      "heading": "Los 5 casos exactos en los que NO puedes enrocar",
+      "level": 2,
+      "paragraphs": [
+        "El enroque combina defensa y desarrollo en un solo turno: esconde al Rey detrás de un muro de peones y saca la Torre hacia el centro. Sin embargo, para que sea legal deben cumplirse cinco condiciones estrictas sin excepción.",
+        "Si alguna falla en ese turno, el enroque está prohibido. Ten en cuenta que algunas prohibiciones son permanentes (como haber movido el Rey) y otras son temporales (como estar en jaque en ese momento)."
+      ],
+      "bullets": [
+        "1. El Rey ya se ha movido antes en la partida (aunque haya regresado a e1 o e8): pierdes el derecho para siempre.",
+        "2. La Torre con la que quieres enrocar ya se ha movido antes: solo pierdes el derecho por ese lado, aún puedes enrocar hacia la otra Torre.",
+        "3. Hay alguna pieza propia o rival en el camino entre el Rey y la Torre (impedimento temporal).",
+        "4. El Rey está actualmente en jaque: nunca puedes usar el enroque para escapar de un jaque.",
+        "5. El Rey pasa por una casilla atacada o aterriza en una casilla atacada por una pieza enemiga."
+      ]
+    },
+    {
+      "id": "mito-comun-sobre-la-torre-amenazada",
+      "heading": "El mito más frecuente: ¿puedo enrocar si mi Torre está amenazada?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados —incluso jugadores de club— creen erróneamente que si un alfil rival apunta a la Torre en `h1` o a la casilla `b1` en el enroque largo, no se puede enrocar. Es falso.",
+        "Las reglas de la FIDE solo protegen las casillas que pisa o cruza el Rey (`e1-f1-g1` en corto; `e1-d1-c1` en largo). La Torre SÍ puede estar amenazada antes de enrocar, y en el enroque largo (`O-O-O`) la Torre puede pasar perfectamente por `b1` aunque un alfil negro esté atacando `b1` desde `g6`."
+      ],
+      "callout": {
+        "label": "Regla de Torneo FIDE",
+        "text": "El enroque es considerado una jugada de Rey. Si tocas primero la Torre y luego el Rey en un torneo oficial, el árbitro te obligará a mover solo la Torre."
+      }
+    },
+    {
+      "id": "como-ejecutar-enroque-sin-errores",
+      "heading": "Cómo hacer el enroque correctamente en tablero real y digital",
+      "level": 2,
+      "paragraphs": [
+        "En un tablero físico, acostúmbrate siempre a coger primero el Rey con una sola mano, desplazarlo dos casillas (`e1` a `g1` o `c1`) y luego pasar la Torre por encima con esa misma mano. Nunca uses las dos manos a la vez en torneos oficiales, pues es infracción reglamentaria.",
+        "En plataformas digitales como Lichess o Chess.com, basta arrastrar el Rey dos casillas hacia la Torre (o arrastrar el Rey directamente encima de la Torre)."
+      ]
+    },
+    {
+      "id": "cuando-elegir-enroque-corto-o-largo",
+      "heading": "Estrategia básica: cuándo elegir enroque corto y cuándo largo",
+      "level": 2,
+      "paragraphs": [
+        "En el 85 % de las partidas conviene el enroque corto (`O-O`), porque es más rápido (solo requiere sacar un caballo y un alfil) y deja al Rey defendiendo los tres peones de `f2`, `g2` y `h2`.",
+        "El enroque largo (`O-O-O`) coloca la Torre directamente en la columna central `d1` y suele emplearse cuando ambos jugadores enrocan en lados opuestos para lanzar ataques mutuos de peones contra el Rey rival."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si me dieron jaque antes pero me cubrí o capturé sin mover el Rey, puedo enrocar después?",
+      "answer": "Sí. Haber recibido jaque en el pasado no anula tu derecho a enrocar. Solo pierdes el enroque si moviste el Rey (para escapar del jaque, por ejemplo) o si estás en jaque en el instante exacto en que intentas enrocar."
+    },
+    {
+      "question": "¿Puedo enrocar si la casilla b1 (o b8) está atacada por un alfil rival?",
+      "answer": "Sí. En el enroque largo (O-O-O), el Rey solo pasa por d1 y termina en c1. La casilla b1 la atraviesa únicamente la Torre, por lo que es totalmente legal enrocar largo aunque b1 esté bajo ataque."
+    },
+    {
+      "question": "¿Cómo se anota el enroque en notación algebraica?",
+      "answer": "El enroque corto (hacia el flanco de rey) se escribe O-O y el enroque largo (hacia el flanco de dama) se escribe O-O-O, usando letras 'O' mayúsculas separadas por guiones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

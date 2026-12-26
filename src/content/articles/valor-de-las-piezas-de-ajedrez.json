@@ -1,0 +1,207 @@
+{
+  "id": 60,
+  "slug": "valor-de-las-piezas-de-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-de-madera",
+  "title": "Valor de las Piezas de Ajedrez: Escala Clásica y Valor Dinámico",
+  "metaDescription": "Por qué el Peón vale 1, Caballo y Alfil 3, Torre 5 y Dama 9 — y en qué posiciones exactas un Alfil vale 3.5 o una Torre atrapada vale menos.",
+  "primaryKeyword": "valor de las piezas de ajedrez",
+  "secondaryKeywords": [
+    "valor de las piezas de ajedrez paso a paso",
+    "valor de las piezas de ajedrez ejemplos",
+    "valor de las piezas de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver valor de las piezas de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Wegiel Consul 48 cm",
+    "Fundamentos del Ajedrez Capablanca"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Escala 1 - 3 - 3 - 5 - 9",
+    "kingHeightOrStandard": "Principio de Intercambio",
+    "levelOrAudience": "Principiantes a Club Intermedio",
+    "techOrMaterial": "Valor Absoluto vs Relativo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1266,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la escala clásica del ajedrez, el Peón vale 1 punto, el Caballo y el Alfil valen 3 puntos cada uno, la Torre vale 5 puntos y la Dama vale 9 puntos, mientras que el Rey tiene valor infinito porque su caída termina la partida. Sin embargo, estos valores son solo orientativos: en posiciones reales, un Alfil activo en una diagonal abierta o la pareja de alfiles suelen valer 3.5 puntos, y una Torre encerrada detrás de sus propios peones puede valer menos que un Caballo bien centralizado.",
+  "verdictBullets": [
+    "Escala básica de referencia: Peón = 1, Caballo = 3, Alfil = 3, Torre = 5, Dama = 9.",
+    "La pareja de alfiles suele otorgar medio punto extra de ventaja en posiciones abiertas.",
+    "Dos piezas menores (Alfil + Caballo = 6 puntos) suelen superar a una Torre y un Peón (5 + 1 = 6) en el medio juego.",
+    "El valor real de cualquier pieza depende siempre de su movilidad, actividad y seguridad."
+  ],
+  "comparisonTable": {
+    "caption": "Valor clásico y equivalencias prácticas de intercambio en partida",
+    "headers": [
+      "Pieza",
+      "Valor Clásico",
+      "Valor Dinámico Real",
+      "Equivalencia Habitual",
+      "Cuándo Aumenta su Valor"
+    ],
+    "rows": [
+      [
+        "Peón",
+        "1 punto",
+        "0.5 a 3+ puntos (si está pasado)",
+        "Unidad base",
+        "Al convertirse en peón pasado cerca de la coronación"
+      ],
+      [
+        "Caballo",
+        "3 puntos",
+        "2.5 a 4 puntos",
+        "3 peones",
+        "En posiciones cerradas y puestos avanzados centrales (d5/e5)"
+      ],
+      [
+        "Alfil",
+        "3 puntos",
+        "2.5 a 4 puntos",
+        "3 peones / 1 Caballo",
+        "En posiciones abiertas con ambos flancos activos (pareja de alfiles)"
+      ],
+      [
+        "Torre",
+        "5 puntos",
+        "4 a 6 puntos",
+        "1 pieza menor + 2 peones",
+        "En columnas abiertas y en la séptima fila enemiga"
+      ],
+      [
+        "Dama",
+        "9 puntos",
+        "8.5 a 10 puntos",
+        "2 Torres (10) o 3 piezas menores (9)",
+        "Cuando el rey rival está expuesto sin defensores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wegiel Consul 48 cm",
+      "badge": "Tablero de Estudio en Madera",
+      "bestFor": "Practicar cálculos de intercambios y finales sobre un tablero de madera legible",
+      "sizeOrFormat": "48 x 48 cm (escaque 50 mm, Rey 85 mm)",
+      "materialOrTech": "Madera europea de haya y abedul plegable",
+      "levelOrStandard": "Hogar y estudio clásico",
+      "priceRange": "85 - 115 €/$",
+      "keySpecs": [
+        "Coordenadas nítidas grabadas en el marco para seguir libros de estrategia",
+        "Piezas talladas con proporciones Staunton fáciles de distinguir de un vistazo",
+        "Interior forrado para guardar las 32 figuras ordenadas"
+      ],
+      "pros": [
+        "Contraste cálido ideal para largas sesiones de estudio sin fatiga visual",
+        "Tamaño equilibrado para escritorios domésticos",
+        "Excelente durabilidad de bisagras y barniz"
+      ],
+      "cons": [
+        "Piezas sin peso extra de plomo en comparación con juegos de torneo pesados",
+        "La bisagra central requiere superficie plana para asentar bien"
+      ],
+      "analysis": "Comprender el valor dinámico de las piezas requiere analizar posiciones reales con calma sobre un tablero físico. El Wegiel Consul de 48 cm ofrece el tamaño intermedio perfecto para reproducir partidas comentadas de libros clásicos sin ocupar toda la mesa del comedor. Su marco con coordenadas claras facilita montar ejercicios de intercambio —por ejemplo, comprobar si compensa entregar una torre por un alfil y un peón— con total comodidad visual.",
+      "queryES": "Wegiel Consul ajedrez madera 48 cm",
+      "queryUS": "Wegiel Consul wooden chess set 48 cm"
+    },
+    {
+      "name": "Fundamentos del Ajedrez Capablanca",
+      "badge": "Biblia del Valor de las Piezas",
+      "bestFor": "Jugadores que quieren entender la coordinación entre piezas y el valor en el final",
+      "sizeOrFormat": "Libro clásico en tapa blanda (notación algebraica)",
+      "materialOrTech": "Manual teórico de José Raúl Capablanca",
+      "levelOrStandard": "Principiante a Club (800 - 1900 ELO)",
+      "priceRange": "14 - 22 €/$",
+      "keySpecs": [
+        "Explica con claridad meridiana el valor relativo de alfiles, caballos y torres",
+        "Dedica capítulos clave a cuándo cambiar damas y cuándo conservar la pareja de alfiles",
+        "Escrito originalmente para jugadores en formación por un Campeón del Mundo"
+      ],
+      "pros": [
+        "Claridad conceptual insuperable sin variantes innecesariamente largas",
+        "Enseña el verdadero valor de las piezas en el final de la partida",
+        "Lectura amena y atemporal"
+      ],
+      "cons": [
+        "Asegúrate de elegir la edición moderna en notación algebraica",
+        "No incluye repertorio de aperturas modernas"
+      ],
+      "analysis": "José Raúl Capablanca fue quizá el maestro que mejor comprendió el valor relativo de las piezas en la historia del ajedrez. En 'Fundamentos del Ajedrez', explica por qué un alfil y dos peones no siempre compensan una torre en el final, pero cómo en cambio una dama suele coordinar mejor con un caballo que con un alfil. Es la lectura directa para pasar de contar puntos mecánicamente a valorar la armonía del tablero.",
+      "queryES": "Fundamentos del Ajedrez Capablanca notacion algebraica",
+      "queryUS": "Chess Fundamentals Capablanca algebraic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tienen-esos-puntos",
+      "heading": "Por qué cada pieza tiene ese valor matemático en la escala clásica",
+      "level": 2,
+      "paragraphs": [
+        "La escala 1-3-3-5-9 refleja la cantidad de casillas que domina cada pieza en un tablero vacío y su capacidad para atacar objetivos a distancia. Un caballo en el centro controla hasta 8 casillas, mientras que un alfil central controla 13, pero solo en un color; por eso ambos rondan los 3 puntos.",
+        "La torre controla 14 casillas desde cualquier punto del tablero sin importar el color, lo que justifica sus 5 puntos. La dama combina el alcance de torre y alfil (hasta 27 casillas), justificando su valor de 9 puntos."
+      ]
+    },
+    {
+      "id": "cuando-cambia-el-valor-alfil-vs-caballo",
+      "heading": "Alfil frente a Caballo: cuándo uno vale 3.5 puntos y el otro 2.5",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos valgan 3 puntos en la tabla, rara vez valen exactamente lo mismo en una posición concreta. En posiciones abiertas con peones en ambos flancos —por ejemplo tras 1.e4 e5 2.Cf3 Cc6 3.Ab5 a6 4.Axc6 dxc6—, el alfil de largo alcance domina ambos lados del tablero a la vez y suele valer cerca de 3.5 puntos.",
+        "Por el contrario, en estructuras cerradas con cadenas de peones bloqueadas en el centro (típicas de la Defensa Francesa o la India de Rey), un caballo instalado en un puesto avanzado como d5 o e6 vale mucho más que un alfil encerrado detrás de sus propios peones."
+      ],
+      "callout": {
+        "label": "Dato Estratégico",
+        "text": "Si conservas tus dos alfiles frente a alfil y caballo (o dos caballos) en un tablero abierto, tienes la llamada 'pareja de alfiles', valorada por los Grandes Maestros en aproximadamente medio peón extra de ventaja."
+      }
+    },
+    {
+      "id": "intercambios-especiales-torres-dama",
+      "heading": "Intercambios especiales: dos torres contra dama y sacrificio de calidad",
+      "level": 2,
+      "paragraphs": [
+        "La suma aritmética dice que dos torres (5 + 5 = 10) valen un punto más que la dama (9). En la práctica, si tus dos torres están coordinadas y tu rey está seguro, suelen imponerse a la dama. Pero si tus peones están débiles y tu rey expuesto, la dama sola puede lanzar ataques dobles constantes y ganar.",
+        "Otro intercambio clave es la 'calidad': entregar una torre (5) a cambio de un alfil o un caballo (3). Aunque pierdes 2 puntos nominales, si ese sacrificio elimina al único defensor de tus casillas débiles o te da un peón pasado imparable, la jugada puede ser completamente ganadora."
+      ]
+    },
+    {
+      "id": "el-valor-oculto-del-rey-en-el-final",
+      "heading": "El rey en el final: de pieza escondida a atacante de 4 puntos",
+      "level": 2,
+      "paragraphs": [
+        "Durante la apertura y el medio juego, el rey debe permanecer escondido tras el enroque porque un solo jaque mate termina la partida. Sin embargo, cuando se cambian las damas y quedan pocas piezas, el rey sale de su refugio y se convierte en una pieza de combate muy fuerte: los entrenadores calculan su fuerza práctica en el final alrededor de 4 puntos, superior a un alfil o un caballo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Quién gana si tengo una Torre y mi rival tiene un Alfil y un Caballo?",
+      "answer": "En el medio juego, casi siempre es mejor tener Alfil y Caballo (6 puntos) frente a Torre y Peón (6 puntos) o frente a Torre sola (5 puntos), porque dos piezas coordinadas atacan más objetivos que una sola torre. Solo en finales muy abiertos con columnas libres la torre puede equilibrar."
+    },
+    {
+      "question": "¿En qué momento del juego vale más un Alfil que un Caballo?",
+      "answer": "El alfil brilla cuando quedan peones en ambos flancos del tablero (flanco de rey y flanco de dama) y las diagonales centrales están abiertas. El caballo, en cambio, suele ser superior cuando todos los peones están en un mismo lado o el centro está bloqueado."
+    },
+    {
+      "question": "¿Sirve la escala de puntos para saber si gano una partida por tiempo o material?",
+      "answer": "No. En el ajedrez oficial FIDE no gana quien suma más puntos al final de un tiempo determinado; la partida solo se gana por jaque mate, abandono del rival o caída de bandera (siempre que el rival tenga material suficiente para dar mate)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-madera",
+    "mejores-ajedreces-madera-wegiel",
+    "wegiel-ambassador-54-cm-analisis",
+    "house-of-staunton-grandmaster-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

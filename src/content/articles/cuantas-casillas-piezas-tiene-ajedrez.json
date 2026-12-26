@@ -1,0 +1,176 @@
+{
+  "id": 197,
+  "slug": "cuantas-casillas-piezas-tiene-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Cuántas Casillas, Filas, Columnas y Piezas Tiene un Tablero de Ajedrez",
+  "metaDescription": "Anatomía completa del tablero 8×8: centro amplio y restringido, flanco de rey, flanco de dama, diagonales largas y nomenclatura exacta.",
+  "primaryKeyword": "cuantas casillas y piezas tiene el ajedrez",
+  "secondaryKeywords": [
+    "cuantas casillas y piezas tiene el ajedrez paso a paso",
+    "cuantas casillas y piezas tiene el ajedrez ejemplos",
+    "cuantas casillas y piezas tiene el ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver cuantas casillas y piezas tiene el ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Amerous 15 Pulgadas",
+    "Cayro Madera Deluxe"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "64 Casillas (8×8) / 32 Piezas",
+    "kingHeightOrStandard": "Regla Casilla Blanca a la Derecha",
+    "levelOrAudience": "Principiantes y Escolares",
+    "techOrMaterial": "Anatomía y Coordenadas del Tablero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un tablero de ajedrez estándar tiene exactamente 64 casillas (escaques) dispuestas en una cuadrícula de 8 filas horizontales (numeradas del 1 al 8) y 8 columnas verticales (nombradas de la A a la H), alternando 32 casillas claras y 32 oscuras. Cada partida comienza con 32 piezas en total: 16 blancas y 16 negras, compuestas por 8 peones, 2 torres, 2 caballos, 2 alfiles, 1 dama y 1 rey por bando.",
+  "verdictBullets": [
+    "Colocación obligatoria del tablero: la esquina inferior derecha de cada jugador siempre debe ser una casilla clara (blanca).",
+    "El centro restringido lo forman e4, d4, e5 y d5; controlar estas cuatro casillas da mayor movilidad a todo tu ejército.",
+    "La dama siempre empieza en la casilla de su propio color: dama blanca en d1 (clara) y dama negra en d8 (oscura)."
+  ],
+  "comparisonTable": {
+    "caption": "Desglose completo de las 32 piezas iniciales y zonas estratégicas del tablero",
+    "headers": [
+      "Elemento / Zona",
+      "Cantidad Exacta",
+      "Ubicación / Coordenadas",
+      "Importancia en el Juego"
+    ],
+    "rows": [
+      [
+        "Casillas totales (escaques)",
+        "64 (32 claras + 32 oscuras)",
+        "Cuadrícula 8×8 (a1–h8)",
+        "a1 es siempre oscura; h1 es siempre clara"
+      ],
+      [
+        "Peones",
+        "16 (8 por bando)",
+        "Fila 2 (blancas) y Fila 7 (negras)",
+        "Forman el esqueleto posicional y pueden coronar"
+      ],
+      [
+        "Torres, Caballos y Alfiles",
+        "12 (4 de cada tipo)",
+        "a1/h1, b1/g1, c1/f1 (y fila 8)",
+        "Piezas mayores (torres) y menores (caballos/alfiles)"
+      ],
+      [
+        "Damas y Reyes",
+        "4 (1 dama + 1 rey por bando)",
+        "Dama en d1/d8; Rey en e1/e8",
+        "La dama es la más poderosa; el rey el objetivo del mate"
+      ],
+      [
+        "Centro Restringido y Amplio",
+        "4 casillas / 16 casillas",
+        "d4, e4, d5, e5 / anillo c3–f6",
+        "Zona neurálgica donde las piezas alcanzan máximo alcance"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amerous Ajedrez Magnético de Madera 15 Pulgadas (Con Coordenadas)",
+      "badge": "Ideal para Aprender en Casa",
+      "bestFor": "Principiantes y familias que quieren un tablero de madera claro con coordenadas visibles y damas extra",
+      "sizeOrFormat": "38 × 38 cm (plegable con ranuras individuales)",
+      "materialOrTech": "Madera magnética con base de fieltro",
+      "levelOrStandard": "Rey 76 mm (incluye 2 damas extra)",
+      "priceRange": "36 - 48 €/$",
+      "keySpecs": [
+        "Coordenadas de letras (A–H) y números (1–8) grabadas para localizar casillas al instante",
+        "Incluye 34 piezas en total (las 32 estándar más 2 damas adicionales para coronación)",
+        "Fijación magnética suave ideal para jugar sin que se muevan las figuras"
+      ],
+      "pros": [
+        "Facilita memorizar filas, columnas y notación algebraica desde el primer día.",
+        "Las 2 damas extra resuelven la coronación sin usar torres boca abajo."
+      ],
+      "cons": [
+        "Más compacto que un tablero de torneo de 50 cm."
+      ],
+      "analysis": "Cuando estás aprendiendo cuántas casillas tiene el tablero y cómo se llama cada una, practicar sobre un tablero físico con coordenadas claras marca una diferencia enorme frente a mirar solo una pantalla. El Amerous de 15 pulgadas ofrece un tamaño cómodo para casa o viajes e incluye dos damas extra (34 piezas en la caja) para cuando un peón alcanza la octava fila.",
+      "queryES": "amerous ajedrez magnetico madera 15 pulgadas",
+      "queryUS": "amerous magnetic wooden chess set 15 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filas-columnas-y-diagonales",
+      "heading": "Filas, columnas y diagonales: la geometría del tablero de 64 casillas",
+      "level": 2,
+      "paragraphs": [
+        "El tablero se divide en 8 filas horizontales (numeradas del 1 al 8 empezando desde el lado de las blancas) y 8 columnas verticales (identificadas con las letras de la 'a' a la 'h' de izquierda a derecha desde la perspectiva blanca). Cada intersección recibe un nombre único, como e4 o g7.",
+        "Además existen 26 diagonales de distinta longitud: las dos más famosas se llaman grandes diagonales (a1–h8 oscura y h1–a8 clara) y tienen 8 casillas cada una. Dominar estas diagonales largas con alfiles o dama es una de las bases del juego posicional."
+      ],
+      "bullets": [
+        "Flanco de Rey: columnas e, f, g y h (donde ocurre el enroque corto).",
+        "Flanco de Dama: columnas a, b, c y d (donde ocurre el enroque largo).",
+        "Centro restringido: d4, e4, d5 y e5; centro ampliado: el cuadrado interior de c3 a f6."
+      ],
+      "callout": {
+        "label": "Truco Infalible de Colocación",
+        "text": "Antes de colocar una sola pieza, comprueba siempre la esquina inferior derecha de tu lado: debe ser una casilla blanca/clara ('blanca a la derecha'). Si es oscura, gira el tablero 90 grados."
+      }
+    },
+    {
+      "id": "cuantas-piezas-hay-y-como-se-cuentan",
+      "heading": "Cuántas piezas tiene el ajedrez (y por qué algunos sets traen 34)",
+      "level": 2,
+      "paragraphs": [
+        "En una partida oficial intervienen 32 piezas al comienzo (16 blancas y 16 negras). Sin embargo, en la terminología ajedrecística se suele distinguir entre peones (8 por bando) y figuras o piezas propiamente dichas (torres, caballos, alfiles, dama y rey).",
+        "Si compras un ajedrez moderno de torneo o el Amerous de Amazon, es frecuente encontrar 34 piezas dentro de la caja. Esas 2 piezas adicionales son una dama blanca extra y una dama negra extra incluidas por si un peón llega al otro extremo del tablero y corona mientras la dama original sigue viva."
+      ]
+    },
+    {
+      "id": "curiosidad-cuantos-cuadrados-hay-en-total",
+      "heading": "Curiosidad matemática: ¿cuántos cuadrados existen en un tablero de ajedrez?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque hay 64 casillas individuales de 1×1, si alguien te plantea el clásico acertijo matemático de cuántos cuadrados se pueden formar sumando áreas de 2×2, 3×3 hasta el tablero entero de 8×8, la respuesta exacta es 204 cuadrados (8² + 7² + 6² + 5² + 4² + 3² + 2² + 1²)."
+      ]
+    },
+    {
+      "id": "valor-relativo-de-las-piezas",
+      "heading": "Valor orientativo de cada una de las piezas del tablero",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas comparten el objetivo de proteger al rey, cada pieza tiene un peso táctico distinto: el peón vale 1 punto, el caballo y el alfil valen 3 puntos, la torre 5 puntos y la dama 9 puntos. Conocer esta escala ayuda a decidir cuándo un cambio de piezas es favorable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas casillas blancas y negras tiene un tablero de ajedrez?",
+      "answer": "Un tablero estándar de 8×8 tiene exactamente 64 casillas en total: 32 casillas claras (blancas) y 32 casillas oscuras (negras o marrones), alternadas como un damero."
+    },
+    {
+      "question": "¿En qué casilla empiezan el rey y la dama?",
+      "answer": "La dama siempre empieza en la casilla de su propio color en la columna d: la dama blanca en d1 (casilla clara) y la dama negra en d8 (casilla oscura). Los reyes se colocan justo al lado, en e1 y e8."
+    },
+    {
+      "question": "¿Cuántos movimientos posibles hay en la primera jugada de ajedrez?",
+      "answer": "En la jugada 1, las blancas tienen exactamente 20 jugadas legales posibles: 16 movimientos de peón (cada uno de los 8 peones puede avanzar 1 o 2 casillas) más 4 saltos de caballo (Ca3, Cc3, Cf3 y Ch3)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

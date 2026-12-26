@@ -1,0 +1,195 @@
+{
+  "id": 70,
+  "slug": "regla-pieza-tocada-pieza-movida-fide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Regla de Pieza Tocada, Pieza Movida (y Cómo Decir 'Compongo')",
+  "metaDescription": "Normativa oficial FIDE sobre tocar una pieza propia o rival, cómo ajustar una pieza mal centrada diciendo 'compongo' y cómo pulsar el reloj correctamente.",
+  "primaryKeyword": "regla pieza tocada pieza movida ajedrez fide",
+  "secondaryKeywords": [
+    "regla pieza tocada pieza movida ajedrez fide paso a paso",
+    "regla pieza tocada pieza movida ajedrez fide ejemplos",
+    "regla pieza tocada pieza movida ajedrez fide principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver regla pieza tocada pieza movida ajedrez fide con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 2500",
+    "WE Games Ultimate Tournament Set"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Artículo 4 Leyes FIDE",
+    "kingHeightOrStandard": "Reglamento Oficial Torneos",
+    "levelOrAudience": "Jugadores de Club y Debutantes",
+    "techOrMaterial": "Pieza Tocada y Compongo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1212,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el Artículo 4 de las Leyes del Ajedrez de la FIDE, si durante tu turno tocas deliberadamente una o más piezas propias, estás obligado a mover la primera pieza tocada que tenga un movimiento legal; y si tocas una pieza del rival, debes capturarla si es legal hacerlo. Si únicamente deseas centrar una pieza mal colocada en su casilla sin moverla, debes anunciar en voz alta 'compongo' (o 'j’adoube') en tu propio turno antes de tocarla.",
+  "verdictBullets": [
+    "Tocar pieza propia = obligación de moverla (si tiene al menos una jugada legal posible).",
+    "Tocar pieza rival = obligación de capturarla (si alguna de tus piezas puede comerla legalmente).",
+    "Decir 'compongo' antes de tocar: único modo legal de ajustar una pieza torcida en tu propio turno.",
+    "La jugada se considera completada en cuanto sueltas la pieza sobre una casilla legal, aunque aún no hayas pulsado el reloj."
+  ],
+  "comparisonTable": {
+    "caption": "Casos reales de la regla de pieza tocada según el reglamento oficial FIDE",
+    "headers": [
+      "Situación en el Tablero",
+      "Obligación Según FIDE",
+      "Excepción Legal",
+      "Qué Hacer si Ocurre"
+    ],
+    "rows": [
+      [
+        "Tocas tu Caballo en c3",
+        "Debes mover ese Caballo",
+        "Si no tiene movimientos legales (ej. clavado al Rey)",
+        "Si es ilegal moverlo, eliges otra jugada libremente"
+      ],
+      [
+        "Tocas una Torre rival",
+        "Debes capturar esa Torre",
+        "Si ninguna pieza tuya puede capturarla legalmente",
+        "Si no puedes comerla, juegas cualquier otra cosa"
+      ],
+      [
+        "Tocas primero el Rey y luego la Torre",
+        "Se interpreta como intento de enroque",
+        "Si el enroque es ilegal, debes mover el Rey",
+        "Para enrocar, toca siempre primero el Rey"
+      ],
+      [
+        "Roce accidental con la manga o codo",
+        "No cuenta como pieza tocada",
+        "El árbitro distingue toque deliberado de accidente",
+        "Coloca la pieza en su sitio pidiendo disculpas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 2500",
+      "badge": "Reloj Oficial de Torneo",
+      "bestFor": "Practicar el protocolo oficial de mover y pulsar el reloj con la misma mano",
+      "sizeOrFormat": "19.8 x 11 x 5.9 cm",
+      "materialOrTech": "Plástico ABS + pantalla LCD FIDE",
+      "levelOrStandard": "Homologado FIDE",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "Palanca basculante oficial para practicar la pulsación con una sola mano",
+        "Botón de pausa accesible para detener el reloj si hay que llamar al árbitro",
+        "Cumple íntegramente las Leyes del Ajedrez FIDE"
+      ],
+      "pros": [
+        "Acostumbra al debutante a la secuencia legal: mover, soltar, pulsar con la misma mano",
+        "Muy estable sobre la mesa durante partidas rápidas",
+        "Pantalla clara sin distracciones"
+      ],
+      "cons": [
+        "No incluye tablero ni piezas",
+        "Requiere leer la guía rápida de opciones la primera vez"
+      ],
+      "analysis": "En el primer torneo presencial de un jugador, la regla de pieza tocada y el uso correcto del reloj van de la mano. Muchos principiantes mueven el peón con la mano derecha y pulsan el DGT 2500 con la izquierda, algo que está prohibido por el reglamento FIDE. Practicar en casa con un reloj oficial de palanca te ayuda a automatizar el gesto limpio: pensar con las manos quietas, mover, soltar la pieza y pulsar el reloj con la misma mano.",
+      "queryES": "DGT 2500 reloj ajedrez oficial",
+      "queryUS": "DGT 2500 official FIDE chess clock"
+    },
+    {
+      "name": "WE Games Ultimate Tournament Set",
+      "badge": "Set Completo de Club",
+      "bestFor": "Clubes y jugadores que quieren practicar partidas oficiales con piezas plomadas estables",
+      "sizeOrFormat": "Tablero 51 x 51 cm + piezas Staunton plomadas (Rey 95 mm)",
+      "materialOrTech": "Tablero de vinilo/silicona + piezas plásticas triple peso",
+      "levelOrStandard": "Torneo estándar",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Piezas con peso extra que no se vuelcan al rozarlas con la mano",
+        "Espacio amplio en escaques de 57 mm para evitar toques accidentales",
+        "Incluye bolsa de transporte"
+      ],
+      "pros": [
+        "El mayor tamaño de casilla reduce los roces accidentales de piezas vecinas",
+        "Base ancha fieltrada que da firmeza al posar la pieza",
+        "Todo listo para simular partidas de torneo en casa"
+      ],
+      "cons": [
+        "No incluye reloj digital en el paquete básico",
+        "Más pesado que un set escolar sin plomo"
+      ],
+      "analysis": "Curiosamente, muchos conflictos por 'pieza tocada' en clubes ocurren por jugar en tableros demasiado pequeños con piezas huecas ligeras: al ir a coger el caballo, el dedo roza el alfil vecino y lo tira. Un set de torneo con escaques de 55-57 mm y piezas plomadas de base ancha como el de WE Games minimiza estos accidentes y acostumbra la mano a la geometría real de competición.",
+      "queryES": "set ajedrez torneo piezas plomadas Staunton",
+      "queryUS": "WE Games ultimate tournament chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tocar-pieza-propia-y-rival",
+      "heading": "Qué ocurre exactamente cuando tocas una pieza propia o del rival",
+      "level": 2,
+      "paragraphs": [
+        "La regla de pieza tocada tiene un propósito claro: evitar que los jugadores prueben visualmente jugadas moviendo piezas en el aire como si estuvieran en un borrador. Si en tu turno tocas deliberadamente tu Dama, debes mover la Dama si tiene al menos una casilla legal disponible. No importa si acabas de descubrir que perderás la partida al moverla.",
+        "De igual modo, si tocas una pieza del adversario con la intención de capturarla (o incluso por descuido deliberado al señalarla con el dedo), estás obligado a comértela si tienes alguna captura legal sobre ella. Solo quedas libre de esta obligación si la pieza tocada no tiene ningún movimiento o captura legal posible."
+      ]
+    },
+    {
+      "id": "como-usar-compongo-correctamente",
+      "heading": "Cómo usar 'compongo' o 'j’adoube' sin cometer infracciones",
+      "level": 2,
+      "paragraphs": [
+        "Si un caballo o un peón está mal centrado entre dos casillas y te molesta visualmente, puedes acomodarlo, pero cumpliendo dos condiciones estrictas: primero, debe ser tu turno de juego (nunca ajustes piezas mientras corre el reloj de tu rival); segundo, debes decir claramente 'compongo' (en español) o 'j’adoube' (expresión francesa internacional) antes de tocar la pieza.",
+        "Si ajustas una pieza en silencio y tu oponente reclama pieza tocada ante el árbitro, el árbitro te obligará a mover esa pieza."
+      ],
+      "callout": {
+        "label": "Dato FIDE Importante",
+        "text": "Para hacer el enroque legalmente, toca siempre primero el Rey y luego la Torre. Si tocas primero la Torre y luego el Rey, el reglamento considera que estás obligado a mover únicamente la Torre y pierdes el derecho a enrocar en ese turno."
+      }
+    },
+    {
+      "id": "cuando-se-completa-la-jugada",
+      "heading": "Cuándo ya no puedes cambiar de casilla: el momento de soltar la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Mientras mantengas la mano agarrando tu pieza sin haberla soltado sobre ninguna casilla, todavía puedes cambiar el destino de esa misma pieza (por ejemplo, ibas a poner el Alfil en c4, ves que te lo comen, y sin soltarlo lo llevas a b3).",
+        "Sin embargo, en el instante en que tus dedos sueltan la pieza sobre una casilla legal (como c4), el movimiento queda completado de forma irreversible. Aunque todavía no hayas pulsado el reloj, ya no puedes recogerla para ponerla en b3."
+      ]
+    },
+    {
+      "id": "tocar-el-reloj-regla-misma-mano",
+      "heading": "La regla de la misma mano al pulsar el reloj",
+      "level": 2,
+      "paragraphs": [
+        "El Artículo 6 de la FIDE establece que el jugador debe pulsar el reloj con la misma mano con la que realizó su jugada. Además, en el enroque (donde mueves dos piezas: rey y torre) y en la coronación, también debes usar una sola mano para ejecutar toda la maniobra y pulsar la palanca. Si pulsas el reloj con la otra mano, el árbitro puede sancionarte con una advertencia o tiempo extra para tu rival."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si toco una pieza sin querer con el codo o la manga al alcanzar otra?",
+      "answer": "Un roce involuntario con la manga, el brazo o al recoger una pieza caída no activa la regla de pieza tocada. El reglamento FIDE especifica que la regla aplica únicamente al tocar una pieza deliberadamente con la mano."
+    },
+    {
+      "question": "¿Hasta qué momento puedo reclamar que mi rival tocó una pieza y no la movió?",
+      "answer": "Debes reclamarlo de inmediato, antes de realizar tu propia jugada. Si tu rival toca un caballo, luego mueve un peón, y tú respondes moviendo tu alfil sin decir nada, pierdes el derecho a reclamar la infracción de pieza tocada."
+    },
+    {
+      "question": "¿Puedo decir 'compongo' durante el turno de mi oponente?",
+      "answer": "No. Ajustar piezas del tablero durante el tiempo del rival se considera una distracción o infracción. Espera siempre a que tu rival pulse el reloj y corra tu propio tiempo antes de decir 'compongo' y centrar una pieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

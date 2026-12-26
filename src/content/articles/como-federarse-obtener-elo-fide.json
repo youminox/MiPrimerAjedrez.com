@@ -1,0 +1,200 @@
+{
+  "id": 175,
+  "slug": "como-federarse-obtener-elo-fide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piezas-torneo-accesorios",
+  "title": "Cómo Federarse en Ajedrez y Conseguir tu Primer ELO FIDE Oficial",
+  "metaDescription": "Pasos concretos para inscribirte en un club local en España o Latinoamérica, jugar tus primeras 5 partidas evaluables y figurar en listas FIDE.",
+  "primaryKeyword": "como federarse en ajedrez y sacar elo fide",
+  "secondaryKeywords": [
+    "como federarse en ajedrez y sacar elo fide paso a paso",
+    "como federarse en ajedrez y sacar elo fide ejemplos",
+    "como federarse en ajedrez y sacar elo fide principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para explicar como federarse en ajedrez y sacar elo fide con requisitos actuales de 5 partidas.",
+  "amazonBrandsModels": [
+    "DGT Official Plastic Set",
+    "House of Staunton Deluxe Tournament Bag"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Mínimo 5 Partidas Evaluables",
+    "kingHeightOrStandard": "Reglamento FIDE Rating 2024+",
+    "levelOrAudience": "Aficionados Online hacia Club",
+    "techOrMaterial": "Licencia Federativa + ID FIDE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener tu primer ELO FIDE oficial debes federarte a través de un club local o federación territorial de tu país para recibir un código ID FIDE, inscribirte en torneos homologados (ritmo clásico, rápido o blitz) y jugar al menos 5 partidas evaluables contra rivales que ya tengan ELO FIDE, logrando como mínimo medio punto (tablas o una victoria) y una valoración resultante igual o superior a 1400 puntos.",
+  "verdictBullets": [
+    "Desde la reforma FIDE de marzo de 2024, el suelo mínimo del ELO FIDE pasó de 1000 a 1400 puntos.",
+    "La licencia federativa anual suele costar entre 20 y 60 euros según la comunidad autónoma o país.",
+    "Tu ELO de Chess.com o Lichess no se convierte en ELO FIDE: solo cuentan las partidas presenciales homologadas."
+  ],
+  "comparisonTable": {
+    "caption": "Requisitos paso a paso para pasar de jugador online a jugador federado con ELO FIDE",
+    "headers": [
+      "Paso",
+      "Qué Necesitas Hacer",
+      "Coste Orientativo",
+      "Detalle Clave"
+    ],
+    "rows": [
+      [
+        "1. Elegir club o federación",
+        "Contactar con un club local o federación autonómica/nacional",
+        "Cuota club + licencia (~20-60 €/año)",
+        "Algunos torneos permiten licencia temporal, pero un club te guía mejor"
+      ],
+      [
+        "2. Obtener ID FIDE",
+        "Tu federación solicita tu código único en la base FIDE",
+        "Incluido en la licencia",
+        "Apareces en ratings.fide.com aunque aún sin número ELO"
+      ],
+      [
+        "3. Jugar torneo válido",
+        "Apuntarte a un Open o liga evaluada para ELO FIDE",
+        "Inscripción torneo (~15-50 €)",
+        "Verifica en las bases que sea 'Válido para ELO FIDE'"
+      ],
+      [
+        "4. Sumar 5 partidas",
+        "Jugar 5 partidas contra rivales con ELO y puntuar >= 0,5 pts",
+        "1 o 2 torneos presenciales",
+        "Si superas los 1400 de rendimiento, entras en la lista mensual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT Official Plastic Chess Set (Piezas Torneo)",
+      "badge": "Estándar de Sala de Análisis",
+      "bestFor": "Jugadores recién federados que quieren entrenar en casa con las mismas piezas de los torneos",
+      "sizeOrFormat": "Staunton Nº 5 / Rey 95 mm / Plástico sólido",
+      "materialOrTech": "Plástico resistente con base de fieltro",
+      "levelOrStandard": "Homologado FIDE Oficial",
+      "priceRange": "25 - 38 €/$",
+      "keySpecs": [
+        "Diseño oficial DGT idéntico al de miles de torneos europeos",
+        "Incluye dos damas adicionales para coronación",
+        "Prácticamente irrompible en viajes y salas de análisis"
+      ],
+      "pros": [
+        "Te acostumbra al tamaño y silueta exacta del circuito federado",
+        "Muy fácil de limpiar y transportar en bolsa de torneo",
+        "Precio accesible frente a sets de madera de competición"
+      ],
+      "cons": [
+        "Las versiones económicas no vienen plomadas (busca la versión weighted si prefieres peso)",
+        "No incluye tablero"
+      ],
+      "analysis": "Dar el salto del ajedrez online en pantalla a tu primer torneo federado presencial suele producir un pequeño choque visual si en casa solo has jugado con sets pequeños. Entrenar con las piezas oficiales DGT Staunton Nº 5 elimina esa barrera: cuando te sientas en la mesa de tu primer abierto, la altura del rey de 95 mm y la forma de los caballos ya te resultan familiares.",
+      "queryES": "dgt official plastic chess set",
+      "queryUS": "dgt plastic tournament chess pieces"
+    },
+    {
+      "name": "House of Staunton Deluxe Tournament Bag",
+      "badge": "Mejor Mochila de Torneo",
+      "bestFor": "Jugadores federados que viajan a ligas de fin de semana con tablero, reloj y planillas",
+      "sizeOrFormat": "60 x 23 cm / Compartimentos acolchados",
+      "materialOrTech": "Lona resistente impermeable con cremalleras reforzadas",
+      "levelOrStandard": "Accesorio oficial de competición",
+      "priceRange": "28 - 42 €/$",
+      "keySpecs": [
+        "Bolsillo tubular para tablero enrollable + dos bolsas internas para piezas",
+        "Espacio acolchado central para el reloj de ajedrez (DGT 2500 / Leap)",
+        "Bolsillos para bolígrafos, planillas y botella"
+      ],
+      "pros": [
+        "Mantiene todo el equipo de torneo organizado en una sola bolsa",
+        "Protege el reloj de golpes durante los desplazamientos",
+        "Correa de hombro cómoda y asa de mano"
+      ],
+      "cons": [
+        "Se vende vacía (sin piezas ni reloj)",
+        "Algo voluminosa para uso diario si solo llevas un tablero pequeño"
+      ],
+      "analysis": "En cuanto empiezas a jugar abiertos de fin de semana o ligas por equipos, llevar las piezas en una bolsa de supermercado y el reloj suelto en la mochila acaba pasando factura. La bolsa Deluxe de House of Staunton ordena tablero enrollable, piezas, reloj, bolígrafos y planilla en compartimentos independientes para llegar a cada ronda preparado.",
+      "queryES": "house of staunton bolsa ajedrez torneo",
+      "queryUS": "house of staunton deluxe tournament chess bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-federarse-y-tener-elo",
+      "heading": "Federarse no te da ELO automáticamente: cómo funciona el proceso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados creen que al pagar la ficha federativa ya reciben un número ELO al día siguiente. En realidad, federarse es el paso administrativo previo: te da un seguro deportivo, te permite jugar campeonatos oficiales y genera tu identificador único en la Federación Internacional de Ajedrez (ID FIDE).",
+        "Con ese ID ya puedes apuntarte a torneos válidos para ELO FIDE (existen tres listas separadas: Clásico/Standard, Rápido/Rapid y Relámpago/Blitz). Tu primer número ELO aparecerá en la actualización mensual del día 1 cuando hayas acumulado al menos 5 partidas evaluables contra rivales que ya tengan ELO FIDE."
+      ],
+      "callout": {
+        "label": "Cambio de Regla 2024",
+        "text": "Desde marzo de 2024, el ELO mínimo FIDE subió de 1000 a 1400 puntos. Esto significa que tu rendimiento calculado tras las primeras 5 partidas debe ser de al menos 1400 para entrar en lista; si quedas por debajo, seguirás sin ELO hasta lograr una actuación >= 1400."
+      }
+    },
+    {
+      "id": "como-federarse-en-espana-y-latinoamerica",
+      "heading": "Cómo federarse paso a paso en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España el ajedrez está gestionado por las federaciones autonómicas integradas en la FEDA (Federación Española de Ajedrez). Lo más práctico es buscar un club de tu ciudad en la web de tu federación autonómica (Catalana, Madrileña, Andaluza, Valenciana, etc.): el club tramita tu licencia anual por unos 25-55 euros, te invita a jugar la liga por equipos los fines de semana y te avisa de los torneos abiertos cercanos.",
+        "En Latinoamérica (Argentina con FADA, México con FENAMAC, Colombia con FECODAZ, Chile con AJEFECH, Perú con FDPA, etc.) el mecanismo es muy similar: te afilias a un club o liga regional adscrita a tu federación nacional, pagas el carné o registro anual FIDE y ya quedas habilitado para disputar torneos IRT (International Rating Tournament)."
+      ]
+    },
+    {
+      "id": "cuantas-partidas-y-que-nivel-necesitas",
+      "heading": "Cuántas partidas necesitas y qué nivel real se exige",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas jugar un torneo entero de 9 rondas contra rivales con ELO de golpe: las 5 partidas pueden acumularse entre varios torneos en un periodo de tiempo. Eso sí, recuerda que para puntuar en tu primer bloque de partidas debes conseguir al menos 0,5 puntos (un empate o una victoria) frente a jugadores con ELO FIDE; si pierdes las cinco seguidas, esas partidas no generan rating inicial.",
+        "En cuanto al nivel necesario, con unos 1100-1300 de ELO en Chess.com rápidas (10+0 o 15+10) ya puedes competir dignamente en abiertos locales, evitar errores garrafales de una jugada y conseguir tus primeras tablas o victorias contra rivales de 1400-1500 FIDE."
+      ],
+      "bullets": [
+        "Revisa siempre las bases del torneo para confirmar que indica 'Válido para ELO FIDE'.",
+        "Lleva dos bolígrafos y familiarízate con la notación algebraica antes de tu primera ronda.",
+        "No te obsesiones con el resultado de tus primeras 5 partidas: el objetivo inicial es disfrutar y adaptarte al reloj físico."
+      ]
+    },
+    {
+      "id": "que-llevar-a-tu-primer-torneo-oficial",
+      "heading": "Lista práctica para tu primer torneo evaluable para ELO FIDE",
+      "level": 2,
+      "paragraphs": [
+        "Antes de salir hacia tu primer torneo oficial, asegúrate de llevar dos bolígrafos (las planillas oficiales suelen ser autocopiativas y no permiten lápiz), tu documento de identidad por si el árbitro solicita verificación, y el teléfono móvil completamente apagado en la mochila.",
+        "Si el torneo indica en sus bases que los jugadores deben aportar material, recuerda llevar tu propio reloj homologado (DGT 2500 o 2010) y piezas Staunton Nº 5."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sacar ELO FIDE jugando online desde casa?",
+      "answer": "No para el ELO FIDE oficial estándar (Clásico, Rápido y Blitz), que exige torneos presenciales arbitrados. La FIDE tiene una plataforma separada llamada FIDE Online Arena (FOA) con títulos propios online, pero es independiente del ELO presencial."
+    },
+    {
+      "question": "¿Cuánto tarda en aparecer mi ELO FIDE tras terminar el torneo?",
+      "answer": "La FIDE actualiza las listas oficiales una vez al mes, el día 1 de cada mes. Si terminas tus 5 partidas evaluables antes de la fecha de cierre mensual (normalmente unos días antes de fin de mes), aparecerás el día 1 del mes siguiente."
+    },
+    {
+      "question": "¿Tengo que ser muy bueno para federarme en un club?",
+      "answer": "En absoluto. Los clubes de ajedrez acogen jugadores de todos los niveles, desde principiantes absolutos hasta maestros. Federarte en un club es precisamente la forma más rápida y agradable de mejorar jugando con personas reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-ajedrez-torneo-fide",
+    "tableros-ajedrez-enrollables-vinilo-silicona",
+    "piezas-ajedrez-staunton-plomadas-sueltas",
+    "notacion-algebraica-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 173,
+  "slug": "regla-triple-repeticion-y-50-jugadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Regla de Triple Repetición y de las 50 Jugadas: Cómo Reclamarlas",
+  "metaDescription": "Aprende por qué las 3 repeticiones no necesitan ser consecutivas y qué movimientos reinician el contador oficial de las 50 jugadas.",
+  "primaryKeyword": "regla triple repeticion y 50 jugadas ajedrez",
+  "secondaryKeywords": [
+    "regla triple repeticion y 50 jugadas ajedrez paso a paso",
+    "regla triple repeticion y 50 jugadas ajedrez ejemplos",
+    "regla triple repeticion y 50 jugadas ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para explicar regla triple repeticion y 50 jugadas ajedrez con procedimiento oficial FIDE.",
+  "amazonBrandsModels": [
+    "Cayro Magnético Caja Metálica",
+    "Cuaderno Partidas Ajedrez FIDE"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglamento FIDE Art. 9.2 y 9.3",
+    "kingHeightOrStandard": "Reclamación Oficial de Tablas",
+    "levelOrAudience": "Jugadores de Club y Torneo",
+    "techOrMaterial": "Posición Idéntica vs 50 Movimientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla de triple repetición permite reclamar tablas cuando exactamente la misma posición (con el mismo jugador al turno y los mismos derechos de enroque y captura al paso) se ha producido al menos tres veces en la partida, sin importar si fueron consecutivas o separadas por otras jugadas. La regla de las 50 jugadas permite reclamar tablas tras 50 movimientos completos de ambos bandos sin ninguna captura ni avance de peón.",
+  "verdictBullets": [
+    "En torneo presencial ni la triple repetición ni las 50 jugadas son automáticas: debes reclamarlas al árbitro antes de pulsar el reloj.",
+    "La triple repetición exige igualdad total de derechos: si en la primera aparición aún podías enrocar y en la segunda ya no, no cuentan como idénticas.",
+    "Cualquier captura de pieza o movimiento de peón reinicia a cero el contador de las 50 jugadas."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias clave entre Triple Repetición, 50 Jugadas y Regla Automática de 5 Repeticiones / 75 Jugadas",
+    "headers": [
+      "Regla FIDE",
+      "Condición Exacta",
+      "¿Requiere Reclamación?",
+      "¿Qué la Reinicia o Anula?"
+    ],
+    "rows": [
+      [
+        "Triple Repetición (Art. 9.2)",
+        "Misma posición, mismo turno y mismos derechos 3 veces",
+        "Sí (en torneo presencial)",
+        "Cambio en derechos de enroque o al paso"
+      ],
+      [
+        "50 Jugadas (Art. 9.3)",
+        "50 jugadas de blancas y 50 de negras sin captura ni peón",
+        "Sí (en torneo presencial)",
+        "Cualquier captura o avance de peón"
+      ],
+      [
+        "Quíntuple Repetición (Art. 9.6.1)",
+        "Misma posición 5 veces consecutivas o alternas",
+        "No (el árbitro para y da tablas)",
+        "Igual que la triple repetición"
+      ],
+      [
+        "75 Jugadas (Art. 9.6.2)",
+        "75 jugadas completas sin captura ni movimiento de peón",
+        "No (tablas automáticas FIDE)",
+        "Cualquier captura o avance de peón (salvo mate)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuaderno de Partidas de Ajedrez (Planilla FIDE)",
+      "badge": "Imprescindible Para Reclamar",
+      "bestFor": "Jugadores de club que compiten en torneos y necesitan demostrar repeticiones o conteo de 50 jugadas",
+      "sizeOrFormat": "Libreta A5 / 50 a 100 partidas numeradas",
+      "materialOrTech": "Papel grueso con columnas algebraicas claras",
+      "levelOrStandard": "Estándar FIDE",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Permite llevar el registro exacto de jugadas requerido por el árbitro",
+        "Encuadernación resistente para transportar en mochila de torneo",
+        "Espacio claro para anotar ofertas de tablas y tiempos"
+      ],
+      "pros": [
+        "Sin planilla completa es casi imposible probar una triple repetición ante el árbitro",
+        "Fomenta el hábito de repasar y analizar partidas propias tras el torneo",
+        "Muy económico y práctico"
+      ],
+      "cons": [
+        "En torneos oficiales se suelen usar planillas autocopiativas del organizador",
+        "Accesorio consumible"
+      ],
+      "analysis": "En un torneo presencial, reclamar una triple repetición o la regla de las 50 jugadas sin tener tu planilla al día es prácticamente imposible, porque el árbitro reconstruirá la partida usando las planillas escritas para verificar tu reclamación. Llevar un cuaderno de partidas FIDE ordenado en entrenamientos y ligas te acostumbra a anotar con limpieza cada movimiento para no perder nunca medio punto por falta de pruebas.",
+      "queryES": "cuaderno partidas ajedrez planilla",
+      "queryUS": "chess scorebook tournament notation"
+    },
+    {
+      "name": "Cayro Ajedrez Magnético en Caja Metálica",
+      "badge": "Práctico Para Sala de Análisis",
+      "bestFor": "Jugadores que quieren comprobar repeticiones o finales largos fuera de la sala de juego",
+      "sizeOrFormat": "18 x 18 cm compacto",
+      "materialOrTech": "Caja metálica con piezas magnéticas",
+      "levelOrStandard": "Viaje y Análisis Rápido",
+      "priceRange": "10 - 16 €/$",
+      "keySpecs": [
+        "Cabe en cualquier bolsillo de chaqueta o mochila de torneo",
+        "Imanes firmes para reproducir secuencias tácticas en pasillos o viajes",
+        "Precio muy económico"
+      ],
+      "pros": [
+        "Comodísimo para repasar partidas tras la ronda sin ocupar una mesa grande",
+        "Prácticamente indestructible",
+        "Ideal como segundo tablero de bolsillo"
+      ],
+      "cons": [
+        "Demasiado pequeño para jugar partidas principales cómodamente",
+        "Piezas diminutas"
+      ],
+      "analysis": "Cuando terminas una partida de torneo con una posible triple repetición o un final largo de 50 jugadas, poder sacar un tablero diminuto como el Cayro magnético de caja metálica en el pasillo o en el tren de vuelta permite comprobar al instante las variantes con tu rival o entrenador.",
+      "queryES": "cayro ajedrez magnetico caja metalica",
+      "queryUS": "cayro magnetic travel chess tin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-triple-repeticion-realmente",
+      "heading": "Triple repetición: por qué NO hace falta que sea consecutiva",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mitos más extendidos entre aficionados es creer que la triple repetición solo vale si ambos jugadores mueven la misma pieza adelante y atrás tres veces seguidas (como un jaque perpetuo). El reglamento FIDE no exige en absoluto que las repeticiones sean consecutivas: basta con que la posición exacta haya aparecido tres veces en cualquier momento de la partida, incluso con veinte jugadas de diferencia entre la primera y la tercera aparición.",
+        "Ahora bien, 'misma posición' tiene un significado estricto: todas las piezas del mismo tipo y color deben ocupar las mismas casillas, debe tocar mover al mismo jugador, y los posibles movimientos legales deben ser idénticos (mismos derechos de enroque para ambos bandos y misma posibilidad de captura al paso). Si en la jugada 15 las negras aún podían enrocar en corto y en la jugada 25 ya movieron su torre y volvieron a g8, esas dos posiciones NO son idénticas."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Una jugada de peón con posibilidad de captura al paso en la primera aparición invalida que esa posición cuente como repetida más adelante cuando la captura al paso ya caducó."
+      }
+    },
+    {
+      "id": "protocolo-exacto-para-reclamar-en-torneo",
+      "heading": "Cómo reclamar tablas correctamente en un torneo presencial",
+      "level": 2,
+      "paragraphs": [
+        "En plataformas online como Chess.com o Lichess el servidor suele declarar tablas automáticamente al producirse la tercera repetición (o ofrece un botón inmediato). En un torneo presencial de club, en cambio, la partida NO termina sola al llegar a la tercera repetición ni a la jugada 50: tienes que reclamarla tú antes de realizar la acción equivocada.",
+        "Si la tercera repetición ya está sobre el tablero porque tu rival acaba de mover, detén el reloj, no muevas ninguna pieza y llama al árbitro para reclamar. Si en cambio eres tú quien va a producir la tercera repetición con tu próxima jugada, ¡cuidado!: NO hagas la jugada sobre el tablero todavía. Escribe tu jugada en la planilla, detén el reloj y di al árbitro 'reclamo tablas porque tras esta jugada se repite la posición por tercera vez'. Si mueves la pieza y pulsas el reloj sin reclamar antes, pierdes el derecho de reclamación en ese turno."
+      ]
+    },
+    {
+      "id": "regla-de-las-50-jugadas-y-excepciones",
+      "heading": "La regla de las 50 jugadas y cuándo se reinicia el contador",
+      "level": 2,
+      "paragraphs": [
+        "La regla de las 50 jugadas evita que un jugador con ventaja insuficiente (o sin saber dar mate con Alfil y Caballo) torture al rival indefinidamente. Si se completan 50 jugadas de las blancas y 50 de las negras consecutivas sin que se haya movido ningún peón ni se haya capturado ninguna pieza, cualquiera de los dos jugadores puede reclamar tablas.",
+        "En el instante en que alguien avanza un peón una casilla o captura una pieza, el contador vuelve a cero. Además, la FIDE introdujo la regla automática de las 75 jugadas (y la quíntuple repetición): si ninguno reclama antes, al alcanzar 75 jugadas sin capturas ni avances de peón el árbitro debe detener la partida y declarar tablas de oficio, salvo que la jugada número 75 sea jaque mate directo (el mate siempre prevalece)."
+      ],
+      "bullets": [
+        "Anota tu jugada en la planilla ANTES de hacerla en el tablero si esa jugada provoca la 3ª repetición o la jugada 50.",
+        "Si tu reclamación resulta falsa, el árbitro suele penalizarte añadiendo dos minutos al reloj del rival.",
+        "En apuros extremos de tiempo sin obligación de anotar, el árbitro puede verificar las 50 jugadas si un asistente o él mismo llevó la cuenta."
+      ]
+    },
+    {
+      "id": "cuando-usar-estas-reglas-a-tu-favor",
+      "heading": "Cómo usar estas reglas como recurso práctico en partida",
+      "level": 2,
+      "paragraphs": [
+        "En partidas donde estás inferior o con peón de menos, buscar una secuencia de jaque perpetuo o amenaza constante sobre una pieza clavada es una de las armas defensivas más valiosas del ajedrez.",
+        "Por el contrario, cuando vas ganando un final largo (como Torre y Alfil contra Torre o Alfil y Caballo contra Rey), conviene vigilar el reloj de jugadas en tu planilla para no acercarte peligrosamente a la jugada 45 sin haber realizado ninguna captura o avance de peón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si doy jaque continuo siempre es tablas por triple repetición?",
+      "answer": "En la práctica casi siempre acaba en triple repetición porque el rey defensor tiene pocas casillas de escape y la posición acaba repitiéndose tres veces. Sin embargo, si el rey logra escapar a casillas nuevas sin repetir posición, no hay tablas automáticas."
+    },
+    {
+      "question": "¿El enroque o la coronación reinician la regla de las 50 jugadas?",
+      "answer": "La coronación sí la reinicia obligatoriamente porque implica mover un peón hasta la última fila. El enroque, en cambio, NO reinicia el contador de las 50 jugadas (mueve Rey y Torre, sin captura ni movimiento de peón)."
+    },
+    {
+      "question": "¿Qué pasa si la jugada número 50 es jaque mate?",
+      "answer": "El jaque mate siempre gana la partida de inmediato y prevalece sobre la regla de las 50 jugadas (y sobre la de las 75 jugadas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

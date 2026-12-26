@@ -1,0 +1,243 @@
+{
+  "id": 99,
+  "slug": "dgt-pegasus-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tableros-electronicos",
+  "title": "DGT Pegasus: Análisis, Conectividad Online y Opiniones Reales",
+  "metaDescription": "Análisis técnico del tablero Bluetooth DGT Pegasus para jugar en Lichess y Chess.com: sensores, luces LED, app DGT Chess, pros y contras.",
+  "primaryKeyword": "dgt pegasus analisis opiniones",
+  "secondaryKeywords": [
+    "dgt pegasus analisis opiniones amazon",
+    "dgt pegasus analisis opiniones opiniones",
+    "dgt pegasus analisis opiniones precio",
+    "dgt pegasus español"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) enfocada en comparar y comprar dgt pegasus analisis opiniones en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DGT Pegasus",
+    "Chessnut Air",
+    "Millennium eONE"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "35 × 35 cm / Escaque 40 mm",
+    "kingHeightOrStandard": "Rey 72 mm (Piezas Plomadas DGT)",
+    "levelOrAudience": "Jugadores Online de Lichess y Chess.com",
+    "techOrMaterial": "Sensores de Presión + Anillos LED + Bluetooth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DGT Pegasus es el tablero inteligente Bluetooth diseñado por la marca oficial de la FIDE para trasladar las partidas online de Lichess y Chess.com a un tablero físico con piezas plomadas de gran calidad. Su punto fuerte son sus piezas clásicas DGT muy agradables al tacto, sus escaques amplios de 40 mm y sus anillos LED que iluminan toda la casilla; su principal limitación frente al Chessnut Air es que no identifica piezas individuales por RFID.",
+  "verdictBullets": [
+    "Escaques de 40 mm (más amplios que los 35 mm del Chessnut Air y los 32 mm del Millennium eONE).",
+    "Piezas de plástico plomadas con el diseño clásico DGT, muy estables y cómodas en mano.",
+    "Anillos LED integrados en las casillas que muestran con claridad la jugada del rival sin mirar el móvil.",
+    "No lleva reconocimiento RFID por pieza: pensado para jugar partidas completas desde la posición inicial."
+  ],
+  "comparisonTable": {
+    "caption": "DGT Pegasus frente a sus dos grandes rivales Bluetooth para jugar online",
+    "headers": [
+      "Característica",
+      "DGT Pegasus",
+      "Chessnut Air",
+      "Millennium eONE"
+    ],
+    "rows": [
+      [
+        "Tamaño del Escaque",
+        "40 mm (El más amplio)",
+        "35 mm",
+        "32 mm (Compacto)"
+      ],
+      [
+        "Detección de Piezas",
+        "Sensores de presencia (sin RFID)",
+        "RFID individual por pieza",
+        "Sensores de presencia (sin RFID)"
+      ],
+      [
+        "Iluminación en Casillas",
+        "Anillos LED completos",
+        "LED en esquina de casilla",
+        "81 LEDs en los 4 vértices"
+      ],
+      [
+        "Calidad de Piezas Incluidas",
+        "Plomadas DGT excelentes",
+        "Plástico ligero (madera aparte)",
+        "Plástico con base magnética"
+      ],
+      [
+        "Ideal Para",
+        "Jugar partidas online cómodas en casa",
+        "Jugar online + estudiar diagramas RFID",
+        "Viajes y portabilidad ligera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT Pegasus (Tablero Electrónico Bluetooth con Anillos LED)",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Jugadores de Lichess y Chess.com que priorizan escaques amplios y tacto clásico DGT",
+      "sizeOrFormat": "35 × 35 cm / Escaques 40 mm / Rey 72 mm",
+      "materialOrTech": "Superficie mate texturizada + anillos LED + Bluetooth LE",
+      "levelOrStandard": "Compatible App DGT Chess, Lichess y Chess.com",
+      "priceRange": "210 - 260 €/$",
+      "keySpecs": [
+        "Anillos LED circulares ocultos bajo las casillas que se ven nítidos",
+        "Piezas plomadas con fieltro verde y 2 damas extra incluidas",
+        "Batería interna recargable por USB-C con bolsa de transporte"
+      ],
+      "pros": [
+        "Las casillas de 40 mm resultan mucho más cómodas para manos adultas que otros rivales",
+        "Piezas de excelente peso y diseño Staunton DGT sin costuras molestas",
+        "Acabado mate blanco y negro/gris muy limpio y moderno"
+      ],
+      "cons": [
+        "Sin reconocimiento RFID: si montas un problema de táctica suelto, no detecta qué pieza es cada una",
+        "La app oficial DGT Chess ha recibido mejoras, aunque muchos prefieren apps de terceros como White Pawn"
+      ],
+      "analysis": "Cuando colocas el DGT Pegasus sobre la mesa de casa, lo primero que conquista es la ergonomía física. Sus escaques de 40 mm —cinco milímetros más anchos que los del Chessnut Air y ocho más que el Millennium eONE— y el peso equilibrado de sus piezas plomadas hacen que la sensación de partida sea genuinamente placentera. Los anillos LED que se iluminan suavemente alrededor de la casilla de origen y destino guían la vista sin parecer un árbol de Navidad. Su punto flaco es puramente de arquitectura electrónica: al usar detección de presencia en lugar de chips RFID individuales, brilla al 100% jugando partidas completas online desde la jugada 1, pero resulta menos flexible que Chessnut si quieres colocar posiciones de libros a mano.",
+      "queryES": "DGT Pegasus tablero ajedrez",
+      "queryUS": "DGT Pegasus electronic chess board"
+    },
+    {
+      "name": "Chessnut Air (Tablero Inteligente RFID)",
+      "badge": "Alternativa Tecnológica Superior",
+      "bestFor": "Quienes combinan partidas online con estudio de libros y montaje libre de posiciones",
+      "sizeOrFormat": "32,5 × 32,5 cm / Escaques 35 mm / Rey 72 mm",
+      "materialOrTech": "Reconocimiento individual RFID + 64 LEDs + Bluetooth",
+      "levelOrStandard": "Compatible Lichess, Chess.com y ChessBase",
+      "priceRange": "180 - 220 €/$",
+      "keySpecs": [
+        "Lee exactamente qué pieza pones en cada casilla en menos de un segundo",
+        "Precio habitualmente algo inferior al DGT Pegasus",
+        "Amplio soporte de software por parte de la comunidad"
+      ],
+      "pros": [
+        "Tecnología RFID muy superior para estudiar finales o problemas",
+        "Permite corregir movimientos ilegales o levantar piezas sin desincronizar",
+        "Excelente relación prestaciones-precio"
+      ],
+      "cons": [
+        "Escaques de 35 mm algo más estrechos que los 40 mm del Pegasus",
+        "Las piezas de plástico incluidas de serie son más ligeras que las DGT"
+      ],
+      "analysis": "El duelo entre el DGT Pegasus y el Chessnut Air es el clásico de la gama media electrónica. En hardware de reconocimiento puro, el Chessnut Air gana por incluir RFID individual y costar algo menos; pero en tacto puro de tablero y piezas para jugar partidas largas desde el inicio, el DGT Pegasus sigue teniendo muchos adeptos gracias a sus casillas más generosas.",
+      "queryES": "Chessnut Air tablero ajedrez",
+      "queryUS": "Chessnut Air electronic chess board"
+    },
+    {
+      "name": "Millennium eONE (Tablero Bluetooth Ultradelgado)",
+      "badge": "Alternativa Portátil",
+      "bestFor": "Jugadores que viajan a menudo y quieren el tablero Bluetooth más delgado",
+      "sizeOrFormat": "31 × 31 cm / Escaques 32 mm / USB-C",
+      "materialOrTech": "Sensores rápidos + 81 LEDs de esquina + piezas imantadas",
+      "levelOrStandard": "Compatible Lichess, Chess.com y Tornelo",
+      "priceRange": "175 - 220 €/$",
+      "keySpecs": [
+        "Batería de hasta 18 horas con carga rápida USB-C",
+        "Piezas ligeramente magnéticas para mayor sujeción",
+        "Perfil muy fino y ligero para guardar en maleta"
+      ],
+      "pros": [
+        "Muy estable en conexiones Bluetooth con ChessLink",
+        "Los 81 LEDs de esquina ofrecen gran visibilidad",
+        "Fácil de transportar en mochila junto al portátil"
+      ],
+      "cons": [
+        "Tampoco tiene reconocimiento RFID individual",
+        "Escaques de 32 mm sensiblemente más pequeños que el Pegasus"
+      ],
+      "analysis": "Si comparas el DGT Pegasus con el Millennium eONE, ambos comparten la misma tecnología sin RFID, pero con enfoques opuestos: el eONE prioriza ser fino y portátil con piezas algo magnéticas para viajar, mientras el Pegasus prioriza la comodidad en mesa fija con casillas de 40 mm y piezas plomadas tradicionales.",
+      "queryES": "Millennium eONE tablero ajedrez",
+      "queryUS": "Millennium eONE electronic chess board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-dgt-pegasus-en-una-partida-real",
+      "heading": "Cómo es jugar una partida en Lichess o Chess.com con el DGT Pegasus",
+      "level": 2,
+      "paragraphs": [
+        "El flujo de uso es muy directo: colocas las 32 piezas en la posición inicial, enciendes el tablero con su botón lateral, abres la app DGT Chess (o apps compatibles como White Pawn) en tu móvil o tablet y lanzas una partida en Lichess o Chess.com. El teléfono puede quedarse apoyado boca abajo o a un lado de la mesa.",
+        "Cuando tu rival mueve en internet, dos anillos LED se iluminan suavemente en el tablero marcando la casilla de salida y la de llegada. Tú ejecutas la jugada física de tu oponente, piensas tu respuesta mirando piezas reales en tres dimensiones y mueves tu pieza. El sensor registra el movimiento en milisegundos y lo envía al servidor."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Para disfrutar al máximo el DGT Pegasus, juega ritmos de 10+5 o 15+10. En blitz de 3+0 sin incremento perderás varios segundos valiosos trasladando manualmente las jugadas del rival."
+      }
+    },
+    {
+      "id": "el-punto-fuerte-piezas-plomadas-y-escaques-de-40-mm",
+      "heading": "Su gran ventaja oculta: escaques de 40 mm y piezas plomadas DGT",
+      "level": 2,
+      "paragraphs": [
+        "En las especificaciones técnicas sobre el papel, pasar de 35 mm a 40 mm de escaque parece poco, pero en la práctica supone un salto enorme en comodidad. Los dedos no tropiezan con los peones vecinos cuando hay tensión en el centro y la silueta clásica del caballo DGT resulta inconfundible.",
+        "Además, el tablero incluye dos damas adicionales y una funda acolchada con cremallera de muy buena calidad, por lo que puedes guardarlo protegido en cualquier armario cuando termines tu sesión nocturna."
+      ]
+    },
+    {
+      "id": "limitacion-sin-rfid-y-compatibilidad-de-apps",
+      "heading": "Lo que debes saber antes de comprar: sin RFID y apps compatibles",
+      "level": 2,
+      "paragraphs": [
+        "Al no llevar chips RFID en las piezas, el Pegasus asume que todas las partidas empiezan desde la posición inicial estándar (o desde una posición ya definida en la app antes de empezar). Si levantas una torre por error y la vuelves a dejar o quieres estudiar diez diagramas distintos de un libro seguidos, resulta menos ágil que un tablero RFID como el Chessnut Air.",
+        "En cuanto al software, además de la app oficial DGT Chess (que permite jugar contra motores adaptativos y conectar con Lichess/Chess.com), la comunidad recomienda probar aplicaciones gratuitas compatibles como White Pawn en iOS y Android para una conexión aún más fluida."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-el-dgt-pegasus-frente-al-centaur",
+      "heading": "DGT Pegasus frente a DGT Centaur: no los confundas al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo de DGT existe cierta confusión entre el Pegasus y el DGT Centaur. Aunque tienen un tamaño parecido, cumplen funciones opuestas: el DGT Centaur es autónomo con pantalla de tinta electrónica y motor adaptativo integrado, pero NO se conecta oficialmente a Lichess ni Chess.com para jugar online.",
+        "El DGT Pegasus, en cambio, elimina la pantalla integrada y está pensado al 100% para conectarse por Bluetooth a internet y jugar contra rivales humanos reales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el DGT Pegasus frente al Chessnut Air",
+    "paragraphs": [
+      "Elige el DGT Pegasus si tu objetivo principal es jugar partidas rápidas o clásicas online (10+0, 10+5, 15+10) desde el sofá o el escritorio y valoras por encima de todo tener casillas amplias de 40 mm y unas piezas plomadas de gran tacto nada más abrir la caja.",
+      "Por el contrario, si eres de los que estudian libros de finales montando posiciones arbitrarias sobre el tablero o buscas la máxima compatibilidad técnica por un precio algo menor, el Chessnut Air con RFID es una compra más versátil."
+    ],
+    "bullets": [
+      "Casillas de 40 mm y piezas plomadas DGT: máxima comodidad física en su gama.",
+      "Anillos LED discretos y nítidos en cada casilla.",
+      "Ideal para partidas completas de 10+5 o más en Lichess y Chess.com.",
+      "Si necesitas montar diagramas libres de libros, opta mejor por tecnología RFID."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DGT Pegasus funciona sin estar conectado a un móvil o tablet?",
+      "answer": "No. El DGT Pegasus no tiene procesador ni motor de ajedrez integrado; necesita emparejarse por Bluetooth a un smartphone, tablet o PC para jugar contra la IA o contra rivales online."
+    },
+    {
+      "question": "¿Es compatible directamente con la app oficial de Chess.com y Lichess?",
+      "answer": "Puedes jugar en ambas plataformas a través de la aplicación DGT Chess (que enlaza tu cuenta) o mediante apps compatibles como White Pawn, disponibles para iOS y Android."
+    },
+    {
+      "question": "¿Qué ocurre si se acaba la batería en mitad de una partida?",
+      "answer": "El puerto USB-C lateral permite seguir jugando conectado a una batería externa (power bank) o cargador sin interrumpir la conexión Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

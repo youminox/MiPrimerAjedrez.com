@@ -1,0 +1,208 @@
+{
+  "id": 56,
+  "slug": "como-mueve-el-peon-captura-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-ninos-tematicos",
+  "title": "Cómo Mueve el Peón en Ajedrez: Salida Doble, Captura Diagonal y Bloqueo",
+  "metaDescription": "Todo sobre la pieza más numerosa del tablero: por qué nunca retrocede, cómo captura en diagonal y el mini-juego de la Guerra de Peones para niños.",
+  "primaryKeyword": "como mueve el peon en ajedrez",
+  "secondaryKeywords": [
+    "como mueve el peon en ajedrez paso a paso",
+    "como mueve el peon en ajedrez ejemplos",
+    "como mueve el peon en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como mueve el peon en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Story Time Chess",
+    "DGT Starter Box"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Avance frontal / Captura diagonal",
+    "kingHeightOrStandard": "Regla Oficial FIDE",
+    "levelOrAudience": "Niños, Escolares y Familias",
+    "techOrMaterial": "Guía Visual con Mini-Juegos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peón es la única pieza del ajedrez que mueve y captura de forma distinta: avanza una casilla hacia adelante en línea recta (o dos casillas de forma opcional únicamente en su primer movimiento desde la fila inicial), pero captura en diagonal una casilla hacia adelante. Además, nunca puede retroceder y queda bloqueado si tiene cualquier pieza propia o rival justo delante.",
+  "verdictBullets": [
+    "Movimiento normal: 1 casilla hacia adelante siempre que la casilla de destino esté libre.",
+    "Salida doble opcional: desde su casilla inicial (fila 2 blancas, fila 7 negras) puede avanzar 1 o 2 pasos.",
+    "Captura diagonal: come una pieza rival situada una casilla en diagonal hacia adelante (nunca de frente).",
+    "Reglas especiales: al llegar a la última fila corona en dama, torre, alfil o caballo; también existe la captura al paso."
+  ],
+  "comparisonTable": {
+    "caption": "Resumen rápido de las reglas del peón frente a otras piezas",
+    "headers": [
+      "Acción del Peón",
+      "Dirección",
+      "Distancia",
+      "Condición Obligatoria",
+      "Ejemplo en Notación"
+    ],
+    "rows": [
+      [
+        "Avance normal",
+        "Hacia adelante (vertical)",
+        "1 casilla",
+        "Casilla frontal completamente vacía",
+        "1.e3 o 1.d3"
+      ],
+      [
+        "Salida doble inicial",
+        "Hacia adelante (vertical)",
+        "2 casillas",
+        "Primer movimiento de ese peón y ambas casillas libres",
+        "1.e4 e5"
+      ],
+      [
+        "Captura normal",
+        "Diagonal hacia adelante",
+        "1 casilla",
+        "Debe haber una pieza enemiga en esa casilla diagonal",
+        "2.d4 exd4"
+      ],
+      [
+        "Captura al paso",
+        "Diagonal hacia adelante",
+        "1 casilla",
+        "Solo inmediatamente tras un avance doble enemigo contiguo",
+        "5.e5 d5 6.exd6"
+      ],
+      [
+        "Coronación",
+        "Al llegar a fila 8 (o fila 1)",
+        "1 casilla final",
+        "Se transforma obligatoriamente en D, T, A o C",
+        "8.e8=D"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Story Time Chess",
+      "badge": "Mejor para Niños desde 3 Años",
+      "bestFor": "Familias que quieren enseñar el movimiento del peón y las piezas con cuentos",
+      "sizeOrFormat": "Tablero ilustrado + fichas con historias + piezas Staunton",
+      "materialOrTech": "Cartón grueso y piezas de plástico infantil",
+      "levelOrStandard": "Iniciación infantil (3 a 8 años)",
+      "priceRange": "40 - 55 €/$",
+      "keySpecs": [
+        "Cada pieza tiene un cuento propio y un mini-juego específico",
+        "Tablero reversible: lado ilustrado de cuentos y lado clásico de torneo",
+        "Incluye ejercicios progresivos centrados en la Guerra de Peones"
+      ],
+      "pros": [
+        "Convierte la diferencia entre avance recto y captura diagonal en una historia fácil de recordar",
+        "Mantiene la atención de niños pequeños sin aburrirlos con teoría",
+        "Permite pasar gradualmente al ajedrez tradicional con las mismas piezas"
+      ],
+      "cons": [
+        "Los cuentos se quedan cortos si el niño ya tiene más de 8 años",
+        "Ocupa bastante espacio de caja en la estantería"
+      ],
+      "analysis": "Enseñar a un niño de cinco años por qué el peón camina recto pero come de lado suele provocar confusión en las primeras partidas. Story Time Chess resuelve ese obstáculo mediante relatos visuales y mini-juegos progresivos donde primero solo se juega con peones. Al practicar únicamente con los ocho peones en el tablero, el niño asimila en diez minutos el bloqueo frontal, la salida doble y la coronación sin sentirse abrumado por damas y alfiles. Una vez dominado, el tablero se da la vuelta para jugar partidas completas.",
+      "queryES": "Story Time Chess juego ajedrez niños",
+      "queryUS": "Story Time Chess board game"
+    },
+    {
+      "name": "DGT Starter Box",
+      "badge": "Kit Completo Escolar",
+      "bestFor": "Colegios y familias que buscan un set oficial resistente para aprender en casa",
+      "sizeOrFormat": "Tablero plegable + piezas Staunton Nº 5 + reloj básico",
+      "materialOrTech": "Cartón laminado rígido y piezas plásticas duraderas",
+      "levelOrStandard": "Iniciación escolar / Club infantil",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Tablero con coordenadas claras (A-H, 1-8) para aprender notación desde el día uno",
+        "Piezas Staunton resistentes a caídas sobre el suelo",
+        "Formato fácil de guardar para clases extraescolares"
+      ],
+      "pros": [
+        "Introduce al niño directamente en proporciones oficiales de club",
+        "Coordenadas muy visibles para jugar ejercicios guiados por padres o profesores",
+        "Material robusto para uso diario"
+      ],
+      "cons": [
+        "No incluye cuadernillo de cuentos infantiles como Story Time Chess",
+        "Piezas sin peso extra de plomo"
+      ],
+      "analysis": "Si ya pasaste la etapa de los primeros juegos con niños mayores de siete años o quieres material duradero para practicar la Guerra de Peones en casa, la DGT Starter Box ofrece un tablero claro con coordenadas grandes y piezas de silueta Staunton inequívoca. Tener las letras y números bien marcados facilita dictar posiciones sencillas de peones para entrenar el cálculo de coronación y la captura al paso.",
+      "queryES": "DGT Starter Box ajedrez iniciacion",
+      "queryUS": "DGT Starter Box chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "avance-y-salida-doble",
+      "heading": "Avance normal y la salida doble desde la casilla inicial",
+      "level": 2,
+      "paragraphs": [
+        "Al empezar la partida, las blancas tienen ocho peones en toda la fila 2 (de a2 a h2) y las negras ocho peones en la fila 7 (de a7 a h7). Cada peón se mueve siempre hacia el campo contrario, nunca hacia atrás ni hacia los lados.",
+        "En su primer movimiento individual, tienes la opción de avanzar ese peón 1 casilla o 2 casillas. Por ejemplo, el peón de e2 puede ir a e3 o saltar directamente a e4. Una vez que el peón ha salido de su fila inicial, durante el resto de la partida solo podrá avanzar de 1 en 1 casilla."
+      ]
+    },
+    {
+      "id": "captura-diagonal-y-bloqueo",
+      "heading": "Por qué el peón queda bloqueado de frente y solo captura en diagonal",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la torre o la dama, el peón no puede capturar a una pieza que tenga justo delante. Si las blancas juegan 1.e4 y las negras responden 1...e5, ambos peones quedan enfrentados y bloqueados mutuamente: ninguno de los dos puede avanzar ni comerse al otro.",
+        "Para capturar, el peón necesita que haya una pieza enemiga situada una casilla en diagonal hacia adelante. Siguiendo el ejemplo anterior, si después de 1.e4 e5 las blancas juegan 2.d4, amenazan capturar el peón negro de e5 en diagonal (dxe5). Si las negras deciden comer el peón de d4 con 2...exd4, su peón de e5 pasa a ocupar la casilla d4."
+      ],
+      "callout": {
+        "label": "Regla de Oro para Principiantes",
+        "text": "Un peón nunca puede retroceder. Por eso en ajedrez se dice que cada avance de peón crea debilidades permanentes en las casillas que deja atrás."
+      }
+    },
+    {
+      "id": "captura-al-paso-y-coronacion",
+      "heading": "Las dos reglas especiales del peón: captura al paso y coronación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un peón blanco alcanza la fila 5 (por ejemplo en e5) y un peón negro vecino decide usar su salida doble inicial jugando d7-d5 para intentar esquivarlo, el peón blanco tiene derecho a capturarlo 'al paso' (en passant) moviéndose en diagonal a d6 y retirando el peón negro de d5. Esta captura especial solo se puede hacer en el turno inmediatamente siguiente; si haces otra jugada, pierdes el derecho.",
+        "Por otro lado, si un peón logra cruzar todo el tablero hasta llegar a la fila 8 (o la fila 1 en el caso de las negras), ocurre la coronación o promoción: debes sustituirlo de inmediato por una Dama, Torre, Alfil o Caballo de tu mismo color, aunque ya tengas otra Dama en el tablero."
+      ]
+    },
+    {
+      "id": "guerra-de-peones-mini-juego",
+      "heading": "El mini-juego de la Guerra de Peones para dominarlo en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Todos los entrenadores de iniciación usan un ejercicio infalible llamado la Guerra de Peones. Consiste en colocar únicamente los 8 peones blancos en la fila 2 y los 8 peones negros en la fila 7, sin reyes ni otras piezas.",
+        "Gana la partida quien consiga coronar un peón en la última fila rival, capture todos los peones enemigos o deje al oponente sin ningún movimiento legal. Es la forma más divertida y directa de entender cuándo conviene avanzar, cuándo capturar y cómo crear peones pasados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede un peón capturar hacia atrás en diagonal?",
+      "answer": "No. El peón jamás puede moverse ni capturar hacia atrás. Tanto su avance vertical como sus capturas diagonales (incluida la captura al paso) se realizan siempre en dirección hacia el lado del oponente."
+    },
+    {
+      "question": "¿Es obligatorio cambiar el peón por una Dama al llegar al final?",
+      "answer": "No es obligatorio elegir una Dama, aunque sí es obligatorio cambiar el peón por otra pieza (no puede quedarse como peón ni convertirse en Rey). Puedes elegir Dama, Torre, Alfil o Caballo, lo que en ocasiones permite evitar un rey ahogado o dar mate inmediato con un caballo."
+    },
+    {
+      "question": "¿Cuántos peones pueden salir dos casillas en una misma partida?",
+      "answer": "Todos los peones (los ocho de cada bando) tienen derecho a avanzar dos casillas en su primer movimiento individual, siempre y cuando las dos casillas frontales estén vacías. No es un privilegio de un único peón, sino de cada uno en su primera jugada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juegos-ajedrez-para-ninos",
+    "story-time-chess-juego-analisis",
+    "lego-40719-ajedrez-tradicional-analisis",
+    "mejores-ajedreces-tematicos-coleccion",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 250,
+  "slug": "sacrificio-griego-axh7-y-calculo-variantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Sacrificio Griego (Axh7+) y Método de Cálculo de Jugadas Candidatas",
+  "metaDescription": "Las 4 condiciones exactas para que Axh7+ sea ganador y el algoritmo de cálculo (jaques, capturas y amenazas) para calcular sin dejarte respuestas.",
+  "primaryKeyword": "sacrificio griego axh7 ajedrez condiciones",
+  "secondaryKeywords": [
+    "sacrificio griego axh7 ajedrez condiciones paso a paso",
+    "sacrificio griego axh7 ajedrez condiciones ejemplos",
+    "sacrificio griego axh7 ajedrez condiciones principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver sacrificio griego axh7 ajedrez condiciones con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "El Método Pájaro Carpintero",
+    "Curso de Entrenamiento Artur Yusupov"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Sacrificio clásico Axh7+ y algoritmo de cálculo",
+    "kingHeightOrStandard": "Nivel: 1100–2100 ELO",
+    "levelOrAudience": "Jugadores de club y atacantes sistemáticos",
+    "techOrMaterial": "4 condiciones del Axh7+ + método Kotov de candidatas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sacrificio Griego (Axh7+! Rxh7 2.Cg5+ seguido de Dh5) funciona cuando se cumplen cuatro condiciones claras: el caballo blanco puede saltar a g5 sin ser capturado, la dama blanca puede incorporarse rápido a h5, el negro no tiene un defensor inmediato en f8/f6 (como un caballo en f6 o alfil en f5 cubriendo h7), y tu propio enroque está seguro frente a contrajuego central. Para comprobarlo sin errores, aplica el cálculo ordenado de jugadas candidatas: Jaques, Capturas y Amenazas.",
+  "verdictBullets": [
+    "Si el caballo negro sigue en f6 defendiendo h7 o un alfil negro controla g5, el sacrificio Axh7+ suele fracasar.",
+    "Tras 1.Axh7+ Rxh7 2.Cg5+, debes calcular tres respuestas negras obligatorias: 2...Rg8, 2...Rg6 y 2...Rh6.",
+    "Nunca lances Axh7+ por intuición ciega: calcula hasta la jugada 4 o 5 antes de sacrificar el alfil.",
+    "El algoritmo de Kotov (elegir jugadas candidatas y calcular cada rama una sola vez) evita repetir variantes en círculo."
+  ],
+  "comparisonTable": {
+    "caption": "Las 3 respuestas del Rey negro tras 1.Axh7+ Rxh7 2.Cg5+",
+    "headers": [
+      "Respuesta negra",
+      "Continuación blanca ganadora típica",
+      "Condición crítica a verificar",
+      "Resultado habitual"
+    ],
+    "rows": [
+      [
+        "2...Rg8",
+        "3.Dh5! (amenazando Dh7# y Dxf7+)",
+        "Que el negro no tenga ...Te8 + ...Cf8 a tiempo o ...Af5",
+        "Mate forzado o pérdida de Dama"
+      ],
+      [
+        "2...Rg6",
+        "3.Dg4! o 3.h4! (abriendo descubiertas)",
+        "Que no haya ...f5 o ...e5 tapando al alfil de c1",
+        "Rey cazado en el centro del tablero"
+      ],
+      [
+        "2...Rh6",
+        "3.Cxe6+! / 3.Dd3! o 3.h4!",
+        "Jaque descubierto con el alfil de c1 tras mover Cg5",
+        "Pérdida de Dama negra o mate rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Curso de Entrenamiento de Artur Yusupov – Fundamentos 1",
+      "badge": "Método de Cálculo",
+      "bestFor": "Dominar el cálculo ordenado de jugadas candidatas y sacrificios sobre el enroque",
+      "sizeOrFormat": "Tapa blanda, ~300 páginas",
+      "materialOrTech": "24 capítulos con ejercicios puntuables en español",
+      "levelOrStandard": "1400–2000 ELO",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Capítulos dedicados específicamente al Sacrificio Griego (Axh7+) y cálculo de variantes",
+        "Enseña a seleccionar jugadas candidatas antes de mover",
+        "Test de 12 posiciones por tema para medir tu precisión real"
+      ],
+      "pros": [
+        "Convierte el cálculo caótico en un algoritmo ordenado y fiable",
+        "Muestra ejemplos exactos donde Axh7+ funciona y ejemplos donde falla",
+        "Progresión ideal para jugadores de club"
+      ],
+      "cons": [
+        "Exige libreta y tablero físico para aprovechar los ejercicios",
+        "Nivel intermedio-avanzado (recomendado desde ~1350 ELO)"
+      ],
+      "analysis": "Artur Yusupov dedica lecciones enteras tanto al ataque clásico en h7 como a la disciplina de calcular variantes sin saltar de una rama a otra. Aprenderás a verificar primero la defensa ...Af5 o ...Te8 antes de entregar tu alfil.",
+      "queryES": "Fundamentos 1 Artur Yusupov ajedrez",
+      "queryUS": "Build Up Your Chess 1 Artur Yusupov"
+    },
+    {
+      "name": "El Método Pájaro Carpintero – Axel Smith",
+      "badge": "Velocidad Táctica",
+      "bestFor": "Reconocer al instante las geometrías de mate tras Axh7+ y h4-h5",
+      "sizeOrFormat": "Libro de ejercicios (~380 páginas)",
+      "materialOrTech": "Más de 1.100 posiciones reales",
+      "levelOrStandard": "1200–2200 ELO",
+      "priceRange": "28 - 36 €/$",
+      "keySpecs": [
+        "Ejercicios reales con sacrificios en h7 y f7",
+        "Entrenamiento por ciclos para acelerar la visualización",
+        "Incluye variantes defensivas críticas"
+      ],
+      "pros": [
+        "Fija los patrones ganadores de Dh5 y h4 en tu memoria",
+        "Mejora la rapidez en partidas de 10–15 minutos",
+        "Excelente complemento práctico"
+      ],
+      "cons": [
+        "Menos explicación teórica paso a paso que Yusupov",
+        "Requiere constancia"
+      ],
+      "analysis": "Una vez entiendes las cuatro condiciones del Sacrificio Griego, repetir decenas de remates parecidos en El Método Pájaro Carpintero te da la confianza para ejecutarlo en partida real.",
+      "queryES": "El metodo pajaro carpintero ajedrez",
+      "queryUS": "The Woodpecker Method chess"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-4-condiciones-del-sacrificio-griego",
+      "heading": "Las 4 condiciones exactas para que Axh7+ sea ganador",
+      "level": 2,
+      "paragraphs": [
+        "El Sacrificio Griego (llamado así desde las partidas de Gioachino Greco en el siglo XVII) aparece con enorme frecuencia en la Defensa Francesa, la Caro-Kann y el Gambito de Dama cuando el negro enroca corto sin un caballo en f6 ni un peón en h6.",
+        "Antes de capturar en h7, verifica cuatro requisitos estrictos: 1) Tu Caballo puede saltar a g5 sin ser comido ni expulsado de inmediato; 2) Tu Dama tiene acceso directo a h5; 3) Tu Alfil de c1 puede abrir fuego por la diagonal c1-h6 (muy útil si el negro juega ...Rg6 o ...Rh6); 4) El negro no tiene un contraataque rápido en el centro o una defensa fácil con ...Af5 o ...Dxg5."
+      ],
+      "callout": {
+        "label": "Cuándo NO funciona Axh7+",
+        "text": "Si las negras tienen un alfil en f5 o e7 que pueda capturar en g5 tras 2.Cg5+ Axg5, o si tienen ...Cf8 defendiendo h7 y g6 sin perder la dama, el sacrificio suele perder la partida."
+      }
+    },
+    {
+      "id": "calculo-de-las-tres-retiradas-del-rey",
+      "heading": "Cómo calcular las tres retiradas del Rey tras 2.Cg5+",
+      "level": 2,
+      "paragraphs": [
+        "Si el negro acepta el alfil con 1...Rxh7 2.Cg5+, está obligado a elegir entre tres casillas para su Rey. Contra 2...Rg8, la jugada estándar es 3.Dh5! amenazando Dh7#; si el negro juega 3...Te8 para escapar por f8, llega 4.Dxf7+ Rh8 5.Dh5+ Rg8 6.Dh7+ Rf8 7.Dh8+ Re7 8.Dxg7#.",
+        "Contra 2...Rg6, las blancas disponen de golpes muy fuertes como 3.h4! (sosteniendo g5 y amenazando h5+ y Dg4) o 3.Dd3+ f5 4.exf6+ (al paso) Rxf6 5.Df3+! capturando al rey en campo abierto. Por último, contra 2...Rh6, el alfil de c1 entra en juego mediante jaque a la descubierta: 3.Cxe6+! ganando la Dama negra o dando mate."
+      ]
+    },
+    {
+      "id": "metodo-de-calculo-jugadas-candidatas",
+      "heading": "El método de cálculo de jugadas candidatas (Alexander Kotov)",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular sacrificios como Axh7+ sin dejarte una respuesta intermedia obvia, aplica el método de Alexander Kotov en cuatro pasos: primero identifica de 2 a 4 jugadas candidatas ordenadas por fuerza (Jaques, Capturas, Amenazas).",
+        "Segundo, calcula cada rama por completo de una sola vez hasta llegar a una valoración clara (no saltes de una idea a otra y vuelvas atrás cinco veces). Tercero, busca siempre la mejor defensa del rival en cada turno, no la jugada que deseas que haga. Cuarto, si detectas que una jugada candidata gana claramente, ejecútala sin dudar."
+      ],
+      "bullets": [
+        "Paso 1: Lista todas tus jugadas candidatas (ej. Axh7+, Dg4, h4).",
+        "Paso 2: Verifica siempre primero los jaques y capturas defensivas del rival.",
+        "Paso 3: Calcula cada variante una sola vez de principio a fin (árbol de variantes limpio)."
+      ]
+    },
+    {
+      "id": "como-defenderse-si-te-sacrifican-axh7",
+      "heading": "Cómo defenderte si tu rival intenta Axh7+ contra tu enroque",
+      "level": 2,
+      "paragraphs": [
+        "La mejor defensa es preventiva: cuando el blanco avanza e4–e5 expulsando tu caballo de f6, busca contrajuego inmediato en el centro con ...c5 o ...f6 antes de que pueda coordinar Ad3, Cg5 y Dh5.",
+        "Si el sacrificio ya se produjo, no entres en pánico: calcula con frialdad si tras 1...Rxh7 2.Cg5+ te conviene más 2...Rg8 (cuando tienes ...Af5 o ...Te8–Cf8 listos) o 2...Rg6 buscando bloquear la diagonal con ...f5."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Sacrificio Griego funciona también con el peón blanco todavía en e4 (y no en e5)?",
+      "answer": "Es mucho más difícil porque con el peón en e5 impides que el caballo negro vaya a f6 y cierras el acceso de piezas negras al flanco de rey. Con el peón en e4, el negro suele defenderse fácil con ...Cf6 o ...e5."
+    },
+    {
+      "question": "¿Qué hago si tras 1.Axh7+ el negro NO captura el alfil y juega 1...Rh8?",
+      "answer": "Si el negro rechaza el sacrificio con 1...Rh8, puedes retirar el alfil a d3 o c2 con un peón limpio de ventaja y un ataque excelente en el flanco de rey (por ejemplo con Dg4 o Dh5)."
+    },
+    {
+      "question": "¿Cuánto tiempo debo dedicar a calcular Axh7+ en una partida de 15+10?",
+      "answer": "Al tratarse de una decisión irreversible que entrega una pieza entera, merece invertir entre 2 y 3 minutos verificando las tres retiradas del Rey (Rg8, Rg6, Rh6) y comprobando que no haya una defensa como ...Af5."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

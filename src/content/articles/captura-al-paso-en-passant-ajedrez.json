@@ -1,0 +1,203 @@
+{
+  "id": 35,
+  "slug": "captura-al-paso-en-passant-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Captura al Paso (En Passant) en Ajedrez: Regla Exacta y Ejemplos",
+  "metaDescription": "Domina la jugada más malentendida del ajedrez: las 3 condiciones obligatorias para capturar al paso y por qué pierdes el derecho si esperas un turno.",
+  "primaryKeyword": "que es captura al paso en passant ajedrez",
+  "secondaryKeywords": [
+    "que es captura al paso en passant ajedrez paso a paso",
+    "que es captura al paso en passant ajedrez ejemplos",
+    "que es captura al paso en passant ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que es captura al paso en passant ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Amerous 15 Pulgadas",
+    "Fundamentos del Ajedrez Capablanca"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Peones en Fila 5 / Fila 4",
+    "kingHeightOrStandard": "Regla Oficial FIDE",
+    "levelOrAudience": "Principiantes y Club",
+    "techOrMaterial": "Captura Especial (a.p.)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La captura al paso (en passant) es una regla especial que permite a un peón capturar a un peón enemigo que acaba de avanzar dos casillas desde su posición inicial y se ha colocado justo a su lado. Para que sea legal deben cumplirse tres condiciones: tu peón debe estar en la quinta fila (cuarta si eres negras), el peón rival debe haber saltado dos casillas en ese mismo turno y debes ejecutar la captura inmediatamente.",
+  "verdictBullets": [
+    "Solo ocurre entre peones: nunca puedes capturar al paso con un caballo, alfil, torre o dama.",
+    "El peón que captura acaba en la casilla vacía que el peón rival saltó (por ejemplo, de e5 a d6).",
+    "Si no capturas al paso en la jugada inmediatamente siguiente, pierdes ese derecho para siempre.",
+    "Es una jugada opcional, salvo que sea la única forma legal de evitar un jaque o ahogado."
+  ],
+  "comparisonTable": {
+    "caption": "Requisitos obligatorios para ejecutar la captura al paso con blancas y con negras",
+    "headers": [
+      "Condición",
+      "Con Piezas Blancas",
+      "Con Piezas Negras",
+      "Motivo Reglamentario"
+    ],
+    "rows": [
+      [
+        "Fila de tu peón atacante",
+        "Fila 5 (ej: e5)",
+        "Fila 4 (ej: d4)",
+        "Debe vigilar la casilla de paso (6ª o 3ª)"
+      ],
+      [
+        "Movimiento del peón rival",
+        "Avance doble de 7ª a 5ª (ej: d7-d5)",
+        "Avance doble de 2ª a 4ª (ej: e2-e4)",
+        "Evita burlar la vigilancia del peón avanzado"
+      ],
+      [
+        "Momento de ejecución",
+        "Turno inmediatamente siguiente",
+        "Turno inmediatamente siguiente",
+        "Si juegas otra cosa, caduca el derecho"
+      ],
+      [
+        "Casilla final del peón",
+        "Fila 6 (ej: exd6 a.p.)",
+        "Fila 3 (ej: dxe3 a.p.)",
+        "Como si el rival hubiera avanzado solo 1 casilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amerous Ajedrez Magnético de Madera 15 Pulgadas (38 cm)",
+      "badge": "Tablero Práctico de Estudio",
+      "bestFor": "Practicar reglas especiales y partidas en casa o viaje sin que se muevan los peones",
+      "sizeOrFormat": "Tablero de madera plegable 38 x 38 cm con imanes ocultos",
+      "materialOrTech": "Madera natural magnética",
+      "levelOrStandard": "Principiantes y familias",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Superficie amplia para ver con claridad las filas 4 y 5 en medio juego",
+        "Imanes integrados que estabilizan los peones durante capturas",
+        "Incluye dos damas adicionales para coronaciones",
+        "Compartimento interior forrado para guardar las 34 piezas"
+      ],
+      "pros": [
+        "Fácil de transportar y abrir en cualquier mesa",
+        "Piezas Staunton claras que no confunden al practicar táctica",
+        "Buena relación tamaño-portabilidad"
+      ],
+      "cons": [
+        "No lleva coordenadas impresas en los bordes",
+        "Tamaño menor que un tablero oficial de torneo Nº 5"
+      ],
+      "analysis": "Para entender visualmente jugadas especiales como la captura al paso, nada supera reproducir el ejemplo sobre un tablero físico. El Amerous de 15 pulgadas ofrece el tamaño justo para que un padre o monitor muestre el avance `d7-d5` junto al peón blanco en `e5` y explique por qué el peón blanco salta en diagonal a `d6` retirando al peón negro de `d5`.",
+      "queryES": "amerous ajedrez magnetico madera 15 pulgadas",
+      "queryUS": "amerous magnetic wooden chess set 15 inch"
+    },
+    {
+      "name": "Fundamentos del Ajedrez (José Raúl Capablanca)",
+      "badge": "Clásico Imprescindible",
+      "bestFor": "Principiantes que quieren aprender reglas, finales y estrategia desde la base",
+      "sizeOrFormat": "Tapa blanda en español",
+      "materialOrTech": "Libro de texto clásico revisado en notación algebraica",
+      "levelOrStandard": "Principiante a 1500 ELO",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Explica todas las reglas básicas, capturas especiales y finales elementales",
+        "Escrito por el tercer campeón mundial de la historia",
+        "Ejemplos claros de rupturas de peones en el centro",
+        "Lectura directa sin adornos innecesarios"
+      ],
+      "pros": [
+        "Claridad legendaria para explicar por qué existen las reglas de peones",
+        "Excelente capítulo inicial sobre finales básicos de reyes y peones",
+        "Muy económico y compacto"
+      ],
+      "cons": [
+        "Algunos ejemplos posicionales exigen concentración y tablero al lado",
+        "No tiene ilustraciones infantiles"
+      ],
+      "analysis": "Capablanca dedicó las primeras páginas de Fundamentos del Ajedrez a dejar cristalinas las reglas que más dudas generan en principiantes, incluida la captura al paso y su impacto en la creación de peones pasados.",
+      "queryES": "fundamentos del ajedrez capablanca",
+      "queryUS": "chess fundamentals capablanca spanish"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-historico-de-la-regla",
+      "heading": "Por qué se inventó la captura al paso en el ajedrez",
+      "level": 2,
+      "paragraphs": [
+        "Hasta el siglo XV, los peones solo podían avanzar una casilla en su primer movimiento. Para agilizar las aperturas, se introdujo el avance inicial de dos casillas (`e2-e4` o `d7-d5`). Sin embargo, surgió un problema injusto: un peón avanzado hasta la quinta fila ya no podía evitar que el peón rival «se colara» a su lado sin riesgo de ser capturado.",
+        "La captura al paso (*en passant* en francés) nació precisamente para impedir esa trampa: si tu peón ya controlaba la casilla `d6`, el rival no puede saltarla impunemente moviendo de `d7` a `d5`. Tienes derecho a capturarlo «al paso» como si hubiera avanzado una sola casilla."
+      ]
+    },
+    {
+      "id": "ejemplo-paso-a-paso-en-notacion",
+      "heading": "Ejemplo paso a paso con notación algebraica",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que las blancas tienen un peón en `e5` tras haber jugado `1.e4 e6 2.e5`. Ahora las negras deciden atacar el centro jugando `2...d5`, moviendo su peón dos casillas desde `d7` hasta `d5`.",
+        "En este instante exacto, el peón blanco en `e5` puede capturar al peón negro en `d5` moviéndose en diagonal hacia la casilla vacía `d6` y retirando el peón negro de `d5`. En la planilla se anota `3.exd6` (a menudo acompañado de `a.p.` o `e.p.`). Si las blancas juegan `3.Cf3` en lugar de capturar, en la jugada 4 ya NO podrán capturar al paso."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si el peón negro ya había llegado a d6 en un turno anterior y luego avanza a d5, NO hay captura al paso porque solo avanzó una casilla."
+      }
+    },
+    {
+      "id": "errores-frecuentes-con-en-passant",
+      "heading": "Los 4 errores más frecuentes con la captura al paso",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en torneos escolares se producen discusiones por malinterpretar esta regla. Tener claros estos cuatro puntos evita cualquier malentendido sobre el tablero:"
+      ],
+      "bullets": [
+        "Error 1: Intentar capturar al paso con un alfil o una dama. Solo los peones tienen esa facultad.",
+        "Error 2: Dejar el peón en d5 en lugar de avanzar a d6. Tu peón siempre termina en la casilla que el rival saltó.",
+        "Error 3: Esperar dos jugadas para capturar al paso. Solo vale en la respuesta inmediata.",
+        "Error 4: Creer que es obligatorio capturar al paso. Como cualquier captura en ajedrez, es voluntaria (salvo que sea tu única jugada legal para salir de jaque)."
+      ]
+    },
+    {
+      "id": "truco-tactico-con-captura-al-paso",
+      "heading": "Cuándo la captura al paso es una trampa táctica",
+      "level": 2,
+      "paragraphs": [
+        "En finales de peones, la captura al paso puede decidir la partida de forma inesperada. A veces un jugador avanza dos casillas (`...f5`) pensando que su cadena de peones queda cerrada y bloqueada, olvidando que el rival en `g5` puede jugar `gxf6!` al paso para abrir la columna y coronar primero.",
+        "También ocurre el caso contrario: si capturas al paso con `exd6`, desaparecen de golpe dos peones de la fila 5, lo que puede abrir una fila horizontal y dejar a tu propio Rey en jaque si hay una torre o dama rival esperando."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer captura al paso si el rival avanzó su peón una sola casilla?",
+      "answer": "No. La captura al paso solo es legal cuando el peón enemigo avanza exactamente dos casillas desde su casilla inicial (fila 2 para blancas, fila 7 para negras) en ese mismo turno."
+    },
+    {
+      "question": "¿Qué pasa si al capturar al paso dejo a mi propio Rey en jaque?",
+      "answer": "Es ilegal. Igual que cualquier otra jugada, no puedes ejecutar una captura al paso si al retirar los dos peones de la fila queda descubierta una amenaza directa contra tu Rey."
+    },
+    {
+      "question": "¿La captura al paso da jaque o jaque mate si descubre una pieza?",
+      "answer": "Sí. De hecho, existen famosos mates en ajedrez ejecutados mediante una captura al paso que abre una diagonal o columna decisiva contra el Rey rival."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

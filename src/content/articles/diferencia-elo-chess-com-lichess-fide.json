@@ -1,0 +1,211 @@
+{
+  "id": 203,
+  "slug": "diferencia-elo-chess-com-lichess-fide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tableros-electronicos",
+  "title": "Diferencia Real entre el ELO de Chess.com, Lichess y FIDE",
+  "metaDescription": "Tabla de equivalencias aproximadas entre puntuaciones Glicko-2 (Lichess), Glicko-1 (Chess.com) y ELO oficial FIDE presencial.",
+  "primaryKeyword": "diferencia elo chess.com lichess y fide",
+  "secondaryKeywords": [
+    "diferencia elo chess.com lichess y fide paso a paso",
+    "diferencia elo chess.com lichess y fide ejemplos",
+    "diferencia elo chess.com lichess y fide principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver diferencia elo chess.com lichess y fide con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Chessnut Air",
+    "DGT 2500"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Glicko-1 / Glicko-2 / FIDE",
+    "kingHeightOrStandard": "Escala 400 - 2800+ ELO",
+    "levelOrAudience": "Jugadores Online y Club",
+    "techOrMaterial": "Comparativa Estadística"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las puntuaciones de Lichess suelen ser entre 200 y 350 puntos más altas que las de Chess.com en niveles aficionados e intermedios, porque Lichess parte de 1500 puntos iniciales con el sistema Glicko-2 mientras que Chess.com permite arrancar desde 400, 800 o 1200 con Glicko-1. Por su parte, el ELO FIDE presencial suele situarse cerca del nivel de rápidas de Chess.com o unos 100 a 200 puntos por debajo en rangos inferiores a 1800.",
+  "verdictBullets": [
+    "Un jugador de 1500 en rápidas de Lichess equivale aproximadamente a 1150-1250 en Chess.com.",
+    "A partir de 2100-2200 puntos, la brecha entre Lichess y Chess.com se reduce progresivamente.",
+    "Desde marzo de 2024, la FIDE elevó su suelo mínimo oficial de 1000 a 1400 puntos ELO.",
+    "La visión en 3D sobre tablero físico exige adaptación respecto a la pantalla 2D."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia orientativa entre Chess.com (Rápidas), Lichess (Rápidas) y ELO FIDE Clásico",
+    "headers": [
+      "Perfil de Jugador",
+      "Chess.com (Rápidas)",
+      "Lichess (Rápidas)",
+      "ELO FIDE (Post-2024)",
+      "Nivel de Juego"
+    ],
+    "rows": [
+      [
+        "Principiante",
+        "600 - 850",
+        "950 - 1200",
+        "Sin ELO / < 1400",
+        "Aprende táctica básica y evita colgar piezas"
+      ],
+      [
+        "Aficionado habitual",
+        "1000 - 1250",
+        "1350 - 1550",
+        "1400 - 1500",
+        "Conoce aperturas y mates elementales"
+      ],
+      [
+        "Jugador de club medio",
+        "1400 - 1650",
+        "1700 - 1900",
+        "1550 - 1750",
+        "Calcula variantes de 3-4 jugadas y finales básicos"
+      ],
+      [
+        "Jugador fuerte de club",
+        "1800 - 2050",
+        "2000 - 2200",
+        "1850 - 2050",
+        "Sólido repertorio y técnica posicional consistente"
+      ],
+      [
+        "Candidato / Maestro",
+        "2200 - 2450",
+        "2300 - 2500",
+        "2150 - 2350",
+        "Nivel de maestro nacional o FIDE"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chessnut Air Tablero de Ajedrez Electrónico de Madera",
+      "badge": "Puente Online a Presencial",
+      "bestFor": "Jugadores online que quieren trasladar su ELO de pantalla al tablero 3D real",
+      "sizeOrFormat": "Tablero 33 x 33 cm / Escaque 35 mm",
+      "materialOrTech": "Madera real con sensores RFID y LEDs",
+      "levelOrStandard": "Compatible con Lichess y Chess.com",
+      "priceRange": "180 - 230 €/$",
+      "keySpecs": [
+        "Sincronización directa con partidas puntuadas de Chess.com y Lichess",
+        "Piezas Staunton físicas para entrenar la visión espacial tridimensional",
+        "Lectura RFID instantánea sin errores al mover"
+      ],
+      "pros": [
+        "Elimina la pérdida de nivel que sufren muchos jugadores al pasar del móvil al club",
+        "Permite jugar partidas rápidas 15+10 con tacto real de madera"
+      ],
+      "cons": [
+        "Requiere conexión Bluetooth con teléfono o tableta",
+        "No recomendable para ritmos bullet de 1 minuto"
+      ],
+      "analysis": "Uno de los choques más habituales al debutar en un torneo FIDE tras subir en Chess.com o Lichess es la pérdida de visión espacial: en una pantalla 2D ves todas las diagonales de un vistazo, mientras que sobre piezas reales de madera en 3D es fácil pasar por alto un alfil en b7. Jugar tus partidas diarias de Lichess sobre un tablero inteligente como el Chessnut Air resuelve esa transición de forma natural, entrenando tu cerebro en perspectiva real mientras sigues compitiendo por puntos online.",
+      "queryES": "Chessnut Air tablero ajedrez electronico",
+      "queryUS": "Chessnut Air electronic chess board"
+    },
+    {
+      "name": "DGT 2500 Reloj de Ajedrez Oficial FIDE",
+      "badge": "Estándar Torneo FIDE",
+      "bestFor": "Jugadores que se preparan para conseguir o subir su primer ELO FIDE presencial",
+      "sizeOrFormat": "198 x 110 x 59 mm",
+      "materialOrTech": "Carcasa ABS / Pantalla LCD alto contraste",
+      "levelOrStandard": "Homologado FIDE Oficial",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "30 ritmos oficiales preprogramados incluyendo 90+30 clásico",
+        "Barra visual de bandera aprobada por la FIDE",
+        "Autonomía superior a 4.000 horas con pilas AA"
+      ],
+      "pros": [
+        "Te acostumbra a gestionar el tiempo físico y pulsar la palanca tras anotar la jugada",
+        "Exactamente el mismo reloj que encontrarás en tu primer abierto federado"
+      ],
+      "cons": [
+        "Sin conexión a tableros electrónicos",
+        "Uso exclusivo para partidas presenciales"
+      ],
+      "analysis": "Competir por ELO FIDE exige dominar el ritmo clásico de 90 minutos más 30 segundos de incremento, anotar las jugadas en planilla y pulsar el reloj físico con la misma mano con la que mueves las piezas. Entrenar en casa o en el club con el DGT 2500 evita errores de principiante en apuros de tiempo y te familiariza con la lectura de minutos y segundos oficial antes de sentarte en tu primer torneo puntuable.",
+      "queryES": "DGT 2500 reloj ajedrez",
+      "queryUS": "DGT 2500 chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-coinciden-las-escalas",
+      "heading": "Por qué Lichess, Chess.com y la FIDE marcan números tan distintos",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comparar puntuaciones es pensar que '1500 ELO' significa la misma fuerza de juego en cualquier plataforma. En realidad, el ELO no es una medida absoluta como los metros o los kilos, sino una escala relativa que depende de tres factores: la fórmula matemática empleada, el punto de partida de los jugadores nuevos y el grupo de rivales contra el que compites.",
+        "Chess.com utiliza una adaptación del algoritmo Glicko-1 y pregunta al usuario nuevo cuál es su experiencia, asignándole un punto de partida de 400, 800, 1200 o 1600 puntos. Lichess emplea el algoritmo más moderno Glicko-2 y sitúa absolutamente a todos los usuarios nuevos en 1500 puntos con una alta desviación inicial. Ese desplazamiento de la media poblacional explica por sí solo por qué un mismo jugador marca 1200 en Chess.com y 1520 en Lichess el mismo día."
+      ],
+      "callout": {
+        "label": "Dato Estadístico",
+        "text": "Un jugador situado exactamente en el percentil 50 (la mediana de jugadores activos) ronda los 800-900 puntos en rápidas de Chess.com, mientras que en Lichess ese mismo percentil 50 se ubica cerca de los 1500 puntos."
+      }
+    },
+    {
+      "id": "diferencias-por-ritmo-de-juego",
+      "heading": "Por qué tu ELO cambia entre Blitz, Rápidas y Clásicas",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la misma plataforma también existen diferencias notables entre modalidades. En Chess.com, por ejemplo, el pool de jugadores de Blitz (3+2 o 5+0) suele ser más duro y experimentado que el de Rápidas (10+0 o 15+10), donde entran más aficionados recientes. Por eso es frecuente tener 1450 en Rápidas y 1250 en Blitz sin haber empeorado como jugador.",
+        "En el ámbito presencial de la FIDE sucede algo parecido: muchos jugadores veteranos de club poseen un ELO FIDE Clásico sólido de 1850 tras décadas jugando a 90+30, pero en blitz online no pasan de 1600 porque no están acostumbrados a mover el ratón con velocidad ni a jugar aperturas agresivas con poco tiempo de reflexión."
+      ]
+    },
+    {
+      "id": "cambio-elo-fide-2024",
+      "heading": "El cambio de la FIDE en 2024: nuevo suelo en 1400 puntos",
+      "level": 2,
+      "paragraphs": [
+        "Si consultas tablas de equivalencias antiguas publicadas antes de 2024, verás cifras que ya no encajan con la realidad actual de los torneos. En marzo de 2024, la FIDE aplicó una compresión general de su lista para corregir la deflación acumulada durante años y elevó el ELO mínimo oficial desde 1000 hasta 1400 puntos.",
+        "Todos los jugadores que tenían entre 1000 y 1999 puntos FIDE recibieron un ajuste proporcional al alza (por ejemplo, alguien de 1200 pasó automáticamente a unos 1520 puntos). Como consecuencia directa, la antigua brecha enorme frente a Lichess se ha estrechado en el tramo de jugadores de club: hoy un jugador con 1500 FIDE suele rendir alrededor de 1200-1350 en rápidas de Chess.com y 1550-1650 en Lichess."
+      ]
+    },
+    {
+      "id": "como-convertir-elo-online-en-fide-real",
+      "heading": "Cómo trasladar tu puntuación online a un torneo presencial sin perder fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados que alcanzan 1500 en Chess.com se llevan una sorpresa en su primer torneo federado al caer ante rivales que aparentemente tienen menos nivel teórico. La causa rara vez es la falta de conocimientos, sino tres hábitos propios del juego online: la falta de costumbre con la perspectiva 3D de las piezas físicas, la ausencia de flechas de colores dibujadas sobre el tablero y la gestión psicológica de partidas de tres horas de duración.",
+        "Para que tu ELO FIDE refleje tu capacidad real desde el primer bloque de partidas, conviene jugar al menos dos partidas semanales de ritmo lento (15+10 o 30+0) sobre un tablero físico de tamaño club o electrónico, anotando las jugadas a mano y revisando tus errores tácticos sin depender de la barra de evaluación instantánea."
+      ],
+      "bullets": [
+        "Practica el cálculo en tableros físicos reales sin dibujar flechas mentales ni usar pre-moves.",
+        "Acostúmbrate a ritmos de al menos 15+10 o 30+0 antes de debutar en clásicos de 90+30.",
+        "Revisa tus partidas anotadas en papel para detectar dónde bajó tu concentración."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi ELO en Lichess es 300 puntos más alto que en Chess.com?",
+      "answer": "Se debe a que Lichess inicia a todos los jugadores en 1500 puntos usando la fórmula Glicko-2, mientras que Chess.com utiliza Glicko-1 y permite empezar desde 400 u 800 puntos. No significa que juegues mejor en una web que en otra, sino que ambas escalas tienen un punto central diferente."
+    },
+    {
+      "question": "¿Cuánto ELO en Chess.com necesito para conseguir 1400 o 1500 FIDE?",
+      "answer": "Con el nuevo suelo FIDE vigente desde 2024 en 1400 puntos, un jugador que se mantenga estable entre 1150 y 1350 en rápidas de Chess.com (o 1450-1650 en Lichess) suele tener nivel suficiente para obtener un primer bloque FIDE cercano a los 1400-1500 puntos si se adapta bien al tablero físico."
+    },
+    {
+      "question": "¿Qué sistema es más preciso para medir mi progreso real: Chess.com, Lichess o FIDE?",
+      "answer": "El ELO FIDE clásico sigue siendo la referencia más fiable en torneos serios porque las partidas duran horas, no hay distracciones ni trampas informáticas fáciles y los rivales juegan al máximo. Para medir tu evolución semanal desde casa, tanto Chess.com como Lichess son igual de precisos siempre que compares tu evolución dentro de la misma plataforma y el mismo ritmo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

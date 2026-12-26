@@ -1,0 +1,201 @@
+{
+  "id": 244,
+  "slug": "que-es-precision-caps-en-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tableros-electronicos",
+  "title": "Qué Significa el Porcentaje de Precisión en tus Partidas de Ajedrez",
+  "metaDescription": "Cómo interpretar correctamente una precisión del 70%, 85% o 95% según la complejidad táctica de la partida y por qué no siempre refleja tu nivel real.",
+  "primaryKeyword": "que significa precision en analisis ajedrez",
+  "secondaryKeywords": [
+    "que significa precision en analisis ajedrez paso a paso",
+    "que significa precision en analisis ajedrez ejemplos",
+    "que significa precision en analisis ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que significa precision en analisis ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Chessnut Evo",
+    "El Método Zugzwang"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Métrica CAPS / ACPL (Lichess y Chess.com)",
+    "kingHeightOrStandard": "Escala 0% a 100% según pérdida de evaluación",
+    "levelOrAudience": "Jugadores online que analizan sus partidas",
+    "techOrMaterial": "Comparación contra Stockfish en cada turno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de precisión (CAPS en Chess.com o Accuracy en Lichess) mide cuánto se acercaron tus jugadas a las recomendaciones de un motor como Stockfish. No equivale al porcentaje de jugadas 'perfectas', sino a una fórmula basada en la pérdida media de probabilidad de victoria en cada turno. Una partida simple con muchos cambios de piezas puede dar un 92% fácilmente, mientras una batalla táctica salvaje puede ganarse con un 76%.",
+  "verdictBullets": [
+    "Sacar un 95% de precisión en una partida corta y simétrica no significa haber jugado como un Gran Maestro.",
+    "La precisión depende muchísimo de cuánto te complique la vida tu rival.",
+    "Un solo blunder grave en una partida de 20 jugadas hunde más el porcentaje que en una partida de 60 jugadas.",
+    "Mide tu progreso por la tendencia mensual de errores graves (blunders) y pérdida media de centipeones (ACPL), no por una partida suelta."
+  ],
+  "comparisonTable": {
+    "caption": "Interpretación práctica del porcentaje de precisión según el tipo de partida",
+    "headers": [
+      "Rango de precisión",
+      "Lectura habitual",
+      "Contexto típico",
+      "Qué revisar primero"
+    ],
+    "rows": [
+      [
+        "90% – 99%",
+        "Muy alta (sin errores graves)",
+        "Partidas teóricas cortas, cambios masivos o rival pasivo",
+        "Comprobar si hubo jugadas difíciles reales"
+      ],
+      [
+        "80% – 89%",
+        "Sólida de club",
+        "Buena partida con 1–2 errores menores o imprecisiones",
+        "Revisar el momento crítico del medio juego"
+      ],
+      [
+        "65% – 79%",
+        "Irregular / Táctica compleja",
+        "Batallas agudas con sacrificios o 1 blunder costoso",
+        "Analizar qué táctica se escapó"
+      ],
+      [
+        "Menos del 65%",
+        "Muchos errores tácticos",
+        "Apuros de tiempo o múltiples piezas colgadas",
+        "Aplicar protocolo anti-blunder y subir ritmo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chessnut Evo – Tablero Electrónico Inteligente con IA Integrada",
+      "badge": "Análisis Integrado",
+      "bestFor": "Entrenar partidas con estilo humano y revisar tu precisión directamente sobre madera sin PC",
+      "sizeOrFormat": "Tablero completo con pantalla táctil Android integrada",
+      "materialOrTech": "Sensores RFID + Stockfish + modelos de IA adaptativa (Maia)",
+      "levelOrStandard": "800–2400+ ELO",
+      "priceRange": "550 - 650 €/$",
+      "keySpecs": [
+        "Pantalla integrada con barra de evaluación y análisis post-partida",
+        "Permite jugar contra bots de estilo humano (Maia) por tramos de ELO",
+        "LEDs multicolor que muestran jugadas candidatas o errores"
+      ],
+      "pros": [
+        "No necesitas abrir el navegador para revisar dónde cayó tu precisión",
+        "Los bots adaptativos juegan como humanos reales de tu nivel, no como calculadoras frías",
+        "Excelente herramienta de estudio diario sin distracciones de internet"
+      ],
+      "cons": [
+        "Precio elevado de gama alta",
+        "La pantalla lateral puede distraer si no la ocultas durante la partida"
+      ],
+      "analysis": "El Chessnut Evo permite jugar una partida tranquila en casa contra un bot humanizado de 1400 o 1700 ELO y, al terminar, ver en la propia pantalla lateral exactamente en qué jugada cayó tu evaluación sin tener que interpretar métricas confusas.",
+      "queryES": "Chessnut Evo tablero ajedrez electronico",
+      "queryUS": "Chessnut Evo electronic chess board"
+    },
+    {
+      "name": "El Método Zugzwang – Daniel Muñoz",
+      "badge": "Guía de Progreso Real",
+      "bestFor": "Aprender a evaluar tu evolución real más allá de los números de una partida aislada",
+      "sizeOrFormat": "Tapa blanda, ~220 páginas",
+      "materialOrTech": "Manual de entrenamiento en español",
+      "levelOrStandard": "1000–1650 ELO",
+      "priceRange": "18 - 24 €/$",
+      "keySpecs": [
+        "Explica cómo analizar tus propias partidas sin depender ciegamente del módulo",
+        "Ayuda a detectar debilidades reales (aperturas, táctica o finales)",
+        "Enfoque práctico para adultos"
+      ],
+      "pros": [
+        "Te quita la obsesión por las cifras cosméticas y te centra en el aprendizaje",
+        "Metodología clara y fácil de aplicar cada semana",
+        "Muy útil para subir de nivel de forma constante"
+      ],
+      "cons": [
+        "No es un libro de ejercicios tácticos puros",
+        "Orientado a jugadores aficionados, no a maestros"
+      ],
+      "analysis": "Obsesionarse con sacar un 90% en cada partida lleva a jugar de forma cobarde cambiando todas las piezas. El Método Zugzwang te enseña a usar el análisis como herramienta de diagnóstico real.",
+      "queryES": "El metodo Zugzwang Daniel Munoz ajedrez",
+      "queryUS": "chess training plan book adult improvers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-calcula-precision-caps",
+      "heading": "Cómo calculan realmente la precisión Chess.com y Lichess",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el sistema CAPS de Chess.com como el cálculo de Accuracy de Lichess comparan la posición antes y después de cada movimiento usando Stockfish. Lo que miden no es si acertaste la primera línea exacta del módulo, sino cuánto porcentaje de probabilidad de ganar perdiste con tu jugada.",
+        "Por ejemplo, si estás ganando por +8.0 (una dama de ventaja) y juegas una jugada tranquila que baja la evaluación a +6.5, tu probabilidad de victoria sigue siendo del 99%, por lo que tu precisión apenas sufre. En cambio, en una posición igualada (0.0), pasar a -1.5 hunde tu puntuación mucho más."
+      ],
+      "callout": {
+        "label": "Por qué un 95% puede ser engañoso",
+        "text": "Si juegas una Apertura Española donde ambos cambian damas y torres en la jugada 14 y pactan tablas, ambos jugadores obtendrán un 94-97% de precisión aunque no hayan calculado ni una sola variante difícil."
+      }
+    },
+    {
+      "id": "por-que-baja-tu-precision-cuando-atacas",
+      "heading": "Por qué las partidas tácticas tienen menor precisión",
+      "level": 2,
+      "paragraphs": [
+        "En una posición compleja con ataques en flancos opuestos, existen decenas de jugadas posibles y la diferencia entre la mejor jugada y la segunda mejor puede ser de 150 centipeones. Incluso los Grandes Maestros suelen rondar el 78–85% en partidas muy agudas.",
+        "Si intentas jugar solo para 'proteger tu porcentaje de precisión' eligiendo siempre cambios seguros, evitarás riesgos necesarios y aprenderás menos ajedrez dinámico."
+      ]
+    },
+    {
+      "id": "como-usar-la-precision-de-forma-inteligente",
+      "heading": "Qué métricas mirar en lugar de obsesionarte con el % diario",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de mirar el porcentaje de una partida aislada, revisa tu promedio de precisión en bloques de 30 o 50 partidas del mismo ritmo (por ejemplo, 15+10). Si hace tres meses promediabas 72% y hoy estás en 79% con menos blunders por partida, tu progreso es real.",
+        "También es muy útil revisar el 'Estimated Game Rating' con cautela: es una estimación entretenida, pero tu nivel real siempre lo marca tu puntuación ELO estable tras decenas de partidas."
+      ],
+      "bullets": [
+        "Compara precisión solo entre partidas de duración y complejidad parecidas.",
+        "Fíjate en la gráfica de evaluación: busca los 'escalones' bruscos donde cambió el resultado.",
+        "Analiza tus propias ideas antes de encender la barra del motor."
+      ]
+    },
+    {
+      "id": "precision-y-deteccion-de-trampas-online",
+      "heading": "Precisión alta vs juego asistido por ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores sospechan automáticamente si un rival saca un 94% de precisión en una partida. Sin embargo, las plataformas modernas no detectan ayudas externas por una sola partida con porcentaje alto, sino analizando decenas de partidas y tiempos de respuesta constantes en jugadas complejas.",
+        "Si pierdes contra alguien que tuvo un 92%, lo más productivo es revisar en qué jugada cometiste el primer error grave que le dejó el camino despejado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tener un 98% de precisión significa que mi rival hizo trampa con un módulo?",
+      "answer": "No necesariamente. Si la partida duró 18 jugadas y cometiste un error grave temprano que dejó al rival jugadas obvias de captura y mate, cualquiera de 1000 ELO puede lograr un 97-98% en esa partida."
+    },
+    {
+      "question": "¿Por qué Lichess y Chess.com dan porcentajes distintos para la misma partida?",
+      "answer": "Porque cada plataforma utiliza una fórmula matemática diferente para convertir la pérdida de centipeones (ACPL) en porcentaje de 0 a 100, además de analizar con distintas profundidades de Stockfish."
+    },
+    {
+      "question": "¿Qué porcentaje de precisión es normal para un jugador de 1200 ELO?",
+      "answer": "En partidas rápidas estándar de 10+5 o 15+10, un jugador de 1200 ELO suele moverse entre el 70% y el 82% de media, dependiendo de lo táctica que haya sido la partida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

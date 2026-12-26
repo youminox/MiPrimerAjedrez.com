@@ -1,0 +1,177 @@
+{
+  "id": 141,
+  "slug": "diferencia-jaque-jaque-mate-rey-ahogado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Diferencia entre Jaque, Jaque Mate y Rey Ahogado (Tablas)",
+  "metaDescription": "Cómo salir de un jaque (mover, cubrir o capturar) y cómo evitar el error clásico de ahogar al rival cuando tienes Dama de ventaja.",
+  "primaryKeyword": "diferencia entre jaque jaque mate y rey ahogado",
+  "secondaryKeywords": [
+    "diferencia entre jaque jaque mate y rey ahogado paso a paso",
+    "diferencia entre jaque jaque mate y rey ahogado ejemplos",
+    "diferencia entre jaque jaque mate y rey ahogado principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver diferencia entre jaque jaque mate y rey ahogado con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Yellow Mountain Imports Travel",
+    "Bobby Fischer Te Enseña Ajedrez"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglas Fundamentales FIDE",
+    "kingHeightOrStandard": "Finales y Condición de Victoria",
+    "levelOrAudience": "Principiantes Absolutos y Niños",
+    "techOrMaterial": "Tablero de Aprendizaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En jaque, el Rey está amenazado directamente, pero dispone de al menos una jugada legal para escapar; en jaque mate, el Rey está en jaque y no existe ninguna jugada legal posible, por lo que la partida termina con victoria del atacante. En el rey ahogado, el Rey NO está en jaque, pero el jugador al que le toca mover no tiene ningún movimiento legal disponible con ninguna de sus piezas, terminando la partida en tablas (empate) inmediatas.",
+  "verdictBullets": [
+    "Ante un jaque existen tres defensas posibles: mover el Rey, cubrir con otra pieza o capturar la pieza atacante.",
+    "En jaque doble (dos piezas atacan al Rey a la vez), la única defensa legal es mover el Rey.",
+    "El rey ahogado ocurre siempre que el rival NO está en jaque pero no puede mover nada legalmente: es empate automático.",
+    "Para evitar ahogar al rival con ventaja de Dama, haz siempre jaques o deja al menos dos casillas libres al Rey enemigo."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla comparativa: Jaque vs Jaque Mate vs Rey Ahogado",
+    "headers": [
+      "Concepto",
+      "¿El Rey Está Amenazado?",
+      "¿Hay Jugadas Legales?",
+      "Resultado de la Partida",
+      "Qué Debe Hacer el Defensor"
+    ],
+    "rows": [
+      [
+        "Jaque",
+        "Sí (por 1 o 2 piezas)",
+        "Sí (al menos una)",
+        "La partida continúa",
+        "Mover Rey, cubrir o capturar"
+      ],
+      [
+        "Jaque Mate",
+        "Sí",
+        "Ninguna",
+        "Victoria (1-0 o 0-1)",
+        "Fin de la partida"
+      ],
+      [
+        "Rey Ahogado",
+        "No",
+        "Ninguna (en todo el tablero)",
+        "Tablas / Empate (½-½)",
+        "Fin de la partida en empate"
+      ],
+      [
+        "Jaque Doble",
+        "Sí (por 2 piezas a la vez)",
+        "Solo moviendo el Rey",
+        "Continúa (o mate si no escapa)",
+        "Mover el Rey obligatoriamente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yellow Mountain Imports Set de Ajedrez Magnético de Viaje",
+      "badge": "Ideal para Practicar Reglas",
+      "bestFor": "Principiantes y familias que quieren practicar finales básicos en cualquier lugar",
+      "sizeOrFormat": "25 x 25 cm plegable compacto",
+      "materialOrTech": "Plástico HIPS ligero con imanes y compartimento interior",
+      "levelOrStandard": "Iniciación y Viaje",
+      "priceRange": "18 - 25 €/$",
+      "keySpecs": [
+        "Piezas magnéticas estables para montar ejercicios de mate y ahogado",
+        "Coordenadas algebraicas claras para aprender a leer jugadas",
+        "Diseño Staunton tradicional fácil de distinguir desde el primer día",
+        "Caben todas las piezas dentro del tablero cerrado"
+      ],
+      "pros": [
+        "Ligero y resistente para llevar a clases o practicar en el sofá",
+        "Muy práctico para repetir ejercicios de Dama vs Rey sin que caigan piezas",
+        "Precio económico y buena legibilidad"
+      ],
+      "cons": [
+        "Tamaño pequeño (25 cm), pensado para aprendizaje o viaje más que para club",
+        "Sin plomo en las piezas (dependen del imán)"
+      ],
+      "analysis": "Practicar la diferencia entre jaque mate y rey ahogado resulta mucho más claro cuando colocas solo tres piezas en un tablero físico y mueves los Reyes con tus propias manos. Este set magnético de Yellow Mountain Imports es una herramienta muy cómoda para principiantes y niños porque incluye coordenadas en los bordes y mantiene las piezas sujetas aunque apoyes el tablero sobre las piernas. Montar posiciones sencillas como Rey blanco en g6, Dama en f6 y Rey negro en h8 te permitirá visualizar al instante por qué la jugada Dg7 es mate y Dg6 es rey ahogado.",
+      "queryES": "Yellow Mountain Imports ajedrez magnetico viaje",
+      "queryUS": "Yellow Mountain Imports magnetic travel chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-jaque-y-como-salir",
+      "heading": "Qué es el jaque y las 3 únicas formas de defenderse",
+      "level": 2,
+      "paragraphs": [
+        "El jaque se produce cuando una pieza enemiga ataca directamente la casilla donde se encuentra tu Rey. El reglamento prohíbe dejar al Rey en peligro o moverlo a una casilla atacada: en el turno siguiente al jaque, estás obligado a resolver la amenaza antes de hacer cualquier otra jugada.",
+        "Para recordar siempre cómo salir de un jaque, utiliza la regla mnemotécnica 'MCC': Mover, Cubrir o Capturar. Primero, ¿puedes Capturar la pieza que da jaque (con tu Rey si no está defendida, o con otra pieza tuya)? Segundo, ¿puedes Cubrir interponiendo un peón o pieza entre el atacante y tu Rey (no funciona si el jaque lo da un Caballo o si la pieza está pegada al Rey)? Tercero, ¿puedes Mover tu Rey a una casilla segura adyacente?"
+      ],
+      "callout": {
+        "label": "Regla del Jaque Doble",
+        "text": "Si dos piezas enemigas te dan jaque al mismo tiempo (por ejemplo, un Caballo que salta y descubre un ataque de Alfil o Torre), no puedes cubrir ni capturar ambas: la única jugada legal posible es mover el Rey."
+      }
+    },
+    {
+      "id": "cuando-es-jaque-mate",
+      "heading": "Cuándo se produce el jaque mate (y fin inmediato de la partida)",
+      "level": 2,
+      "paragraphs": [
+        "El jaque mate ocurre cuando tu Rey recibe jaque y ninguna de las tres opciones anteriores (Mover, Cubrir o Capturar) es posible. No hace falta 'comerse' al Rey en ajedrez: en el instante en que el Rey está atacado y no tiene escapatoria legal, la partida finaliza automáticamente con la victoria de quien dio el mate.",
+        "Un error típico de los principiantes es creer que un ataque al Rey es mate cuando todavía queda una pieza lejana (como un Alfil en la esquina o una Torre en la primera fila) capaz de capturar al atacante o bloquear la diagonal. Antes de celebrar el mate, comprueba siempre todo el tablero."
+      ]
+    },
+    {
+      "id": "que-es-el-rey-ahogado",
+      "heading": "El rey ahogado: la trampa que convierte una victoria en empate",
+      "level": 2,
+      "paragraphs": [
+        "El rey ahogado (stalemate en inglés) es la regla más cruel para quien va ganando y el salvavidas favorito de quien va perdiendo. Sucede cuando el jugador al que le toca mover NO tiene su Rey en jaque, pero ninguna de sus piezas (ni el Rey ni ningún peón u otra figura bloqueada) puede realizar una jugada legal sin poner al Rey en jaque.",
+        "Imagina que tienes Rey en f6 y Dama en g6, y el Rey negro está en h8 sin más piezas. Si juegas Dg6, la Dama no da jaque al Rey de h8, pero controla g8, g7 y h7. Al Rey negro le toca mover, no está en jaque y no tiene ninguna casilla adyacente segura. Resultado: Rey Ahogado, tablas (0,5 puntos para cada jugador) aunque tú tuvieras una Dama entera de ventaja."
+      ]
+    },
+    {
+      "id": "como-evitar-el-rey-ahogado-siempre",
+      "heading": "Cómo evitar el rey ahogado cuando tienes Dama o Torre de ventaja",
+      "level": 2,
+      "paragraphs": [
+        "Si vas ganando por mucho material y solo queda el Rey enemigo, aplica dos reglas infalibles para no ahogarlo nunca por accidente:",
+        "1. Haz jaques siempre que tengas dudas: si cada jugada tuya es jaque, es matemáticamente imposible provocar un rey ahogado (porque o escapa, o es jaque mate).",
+        "2. Si estás coronando un segundo peón o acercando tu propio Rey, comprueba visualmente antes de soltar la pieza que el Rey rival conserva al menos una casilla libre a la que moverse (por ejemplo, que pueda ir y venir entre a8 y b8 mientras tú traes el apoyo)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio decir 'jaque' en voz alta en una partida de torneo?",
+      "answer": "No. Según el reglamento oficial de la FIDE, anunciar el jaque en voz alta no es obligatorio y en torneos presenciales suele evitarse para no molestar a las mesas vecinas. En partidas amistosas o con niños sí es costumbre decirlo como cortesía."
+    },
+    {
+      "question": "¿Si mi rival tiene un peón bloqueado y su Rey no se puede mover, es rey ahogado?",
+      "answer": "Sí. Si su Rey no está en jaque, el Rey no tiene casillas legales y el peón está bloqueado por otra pieza delante sin poder avanzar ni capturar, el rival no tiene ninguna jugada legal en todo el tablero y la partida termina en tablas por ahogado."
+    },
+    {
+      "question": "¿Puedo enrocar para salir de un jaque?",
+      "answer": "No. El reglamento prohíbe realizar el enroque cuando tu Rey está actualmente en jaque, cuando pasa por una casilla atacada durante el recorrido o cuando termina en una casilla atacada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

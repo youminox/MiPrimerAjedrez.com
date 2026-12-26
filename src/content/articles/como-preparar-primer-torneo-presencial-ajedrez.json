@@ -1,0 +1,203 @@
+{
+  "id": 40,
+  "slug": "como-preparar-primer-torneo-presencial-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piezas-torneo-accesorios",
+  "title": "Cómo Prepararte para tu Primer Torneo Presencial FIDE o Escolar",
+  "metaDescription": "Lista práctica de qué llevar, cómo funciona el sistema suizo de emparejamientos, etiqueta en sala de juego y cómo controlar los nervios en la ronda 1.",
+  "primaryKeyword": "consejos para tu primer torneo presencial de ajedrez",
+  "secondaryKeywords": [
+    "consejos para tu primer torneo presencial de ajedrez paso a paso",
+    "consejos para tu primer torneo presencial de ajedrez ejemplos",
+    "consejos para tu primer torneo presencial de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver consejos para tu primer torneo presencial de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "WE Games Ultimate Tournament Set",
+    "House of Staunton Deluxe Tournament Bag"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Sistema Suizo / Rondas",
+    "kingHeightOrStandard": "Reglas de Sala FIDE",
+    "levelOrAudience": "Debutantes y Escolares",
+    "techOrMaterial": "Checklist y Etiqueta"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afrontar tu primer torneo presencial con tranquilidad, llega 20 minutos antes de la ronda 1, lleva un bolígrafo propio (si el ritmo es clásico), agua y algo ligero para comer, y recuerda dos reglas de oro en sala: «pieza tocada, pieza movida» y «pulsa el reloj con la misma mano con la que moviste la pieza». La mayoría de torneos usan el sistema suizo, por lo que tras la primera ronda jugarás siempre contra rivales de puntuación similar a la tuya.",
+  "verdictBullets": [
+    "No tienes que ganar todas las partidas: en sistema suizo todos juegan todas las rondas aunque pierdan.",
+    "Tocar una pieza tuya te obliga a moverla; tocar una pieza rival te obliga a capturarla si es legal.",
+    "Para colocar una pieza torcida en su casilla, di claramente «compongo» antes de tocarla.",
+    "Apaga por completo el teléfono móvil antes de entrar en la sala o te arriesgas a perder la partida por reglamento."
+  ],
+  "comparisonTable": {
+    "caption": "Checklist práctico y reglas de conducta antes y durante tu primer torneo presencial",
+    "headers": [
+      "Momento",
+      "Qué Hacer / Llevar",
+      "Regla FIDE Clave",
+      "Error de Debutante a Evitar"
+    ],
+    "rows": [
+      [
+        "Antes de salir de casa",
+        "Bolígrafo, botella de agua, identificación",
+        "Móvil apagado o fuera de sala",
+        "Dejar el móvil en silencio o vibración (sancionable)"
+      ],
+      [
+        "Al sentarte en la mesa",
+        "Saludar al rival y comprobar reloj/piezas",
+        "Blancas en el lado correcto del reloj",
+        "Empezar a mover sin que el árbitro dé la salida"
+      ],
+      [
+        "Durante la partida",
+        "Mover y pulsar reloj con la misma mano",
+        "Pieza tocada, pieza movida",
+        "Mover con derecha y pulsar con izquierda"
+      ],
+      [
+        "Al finalizar",
+        "Firmar ambas planillas y parar el reloj",
+        "Dejar piezas ordenadas en posición inicial",
+        "Levantarse sin firmar el resultado ante el árbitro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WE Games Ultimate Tournament Chess Set",
+      "badge": "Kit Completo de Práctica",
+      "bestFor": "Preparar en casa el tamaño exacto Staunton Nº 5 que encontrarás en torneos",
+      "sizeOrFormat": "Tablero enrollable de 50 cm + piezas plomadas + bolsa",
+      "materialOrTech": "Vinilo/silicona y plástico Staunton de torneo",
+      "levelOrStandard": "Torneo escolar y federado",
+      "priceRange": "35 - 49 €/$",
+      "keySpecs": [
+        "Escaques de tamaño oficial con coordenadas claras",
+        "Piezas plomadas con dos damas adicionales",
+        "Bolsa resistente para transportar tablero y reloj",
+        "Fácil de limpiar y prácticamente irrompible"
+      ],
+      "pros": [
+        "Te acostumbra a la visión 3D real frente a la pantalla del móvil",
+        "Incluye damas extra para coronaciones rápidas",
+        "Muy cómodo para llevar a clubes y quedadas"
+      ],
+      "cons": [
+        "En torneos oficiales el organizador suele poner los tableros, aunque es útil en abiertas",
+        "No incluye reloj digital"
+      ],
+      "analysis": "Muchos jugadores debutantes sufren un bajón inesperado en su primer torneo presencial simplemente porque están acostumbrados a mirar diagramas planos en 2D en el teléfono y les cuesta visualizar diagonales largas en 3D. Entrenar dos semanas antes con un set enrollable Staunton Nº 5 resuelve ese choque visual.",
+      "queryES": "we games ajedrez torneo enrollable",
+      "queryUS": "we games ultimate tournament chess set"
+    },
+    {
+      "name": "House of Staunton Deluxe Tournament Bag",
+      "badge": "Bolsa Oficial de Jugador",
+      "bestFor": "Llevar piezas, tablero enrollable, reloj DGT y cuaderno de anotación organizados",
+      "sizeOrFormat": "Bolsa acolchada de 60 x 23 cm con correa al hombro",
+      "materialOrTech": "Lona resistente con compartimentos internos",
+      "levelOrStandard": "Club y competición",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Bolsillo acolchado específico para reloj de ajedrez",
+        "Dos compartimentos con cremallera para piezas blancas y negras",
+        "Cintas elásticas inferiores para sujetar el tablero enrollable",
+        "Espacio interior para planillas, bolígrafos y botella pequeña"
+      ],
+      "pros": [
+        "Evita que el reloj se golpee contra las piezas en el trayecto",
+        "Todo tu material de torneo cabe en un solo bulto ligero",
+        "Cremalleras robustas pensadas para uso semanal"
+      ],
+      "cons": [
+        "Solo necesaria si ya tienes piezas y reloj propios",
+        "Pensada para tableros enrollables, no rígidos de madera"
+      ],
+      "analysis": "Si vas a jugar ligas por equipos o torneos escolares con frecuencia, una bolsa específica de torneo protege tu reloj y evita llegar a la ronda 1 buscando piezas sueltas por el fondo de la mochila.",
+      "queryES": "bolsa ajedrez torneo house of staunton",
+      "queryUS": "house of staunton deluxe tournament chess bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-sistema-suizo",
+      "heading": "Cómo funciona el sistema suizo (por qué no te eliminan si pierdes)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del tenis o el fútbol, en ajedrez casi nunca hay eliminación directa. La gran mayoría de torneos presenciales utilizan el sistema suizo a 5, 6, 7 o 9 rondas: todos los participantes juegan todas las rondas salvo que pidan un descanso previo (*bye*).",
+        "En la ronda 1 suelen enfrentarte a un rival mucho más fuerte o mucho más flojo (emparejamiento por orden de ELO). No te desanimes si pierdes la primera partida: en la ronda 2 jugarás contra alguien que también tenga 0 puntos, equilibrando el nivel de forma natural."
+      ]
+    },
+    {
+      "id": "reglas-de-oro-en-la-sala-de-juego",
+      "heading": "Etiqueta y reglas de sala que todo debutante debe conocer",
+      "level": 2,
+      "paragraphs": [
+        "En tu primera partida presencial notarás un silencio absoluto en la sala. Respetar cuatro normas básicas te evitará advertencias del árbitro y te permitirá centrarte en el tablero:"
+      ],
+      "bullets": [
+        "Pieza tocada, pieza movida: no apoyes la mano sobre un caballo mientras piensas; piensa con las manos en los muslos o sobre la mesa.",
+        "Una sola mano: mueve la pieza (o ejecuta el enroque `O-O`) y pulsa el reloj siempre con la misma mano.",
+        "Compongo: si un peón está mal centrado entre dos casillas, di «compongo» antes de tocarlo para recolocarlo sin obligación de moverlo.",
+        "Sin comentarios ni móviles: no hables con otros jugadores durante la partida y deja el teléfono completamente apagado en la mochila."
+      ],
+      "callout": {
+        "label": "Consejo de Club",
+        "text": "Si tu rival hace una jugada ilegal (por ejemplo, dejar su Rey en jaque), NO muevas tú. Para el reloj y levanta la mano suavemente para llamar al árbitro."
+      }
+    },
+    {
+      "id": "como-gestionar-los-nervios-en-ronda-1",
+      "heading": "Cómo controlar los nervios en tu primera partida oficial",
+      "level": 2,
+      "paragraphs": [
+        "Es completamente normal sentir el corazón acelerado cuando el árbitro dice «pueden poner en marcha los relojes» en la ronda 1. Para evitar cometer un error grave en las primeras diez jugadas, aplica una rutina física sencilla: respira hondo antes de jugar `1.e4` o `1.d4`, apoya la espalda en la silla y tómate al menos 30 segundos en cada jugada aunque parezca obvia.",
+        "Si juegas con anotación obligatoria, anota siempre DESPUÉS de realizar tu jugada sobre el tablero (nunca anotes antes de mover, pues el reglamento FIDE lo prohíbe salvo en ofertas de tablas)."
+      ]
+    },
+    {
+      "id": "que-hacer-entre-rondas",
+      "heading": "Qué hacer entre rondas y al terminar la partida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando termine tu partida, saluda al rival, firma ambas planillas comprobando que el resultado marcado (`1-0`, `0-1` o `½-½`) coincide en las dos copias, y deja las 32 piezas colocadas en su posición inicial antes de levantarte.",
+        "Entre rondas, sal a tomar el aire, hidrátate y evita comentar en voz alta tu partida dentro de la sala de juego donde otros compañeros siguen pensando."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que llevar mi propio tablero y reloj a un torneo presencial?",
+      "answer": "En la gran mayoría de torneos federados y escolares la organización aporta los tableros, piezas y relojes en todas las mesas. Solo conviene llevar tu propio set de práctica si quieres analizar partidas con amigos en la zona de descanso entre rondas."
+    },
+    {
+      "question": "¿Qué pasa si me quedo sin tiempo en el reloj?",
+      "answer": "Pierdes la partida automáticamente salvo en un caso especial: si tu rival no tiene material suficiente para darte jaque mate ni siquiera con tu peor colaboración posible (por ejemplo, le queda solo un Rey y un Alfil contra tu Rey), entonces la partida termina en tablas."
+    },
+    {
+      "question": "¿Puedo ofrecer tablas en cualquier momento?",
+      "answer": "Sí. La forma reglamentaria es realizar tu jugada sobre el tablero, decir suavemente «ofrezco tablas» antes de pulsar el reloj y luego pulsar el reloj. Tu rival puede pensar la oferta durante su tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-ajedrez-torneo-fide",
+    "tableros-ajedrez-enrollables-vinilo-silicona",
+    "piezas-ajedrez-staunton-plomadas-sueltas",
+    "notacion-algebraica-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

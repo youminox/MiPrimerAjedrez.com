@@ -1,0 +1,214 @@
+{
+  "id": 78,
+  "slug": "titulos-oficiales-fide-cm-mf-mi-gm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Títulos Oficiales FIDE Explicados: CM, MF, MI y Gran Maestro (GM)",
+  "metaDescription": "Requisitos exactos de ELO mínimo y normas internacionales necesarios para obtener cada título vitalicio de la Federación Internacional de Ajedrez.",
+  "primaryKeyword": "titulos oficiales fide ajedrez gm mi mf cm",
+  "secondaryKeywords": [
+    "titulos oficiales fide ajedrez gm mi mf cm paso a paso",
+    "titulos oficiales fide ajedrez gm mi mf cm ejemplos",
+    "titulos oficiales fide ajedrez gm mi mf cm principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver titulos oficiales fide ajedrez gm mi mf cm con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 3000",
+    "Curso de Entrenamiento Artur Yusupov"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Torneos Clásicos FIDE",
+    "kingHeightOrStandard": "ELO 2200 a 2500+ FIDE",
+    "levelOrAudience": "Jugadores de Club y Competición",
+    "techOrMaterial": "Reglamento Oficial de Títulos FIDE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1252,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cuatro títulos absolutos vitalicios de la FIDE —Candidato a Maestro (CM), Maestro FIDE (MF), Maestro Internacional (MI) y Gran Maestro (GM)— se conceden de por vida tras alcanzar un umbral de ELO clásico y, en el caso de MI y GM, completar además tres normas de torneo ante rivales titulados internacionales. Los requisitos van desde 2200 ELO directo para CM hasta 2500 ELO más tres normas de GM (con rendimiento de 2600+) para Gran Maestro.",
+  "verdictBullets": [
+    "CM (2200 ELO) y MF (2300 ELO) se obtienen de forma directa sin necesidad de normas de torneo.",
+    "MI (2400 ELO) y GM (2500 ELO) exigen además 3 normas internacionales en torneos de al menos 9 rondas.",
+    "Todos los títulos FIDE son vitalicios: no se pierden aunque tu ELO baje años después.",
+    "Las jugadoras disponen también de títulos femeninos paralelos (WCM, WMF, WMI, WGM) con umbrales 200 puntos inferiores."
+  ],
+  "comparisonTable": {
+    "caption": "Requisitos oficiales de ELO y normas para títulos absolutos y femeninos FIDE",
+    "headers": [
+      "Título FIDE",
+      "Siglas",
+      "ELO Mínimo Clásico",
+      "Normas Necesarias",
+      "Partidas Mínimas / Notas"
+    ],
+    "rows": [
+      [
+        "Candidato a Maestro",
+        "CM",
+        "2200",
+        "No requiere normas",
+        "Haber jugado al menos 30 partidas evaluadas FIDE"
+      ],
+      [
+        "Maestro FIDE",
+        "MF / FM",
+        "2300",
+        "No requiere normas",
+        "Haber jugado al menos 30 partidas evaluadas FIDE"
+      ],
+      [
+        "Maestro Internacional",
+        "MI / IM",
+        "2400",
+        "3 normas de MI (rendimiento >= 2450)",
+        "Mínimo 27 partidas en torneos de normas"
+      ],
+      [
+        "Gran Maestro",
+        "GM",
+        "2500",
+        "3 normas de GM (rendimiento >= 2600)",
+        "Mínimo 27 partidas; rivales de al menos 2 federaciones"
+      ],
+      [
+        "Gran Maestra Femenina",
+        "WGM",
+        "2300",
+        "3 normas de WGM (rendimiento >= 2400)",
+        "Título exclusivo para mujeres; compatible con títulos absolutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 3000 Reloj de Ajedrez Oficial FIDE",
+      "badge": "Reloj Homologado de Normas",
+      "bestFor": "Jugadores federados que entrenan ritmos clásicos oficiales de 90+30",
+      "sizeOrFormat": "155 × 115 × 65 mm / Pantalla LCD avanzada",
+      "materialOrTech": "Plástico ABS + conexión a tableros electrónicos DGT",
+      "levelOrStandard": "Homologado FIDE para torneos magistrales",
+      "priceRange": "75 - 95 €/$",
+      "keySpecs": [
+        "Muestra segundos desde el inicio de la partida",
+        "Compatible con ritmos de 2 o 3 controles (90'+30'+30\")",
+        "Conector lateral para tableros electrónicos de retransmisión"
+      ],
+      "pros": [
+        "El mismo reloj presente en los torneos donde se consiguen normas MI y GM",
+        "25 modos preprogramados y 5 ranuras de usuario personalizables",
+        "Botón de palanca silencioso y preciso en apuros de tiempo"
+      ],
+      "cons": [
+        "Más caro que el DGT 2500 si no necesitas conexión electrónica",
+        "Menú de configuración inicial algo técnico sin manual"
+      ],
+      "analysis": "Para aspirar a cualquier título oficial FIDE hay que acostumbrarse a jugar bajo controles de tiempo largos con incremento Fischer, típicamente 90 minutos para 40 jugadas más 30 minutos para el resto, con 30 segundos por movimiento desde la jugada 1. El DGT 3000 es el estándar presente en los grandes abiertos internacionales donde se logran normas de MI y GM. Practicar con él en casa o en el club te familiariza con la lectura de segundos y los cambios de control tras la jugada 40.",
+      "queryES": "DGT 3000 reloj ajedrez",
+      "queryUS": "DGT 3000 chess clock"
+    },
+    {
+      "name": "Curso de Entrenamiento de Artur Yusupov (Nivel 1: Fundamentos)",
+      "badge": "Manual de Maestros",
+      "bestFor": "Jugadores de 1500 a 2200 ELO que buscan dar el salto a nivel titulado",
+      "sizeOrFormat": "Tapa blanda / 24 capítulos con tests de puntuación",
+      "materialOrTech": "Método estructurado en cálculo, finales, táctica y estrategia",
+      "levelOrStandard": "De club avanzado a Maestro FIDE",
+      "priceRange": "22 - 30 €/$",
+      "keySpecs": [
+        "Escrito por el ex número 3 del mundo y entrenador de élite Artur Yusupov",
+        "Sistema de autoevaluación con puntuación objetiva por tema",
+        "Cubre desde finales técnicos hasta estructuras posicionales complejas"
+      ],
+      "pros": [
+        "Disciplina el cálculo profundo sin mover las piezas del tablero",
+        "Progresión realista hacia los 2200 ELO FIDE",
+        "Edición clara con diagramas bien explicados"
+      ],
+      "cons": [
+        "Exige estudio serio con tablero físico, no es lectura ligera",
+        "Algunas entregas de la serie tienen más disponibilidad en inglés que en español"
+      ],
+      "analysis": "Alcanzar los 2200 puntos ELO para convertirse en Candidato a Maestro exige eliminar lagunas básicas en finales de torres, cálculo de variantes forzadas y evaluación posicional. La serie de Artur Yusupov funciona como un plan universitario de ajedrez: cada capítulo exige resolver doce posiciones con reloj, midiendo de forma honesta si ya dominas el concepto antes de pasar al siguiente nivel.",
+      "queryES": "Artur Yusupov ajedrez libro entrenamiento",
+      "queryUS": "Artur Yusupov Build Up Your Chess"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-titulo-por-elo-y-titulo-por-normas",
+      "heading": "Títulos directos por ELO frente a títulos con normas",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que basta con superar los 2400 o 2500 puntos en la lista mensual de la FIDE para ser nombrado Maestro Internacional o Gran Maestro. En realidad, la FIDE divide sus títulos en dos categorías muy distintas: los de acceso directo (CM y MF) y los de acceso mixto mediante normas (MI y GM).",
+        "Para ser CM (2200) o MF (2300) solo necesitas alcanzar esa puntuación en una lista publicada —o incluso en mitad de un torneo si ya cumples el mínimo de 30 partidas evaluadas— y tramitar la solicitud a través de tu federación nacional. En cambio, para MI y GM necesitas demostrar tu fuerza en al menos tres torneos internacionales exigentes."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "Un jugador puede alcanzar 2510 ELO y seguir siendo Maestro Internacional si aún no ha completado sus tres normas oficiales de Gran Maestro."
+      }
+    },
+    {
+      "id": "que-es-exactamente-una-norma-de-gm-o-mi",
+      "heading": "Qué es exactamente una norma de GM o MI y cómo se consigue",
+      "level": 2,
+      "paragraphs": [
+        "Una norma es una actuación sobresaliente certificada por un Árbitro Internacional dentro de un torneo oficial de ritmo clásico (mínimo 120 minutos por jugador sumando tiempo base e incremento). No vale cualquier torneo de club: deben cumplirse requisitos estrictos de composición de rivales.",
+        "Para una norma de Gran Maestro, necesitas jugar al menos 9 rondas, enfrentarte a un mínimo de tres Grandes Maestros, que al menos la mitad de tus oponentes posean título FIDE y que participen jugadores de al menos dos federaciones extranjeras distintas. Tu rendimiento (performance) en ese torneo debe ser de 2600 o superior."
+      ],
+      "bullets": [
+        "Mínimo 9 rondas por torneo (existen excepciones en ligas por equipos o torneos de 11 rondas).",
+        "Mínimo 27 partidas totales sumando las tres normas exigidas.",
+        "Máximo de rivales de la propia federación limitado para evitar torneos cerrados locales.",
+        "Cálculo de rendimiento mínimo: 2450 para norma de MI y 2600 para norma de GM."
+      ]
+    },
+    {
+      "id": "titulos-femeninos-y-titulos-online-arena",
+      "heading": "Títulos femeninos (WGM, WMI) y títulos Arena online",
+      "level": 2,
+      "paragraphs": [
+        "Para fomentar la participación femenina en la alta competición, la FIDE mantiene títulos paralelos como WCM (2000 ELO), WMF (2100 ELO), WMI (2200 ELO + 3 normas) y WGM (2300 ELO + 3 normas). Las jugadoras pueden ostentar simultáneamente ambos sistemas; por ejemplo, Judit Polgár o Hou Yifan compiten como Grandes Maestros absolutos.",
+        "En los últimos años han surgido también los títulos FIDE Online Arena (ACM, AFM, AIM, AGM), que se obtienen jugando en la plataforma oficial de la FIDE con umbrales mucho más bajos (desde 1100 ELO). Conviene no confundirlos: solo los títulos presenciales CM, MF, MI y GM tienen prestigio internacional real."
+      ]
+    },
+    {
+      "id": "campeones-continentales-y-titulo-automatico",
+      "heading": "Vías especiales: campeonatos mundiales y continentales",
+      "level": 2,
+      "paragraphs": [
+        "Existe una vía rápida contemplada en el reglamento de la FIDE para evitar que jóvenes talentos queden bloqueados por falta de torneos cerrados. Quien gana el Campeonato Mundial Juvenil Sub-20 o el Campeonato Continental Absoluto recibe directamente el título de Gran Maestro, siempre que alcance el ELO mínimo requerido en la lista.",
+        "De forma similar, ganar campeonatos mundiales por edades (Sub-16, Sub-18) o medallas olímpicas individuales otorga títulos directos de MF o MI, o normas válidas que reducen el camino hacia la élite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El título de Gran Maestro o Maestro FIDE caduca si dejo de competir?",
+      "answer": "No. Todos los títulos oficiales presenciales de la FIDE son vitalicios. Una vez aprobados por el Consejo de la FIDE, conservas el título para toda la vida aunque tu ELO descienda o te retires de los torneos."
+    },
+    {
+      "question": "¿Cuántos Grandes Maestros hay aproximadamente en el mundo?",
+      "answer": "Actualmente existen alrededor de 1.800 a 2.000 Grandes Maestros vivos en todo el mundo, lo que representa menos del 0,5% de los jugadores con ELO FIDE registrado."
+    },
+    {
+      "question": "¿Sirven las partidas rápidas o blitz para conseguir normas de GM o MI?",
+      "answer": "No. Tanto el ELO mínimo requerido (2200, 2300, 2400 o 2500) como las normas oficiales de MI y GM deben lograrse exclusivamente en la modalidad de ajedrez clásico presencial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

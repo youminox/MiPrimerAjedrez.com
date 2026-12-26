@@ -1,0 +1,214 @@
+{
+  "id": 39,
+  "slug": "que-es-sistema-elo-fide-como-se-calcula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piezas-torneo-accesorios",
+  "title": "Qué es el ELO en Ajedrez, Cómo se Calcula y Qué Significa Cada Franja",
+  "metaDescription": "Explicación sencilla de la fórmula de Arpad Elo, factor K (10, 20 y 40) y tabla real de niveles desde 800 ELO principiante hasta 2500+ Gran Maestro.",
+  "primaryKeyword": "que es el elo en ajedrez y como se calcula",
+  "secondaryKeywords": [
+    "que es el elo en ajedrez y como se calcula paso a paso",
+    "que es el elo en ajedrez y como se calcula ejemplos",
+    "que es el elo en ajedrez y como se calcula principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que es el elo en ajedrez y como se calcula con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT Official Plastic Set",
+    "DGT 2500"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Escala 1400 a 2850+",
+    "kingHeightOrStandard": "Sistema Arpad Elo / FIDE",
+    "levelOrAudience": "Aficionados y Federados",
+    "techOrMaterial": "Factor K y Puntuación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ELO en ajedrez es un sistema estadístico ideado por Arpad Elo para medir la fuerza relativa de cada jugador mediante un número: cuanto más alto es tu ELO, mayor es tu probabilidad esperada de ganar. Si vences a un rival con más ELO que tú, ganas muchos puntos; si pierdes contra alguien inferior, pierdes más. La variación exacta tras cada partida depende de la diferencia de nivel y del factor K (40, 20 o 10).",
+  "verdictBullets": [
+    "Desde 2024, el suelo oficial de ELO FIDE subió a 1400 puntos mediante una compresión estadística.",
+    "El ELO de Chess.com, Lichess y FIDE usan escalas distintas: 1500 en Lichess no equivale a 1500 FIDE.",
+    "El factor K (40 en nuevos/sub-18, 20 hasta 2400 ELO y 10 en élite) determina cuánto fluctúa tu puntuación.",
+    "Existen tres listas oficiales FIDE independientes: Estándar (Clásico), Rápido y Blitz."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla orientativa de franjas de nivel ELO FIDE y su significado real sobre el tablero",
+    "headers": [
+      "Franja ELO FIDE",
+      "Nivel Real",
+      "Rasgos Típicos en Partida",
+      "Títulos FIDE Asociados"
+    ],
+    "rows": [
+      [
+        "1400 - 1550",
+        "Club inicial / Aficionado sólido",
+        "Conoce reglas y aperturas básicas; aún comete errores tácticos",
+        "Sin título"
+      ],
+      [
+        "1550 - 1800",
+        "Jugador habitual de club",
+        "Calcula 2–3 jugadas, domina mates elementales y táctica básica",
+        "Sin título"
+      ],
+      [
+        "1800 - 2050",
+        "Club fuerte / Preferente",
+        "Comprende estructuras de peones, finales teóricos y planes largos",
+        "Sin título (o ACM online)"
+      ],
+      [
+        "2050 - 2299",
+        "Maestro Nacional / Candidato",
+        "Sólido en todas las fases; muy pocos errores graves en ritmo lento",
+        "CM (2200) / WFM (2100)"
+      ],
+      [
+        "2300 - 2499",
+        "Maestro Internacional / FIDE",
+        "Preparación teórica profunda y técnica precisa de finales",
+        "MF (2300) / MI (2400 + 3 normas)"
+      ],
+      [
+        "2500 - 2850+",
+        "Gran Maestro / Élite Mundial",
+        "Profesionales dedicados y aspirantes al campeonato del mundo",
+        "GM (2500 + 3 normas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT Official Plastic Chess Pieces & Board (Set Oficial Torneo)",
+      "badge": "Estándar de Torneos FIDE",
+      "bestFor": "Jugadores que compiten en torneos valederos para ELO FIDE y entrenan con material idéntico",
+      "sizeOrFormat": "Piezas Staunton Nº 5 con tablero rígido o enrollable de 55 mm",
+      "materialOrTech": "Plástico ABS de alta densidad con base afelpada",
+      "levelOrStandard": "Homologado FIDE",
+      "priceRange": "35 - 55 €/$",
+      "keySpecs": [
+        "Diseño oficial utilizado en olimpiadas y campeonatos nacionales",
+        "Contraste blanco/negro mate sin reflejos molestos bajo focos",
+        "Piezas resistentes al ritmo intenso de torneos fin de semana",
+        "Compatible con tableros de 50 a 55 mm por escaque"
+      ],
+      "pros": [
+        "Acostumbra tu visión espacial exactamente al material de sala de torneo",
+        "Precio contenido frente a juegos de madera de competición",
+        "Durabilidad altísima para llevar al club cada semana"
+      ],
+      "cons": [
+        "Estética puramente funcional, menos cálida que la madera",
+        "El modelo básico no tiene plomado pesado"
+      ],
+      "analysis": "Cuando das el salto a jugar torneos valederos para ELO FIDE, entrenar en casa con el mismo set plástico oficial DGT que verás en la mayoría de mesas federadas elimina distracciones visuales. No hay adornos ni proporciones raras: tu vista reconoce al instante las diagonales y columnas.",
+      "queryES": "dgt piezas ajedrez oficiales",
+      "queryUS": "dgt plastic chess pieces tournament"
+    },
+    {
+      "name": "DGT 2500 (Reloj Oficial FIDE)",
+      "badge": "Reloj Homologado ELO FIDE",
+      "bestFor": "Practicar en casa los ritmos oficiales 90+30 y 15+10 de torneos evaluados",
+      "sizeOrFormat": "Reloj digital FIDE con 30 modos",
+      "materialOrTech": "ABS resistente",
+      "levelOrStandard": "Oficial FIDE",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "Incluye ritmos oficiales 90+30 y 60+30 valederos para ELO estándar",
+        "Modo 15+10 y 3+2 para ELO rápido y blitz",
+        "Indicador claro de control de tiempo y bandera",
+        "Aprobado por la Federación Internacional de Ajedrez"
+      ],
+      "pros": [
+        "Imprescindible si organizas matches de práctica en club",
+        "Fácil de configurar sin errores arbitrales",
+        "Muy duradero"
+      ],
+      "cons": [
+        "Solo aporta valor real frente a modelos baratos si compites en serio",
+        "Sin conectividad Bluetooth"
+      ],
+      "analysis": "El DGT 2500 es el reloj que encontrarás junto a tu tablero cuando disputes tu primer torneo evaluado para obtener ELO FIDE. Entrenar con sus ritmos oficiales evita sorpresas en sala.",
+      "queryES": "dgt 2500 reloj ajedrez",
+      "queryUS": "dgt 2500 chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-formula-del-elo",
+      "heading": "Cómo se calcula el ELO tras cada partida (sin fórmulas complicadas)",
+      "level": 2,
+      "paragraphs": [
+        "El sistema ELO no mide inteligencia absoluta ni cuántos mates conoces; mide probabilidades. Si tú tienes 1600 ELO y tu rival también tiene 1600, la fórmula predice un 50 % de puntuación esperada (0,5 puntos). Si ganas la partida (1,0 puntos), has superado la expectativa en +0,5.",
+        "Ese resultado se multiplica por tu factor K (que en jugadores de club estándar es `K=20`): `0,5 × 20 = +10 puntos`. Si en cambio te enfrentas a un rival de 1900 ELO, tu expectativa de victoria es muy baja (~0,15), así que si logras ganar (`1,0 - 0,15 = +0,85`), sumarías `0,85 × 20 = +17 puntos`."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "Si estás empezando y tienes menos de 30 partidas evaluadas (o eres menor de 18 años por debajo de 2300 ELO), la FIDE aplica K=40: puedes subir o bajar hasta 36 puntos en una sola partida."
+      }
+    },
+    {
+      "id": "diferencia-elo-fide-chesscom-lichess",
+      "heading": "Por qué tu ELO de Lichess, Chess.com y FIDE no coinciden",
+      "level": 2,
+      "paragraphs": [
+        "Una confusión muy habitual entre aficionados es comparar directamente su puntuación de internet con el ELO oficial FIDE. Aunque todos se llaman «ELO» coloquialmente, cada plataforma parte de un punto inicial distinto y usa poblaciones de jugadores diferentes (además, Lichess y Chess.com emplean variantes llamadas Glicko-1 y Glicko-2).",
+        "A modo orientativo, un jugador con 1500 ELO en rápidas de Lichess suele rondar los 1200–1300 en Chess.com y todavía estaría en la franja inicial (1400–1450) al debutar en torneos presenciales FIDE, donde la concentración y la seriedad competitiva son mucho mayores."
+      ],
+      "bullets": [
+        "FIDE Estándar: mínimo oficial 1400 (tras el ajuste de marzo de 2024); solo cuenta partidas presenciales homologadas.",
+        "Chess.com: los principiantes suelen arrancar entre 400 y 800; 1200 ya supera a más del 80 % de cuentas activas.",
+        "Lichess: arranca en 1500 provisional, por lo que sus cifras suelen ser 200–350 puntos más altas que en Chess.com en niveles medios."
+      ]
+    },
+    {
+      "id": "como-conseguir-tu-primer-elo-fide",
+      "heading": "Cómo conseguir tu primer ELO FIDE oficial",
+      "level": 2,
+      "paragraphs": [
+        "Para aparecer en la lista oficial de la FIDE necesitas federarte a través de un club o federación territorial de tu país y disputar al menos 5 partidas contra rivales que ya tengan ELO FIDE en torneos homologados (ritmo clásico, rápido o blitz). Además, debes conseguir al menos 0,5 puntos frente a esos rivales evaluados y superar el mínimo de 1400 tras el cálculo inicial."
+      ]
+    },
+    {
+      "id": "cuando-se-actualizan-las-listas-fide",
+      "heading": "Cuándo se actualizan las listas FIDE y qué es el ELO en vivo",
+      "level": 2,
+      "paragraphs": [
+        "La FIDE publica la actualización oficial de las listas mundiales el día 1 de cada mes. Durante el mes en curso, muchos jugadores consultan webs como `2700chess.com` o calculadoras de variación para estimar su puntuación en tiempo real tras cada ronda.",
+        "Recuerda que un torneo terminado a finales de mes puede tardar hasta el ciclo del mes siguiente en computarse si el organizador envía el informe arbitral después de la fecha de corte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se escribe ELO con mayúsculas si viene del apellido de Arpad Elo?",
+      "answer": "En sentido estricto es el apellido del profesor de física húngaro-estadounidense Arpad Elo, por lo que debería escribirse 'Elo', aunque en español el uso popular y muchos reglamentos de clubes lo escriben 'ELO' como si fueran siglas."
+    },
+    {
+      "question": "¿Qué significa el factor K en el cálculo del ELO?",
+      "answer": "El factor K es el multiplicador de sensibilidad: K=40 para jugadores nuevos o jóvenes sub-18 (subidas rápidas), K=20 para la mayoría de jugadores adultos hasta 2399 ELO, y K=10 para jugadores que han alcanzado 2400+."
+    },
+    {
+      "question": "¿Puedo perder mi ELO FIDE si dejo de jugar un año?",
+      "answer": "No lo pierdes. Simplemente pasas a figurar como jugador inactivo (marcado con una 'i' en las listas mensuales) hasta que vuelvas a disputar una partida oficial evaluada, momento en el que recuperas tu última puntuación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-ajedrez-torneo-fide",
+    "tableros-ajedrez-enrollables-vinilo-silicona",
+    "piezas-ajedrez-staunton-plomadas-sueltas",
+    "notacion-algebraica-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

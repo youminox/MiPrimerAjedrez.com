@@ -1,0 +1,170 @@
+{
+  "id": 110,
+  "slug": "reglas-jugada-ilegal-en-torneo-fide",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Jugada Ilegal en Torneo FIDE: Penalización de Tiempo y Derrota",
+  "metaDescription": "Cuántos minutos se bonifican al rival en la primera jugada ilegal, qué cambia en blitz y por qué la segunda ilegal supone pérdida inmediata.",
+  "primaryKeyword": "que pasa si haces una jugada ilegal en ajedrez fide",
+  "secondaryKeywords": [
+    "que pasa si haces una jugada ilegal en ajedrez fide paso a paso",
+    "que pasa si haces una jugada ilegal en ajedrez fide ejemplos",
+    "que pasa si haces una jugada ilegal en ajedrez fide principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que pasa si haces una jugada ilegal en ajedrez fide con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 2500",
+    "DGT Official Plastic Set"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Artículo 7.5 Leyes de la FIDE",
+    "kingHeightOrStandard": "1ª Ilegal: +2 min | 2ª Ilegal: Derrota",
+    "levelOrAudience": "Jugadores de Torneo y Club",
+    "techOrMaterial": "Reglamento Oficial Vigente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según las Leyes del Ajedrez de la FIDE vigentes, una jugada ilegal solo se completa cuando el jugador pulsa el reloj. En partidas clásicas y rápidas, la primera jugada ilegal penaliza añadiendo 2 minutos al reloj del oponente (1 minuto en blitz), mientras que la segunda jugada ilegal del mismo jugador durante la misma partida supone la pérdida inmediata de la partida.",
+  "verdictBullets": [
+    "No existe jugada ilegal sancionable hasta que el jugador pulsa el reloj; si la corrige antes, solo aplica la regla de pieza tocada.",
+    "Primera ilegal en ritmo estándar o rápido: se restablece la posición y se suman +2 minutos al rival.",
+    "Primera ilegal en blitz (menos de 10 minutos por jugador): se suma +1 minuto al rival.",
+    "Segunda ilegal del mismo jugador: derrota automática, salvo que el rival no pueda dar mate ni con la peor colaboración."
+  ],
+  "comparisonTable": {
+    "caption": "Sanciones oficiales FIDE por jugada ilegal según el ritmo de juego",
+    "headers": [
+      "Ritmo de Juego",
+      "1ª Jugada Ilegal",
+      "2ª Jugada Ilegal",
+      "Si el Rival No Puede Dar Mate"
+    ],
+    "rows": [
+      [
+        "Clásico / Estándar (≥60 min)",
+        "Restablecer posición + 2 min al rival",
+        "Pérdida inmediata de la partida",
+        "La partida se declara tablas"
+      ],
+      [
+        "Ajedrez Rápido (10 a 60 min)",
+        "Restablecer posición + 2 min al rival",
+        "Pérdida inmediata de la partida",
+        "La partida se declara tablas"
+      ],
+      [
+        "Ajedrez Relámpago / Blitz (<10 min)",
+        "Restablecer posición + 1 min al rival",
+        "Pérdida inmediata de la partida",
+        "La partida se declara tablas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 2500 Reloj de Ajedrez Oficial FIDE",
+      "badge": "Estándar Arbitral",
+      "bestFor": "Jugadores y clubes que necesitan ajustar rápidamente +1 o +2 minutos tras una ilegal",
+      "sizeOrFormat": "198 x 110 x 59 mm",
+      "materialOrTech": "Plástico ABS con botón rápido de pausa y ajuste de tiempo",
+      "levelOrStandard": "Homologado FIDE Oficial",
+      "priceRange": "55 - 70 €",
+      "keySpecs": [
+        "Permite pausar la partida y sumar +1 o +2 minutos al rival en segundos",
+        "Barra inferior visual para que el árbitro vea quién pulsó el reloj",
+        "Autonomía superior a 4.000 horas con 2 pilas AA"
+      ],
+      "pros": [
+        "Ajuste rápido de penalizaciones sin reiniciar el reloj",
+        "Muy intuitivo para árbitros de club y torneos escolares",
+        "Aprobado oficialmente por la FIDE"
+      ],
+      "cons": [
+        "Sin conexión para tableros electrónicos DGT",
+        "Manual de instrucciones resumido para ajustes avanzados"
+      ],
+      "analysis": "Cuando ocurre una jugada ilegal en un torneo, el procedimiento arbitral exige detener el reloj de inmediato y añadir la bonificación de 1 o 2 minutos al oponente sin alterar el incremento ni los contadores de jugadas. El DGT 2500 facilita esa corrección en apenas unos segundos gracias a su modo de pausa y edición directa de minutos.",
+      "queryES": "DGT 2500 reloj ajedrez",
+      "queryUS": "DGT 2500 chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-se-completa-una-ilegal",
+      "heading": "Cuándo se considera completada una jugada ilegal",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes temen perder una partida si sueltan una pieza en una casilla donde su rey queda en jaque. El artículo 7.5 de las Leyes de la FIDE es muy claro: una jugada ilegal solo se consuma cuando el jugador pulsa el reloj.",
+        "Si te das cuenta justo después de soltar la pieza pero antes de pulsar el reloj, puedes rectificar el movimiento. Eso sí: sigues obligado por la regla de 'pieza tocada, pieza movida', por lo que deberás realizar otro movimiento legal con esa misma pieza si existe alguno posible."
+      ],
+      "callout": {
+        "label": "Dato Arbitral",
+        "text": "Si dejas dos reyes en contacto, mueves una pieza clavada dejando tu rey en jaque o coronas un peón y pulsas el reloj sin sustituirlo por una dama o pieza nueva, todo ello cuenta como jugada ilegal."
+      }
+    },
+    {
+      "id": "ejemplos-comunes-de-jugada-ilegal",
+      "heading": "Los cuatro casos más frecuentes de jugada ilegal en torneos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso jugadores experimentados cometen jugadas ilegales cuando quedan pocos segundos en el reloj. El caso número uno es ignorar un jaque —especialmente un jaque a la descubierta de un alfil lejano— y mover otra pieza mientras pulsas el reloj.",
+        "También son ilegales: enrocar después de haber movido el rey o la torre (o pasando por una casilla atacada), pulsar el reloj con el peón coronado todavía en la octava fila sin cambiarlo por dama, torre, alfil o caballo, y mover dos piezas a la vez en el enroque pulsando el reloj con ambas manos o dejando el movimiento incompleto."
+      ],
+      "bullets": [
+        "Dejar el propio rey en jaque y pulsar el reloj.",
+        "Enrocar atravesando una casilla controlada por una pieza rival.",
+        "Coronar un peón en la octava fila y pulsar el reloj sin cambiarlo por pieza.",
+        "Pulsar el reloj sin haber realizado ningún movimiento sobre el tablero."
+      ]
+    },
+    {
+      "id": "procedimiento-si-detectas-ilegal",
+      "heading": "Qué debes hacer si tu rival comete una jugada ilegal",
+      "level": 2,
+      "paragraphs": [
+        "Si estás en mitad de una partida de torneo y tu oponente realiza una jugada ilegal y pulsa tu reloj, NO hagas tu siguiente jugada ni toques sus piezas. Lo correcto es detener el reloj inmediatamente y levantar la mano para llamar al árbitro.",
+        "En partidas blitz sin árbitro permanente en cada mesa, el oponente puede reclamar la infracción antes de responder. Recuerda que si respondes haciendo tu propia jugada sobre el tablero sin reclamar, en ritmos rápidos y blitz la ilegal previa queda validada de hecho en muchos supuestos salvo intervención arbitral inmediata."
+      ]
+    },
+    {
+      "id": "excepcion-material-insuficiente",
+      "heading": "La excepción de las tablas ante la segunda jugada ilegal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la regla general dicta derrota inmediata tras la segunda jugada ilegal, existe un matiz importante del reglamento FIDE: si el oponente no tiene absolutamente ninguna secuencia de jugadas legales posible que pueda conducir al jaque mate —por ejemplo, si solo le queda un rey solitario o un rey y un caballo contra un rey sin otras piezas que puedan encerrarlo—, la partida no se pierde, sino que se declara tablas.",
+        "En cambio, si el rival conserva aunque sea un peón o un alfil contra un rey con otras piezas que teóricamente podrían colaborar en un mate de ayuda, la segunda jugada ilegal sí conlleva la derrota automática."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tirar una pieza sin querer y pulsar el reloj cuenta como jugada ilegal?",
+      "answer": "Desplazar piezas accidentalmente y pulsar el reloj sin recomponerlas antes se considera una infracción de comportamiento / uso incorrecto del reloj que el árbitro suele sancionar con advertencia o bonificación de tiempo al rival, y en reiteración puede equivaler a falta grave según el artículo 7.4."
+    },
+    {
+      "question": "¿Si enroco moviendo primero la torre y luego el rey es jugada ilegal?",
+      "answer": "En torneo oficial el enroque es un movimiento del rey: debes tocar y mover primero el rey dos casillas y después la torre. Si tocas primero la torre, el árbitro puede obligarte a mover solo la torre porque se aplica la regla de pieza tocada, lo que anularía el enroque."
+    },
+    {
+      "question": "¿Cuántas jugadas ilegales hacen falta para perder una partida FIDE?",
+      "answer": "Actualmente bastan dos jugadas ilegales completadas (es decir, pulsando el reloj en ambas ocasiones) por el mismo jugador a lo largo de toda la partida para perderla de forma inmediata."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

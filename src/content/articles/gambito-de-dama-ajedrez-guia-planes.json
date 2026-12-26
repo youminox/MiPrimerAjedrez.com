@@ -1,0 +1,176 @@
+{
+  "id": 145,
+  "slug": "gambito-de-dama-ajedrez-guia-planes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Gambito de Dama (1.d4 d5 2.c4): Aceptado, Rehusado y Planes Clave",
+  "metaDescription": "Por qué 2.c4 no es un sacrificio real de peón, cómo jugar contra el Gambito de Dama Aceptado y el ataque de minorías en el Rehusado.",
+  "primaryKeyword": "gambito de dama ajedrez como jugar",
+  "secondaryKeywords": [
+    "gambito de dama ajedrez como jugar paso a paso",
+    "gambito de dama ajedrez como jugar ejemplos",
+    "gambito de dama ajedrez como jugar principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver gambito de dama ajedrez como jugar con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Tratado General de Ajedrez Roberto Grau",
+    "Ajedrez Lógico Irving Chernev"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "1.d4 d5 2.c4",
+    "kingHeightOrStandard": "Apertura Cerrada de Élite",
+    "levelOrAudience": "Principiantes a Maestros",
+    "techOrMaterial": "Ataque de Minorías y Centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Gambito de Dama se plantea tras 1.d4 d5 2.c4 y es una de las aperturas más sólidas y prestigiosas de la historia. A pesar de su nombre, 2.c4 no es un sacrificio real porque si las negras capturan (2...dxc4, Gambito Aceptado), las blancas recuperan el peón con facilidad mediante 3.e3 (o 3.Cf3 seguido de e3) y 4.Axc4; si intentan aferrarse al peón con 3...b5, caen en una trampa táctica tras 4.a4 c6 5.axb5 cxb5 6.Df3! ganando torre.",
+  "verdictBullets": [
+    "Objetivo de 2.c4: atacar el peón central negro de d5 desde el flanco para dominar el centro con e4.",
+    "Si el rival acepta (2...dxc4), juega 3.e4 o 3.Cf3 y 4.e3 para recuperar en c4 con desarrollo fluido.",
+    "En el Gambito de Dama Rehusado (2...e6) y la Defensa Eslava (2...c6), las negras mantienen firme su centro en d5.",
+    "El plan estrella blanco en la Variante del Cambio del Rehusado es el Ataque de Minorías (b4-b5)."
+  ],
+  "comparisonTable": {
+    "caption": "Respuestas principales contra el Gambito de Dama (1.d4 d5 2.c4)",
+    "headers": [
+      "Respuesta Negra",
+      "Jugada",
+      "Nombre Oficial",
+      "Plan Blanco Recomendado",
+      "Dificultad para Principiantes"
+    ],
+    "rows": [
+      [
+        "Aceptar el peón",
+        "2...dxc4",
+        "Gambito de Dama Aceptado (QGA)",
+        "3.Cf3 (o 3.e3) seguido de e4/Axc4",
+        "Fácil si conoces la trampa 6.Df3"
+      ],
+      [
+        "Sostener con peón e",
+        "2...e6",
+        "Gambito de Dama Rehusado (QGD)",
+        "Cc3, Ag5, e3, cxd5 o ataque de minorías",
+        "Media (muy clásica y sólida)"
+      ],
+      [
+        "Sostener con peón c",
+        "2...c6",
+        "Defensa Eslava",
+        "Cf3, Cc3, e3 (o cxd5 en Eslava del Cambio)",
+        "Media (el Alfil de c8 sale libre)"
+      ],
+      [
+        "Contragolpe central",
+        "2...e5?!",
+        "Contragambito Albin",
+        "3.dxe5 d4 4.Cf3 Cc6 5.g3/Cbd2",
+        "Media-alta (truco Lasker en d4)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tratado General de Ajedrez (Roberto Grau)",
+      "badge": "Clásico en Español",
+      "bestFor": "Jugadores de habla hispana que quieren dominar estructuras cerradas como el Gambito de Dama",
+      "sizeOrFormat": "Tapa blanda (4 tomos disponibles individualmente)",
+      "materialOrTech": "Obra maestra pedagógica en español",
+      "levelOrStandard": "800 - 1.900 ELO",
+      "priceRange": "18 - 28 €/$",
+      "keySpecs": [
+        "Escrito originalmente en español con lenguaje didáctico insuperable",
+        "Explica en profundidad el juego de peones centrales y el ataque de minorías",
+        "Cubre las bases del Gambito de Dama, las columnas abiertas y los puestos avanzados",
+        "Referencia histórica para generaciones de jugadores en España y Latinoamérica"
+      ],
+      "pros": [
+        "No memoriza jugadas sueltas: enseña el porqué estratégico de cada movimiento",
+        "Ideal para entender por qué 2.c4 funciona tan bien",
+        "Ediciones modernas en notación algebraica fáciles de leer"
+      ],
+      "cons": [
+        "Los cuatro tomos completos suponen bastante lectura",
+        "El ritmo expositivo es pausado y clásico"
+      ],
+      "analysis": "Para entender de verdad el Gambito de Dama no basta con ver una serie de televisión o memorizar cinco jugadas: hay que comprender cómo luchan los peones centrales c4 y d4 contra d5 y c6. El 'Tratado General de Ajedrez' del maestro argentino Roberto Grau sigue siendo una de las mejores escuelas escritas directamente en español. En sus páginas sobre estrategia y conformación de peones, Grau explica con claridad cristalina por qué el avance b4-b5 (ataque de minorías) debilita para siempre el flanco de dama negro y cómo aprovechar la columna c semiabierta.",
+      "queryES": "Tratado General de Ajedrez Roberto Grau",
+      "queryUS": "Tratado General de Ajedrez Roberto Grau"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-es-un-gambito-real",
+      "heading": "Por qué 2.c4 no es un sacrificio real (y la trampa de 3...b5)",
+      "level": 2,
+      "paragraphs": [
+        "Un gambito auténtico (como el Gambito de Rey 1.e4 e5 2.f4) entrega un peón esperando compensación en desarrollo. En el Gambito de Dama (1.d4 d5 2.c4), las blancas ofrecen el peón de c4 sabiendo que las negras no pueden retenerlo sin sufrir pérdidas graves.",
+        "Comprobémoslo: si las negras juegan 2...dxc4 (Gambito de Dama Aceptado) y las blancas responden 3.e3 (abriendo paso al Alfil de f1), el único intento negro de defender el peón extra es 3...b5?. Entonces las blancas golpean con 4.a4!. Si las negras juegan 4...a6 para sostener b5, tras 5.axb5 el peón de a6 no puede recapturar porque la Torre de a8 quedaría colgada en la columna a. Y si las negras prueban 4...c6 5.axb5 cxb5, aparece el remate clásico 6.Df3!, atacando directamente la Torre de a8 sin defensa posible (las negras tienen que entregar un Caballo o Alfil en c6 para salvar la Torre)."
+      ],
+      "callout": {
+        "label": "Regla de Oro para Blancas",
+        "text": "Contra 2...dxc4, tanto 3.Cf3 como 3.e3 o 3.e4 son buenas. Si juegas 3.e3, recuerda la trampa 3...b5? 4.a4 c6 5.axb5 cxb5 6.Df3! para castigar la codicia."
+      }
+    },
+    {
+      "id": "como-jugar-contra-gambito-aceptado",
+      "heading": "Cómo jugar contra el Gambito de Dama Aceptado (2...dxc4)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un jugador negro experimentado juega 2...dxc4, no pretende quedarse con el peón. Su idea es ceder el centro temporalmente para luego golpearlo con ...c5 o ...Cf6 y desarrollar todas sus piezas con comodidad, evitando que su Alfil de c8 quede encerrado.",
+        "Con blancas, el plan más natural es 3.Cf3 Cf6 4.e3 e6 5.Axc4 c5 6.0-0. Las blancas recuperan el peón con su Alfil en una sola jugada, completan el enroque rápido y mantienen una posición abierta, dinámica y muy cómoda de jugar."
+      ]
+    },
+    {
+      "id": "gambito-rehusado-y-defensa-eslava",
+      "heading": "Gambito de Dama Rehusado (2...e6) y Defensa Eslava (2...c6)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los jugadores prefieren sostener el punto central d5 en lugar de entregarlo. Para ello existen dos grandes murallas: 2...e6 (Gambito de Dama Rehusado) y 2...c6 (Defensa Eslava).",
+        "En el Rehusado (2...e6), las negras refuerzan d5 con un peón y preparan ...Cf6, ...Ae7 y ...0-0. Su único inconveniente histórico es que el peón de e6 cierra la diagonal del Alfil de c8 (el famoso 'Alfil malo' del Rehusado), que a veces tarda muchas jugadas en entrar en juego. Precisamente para evitar encerrar ese Alfil nació la Defensa Eslava (2...c6): defiende d5 manteniendo abierta la diagonal c8-h3 para poder sacar el Alfil a f5 o g4 antes de jugar ...e6."
+      ]
+    },
+    {
+      "id": "ataque-de-minorias-plan-maestro",
+      "heading": "El Ataque de Minorías: el plan estratégico estrella de esta apertura",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas con blancas contra el Gambito de Dama Rehusado y optas por cambiar en d5 (cxd5 exd5) tras 3.Cc3 Cf6 4.Ag5 Ae7 5.e3 0-0, llegas a la famosa 'Estructura Carlsbad'. Aquí nace uno de los planes posicionales más instructivos de todo el ajedrez: el Ataque de Minorías.",
+        "Las blancas tienen solo dos peones en el flanco de dama (a2 y b2) frente a tres peones negros (a7, b7, c6). El blanco coloca sus Torres en b1 y c1 y avanza b4 y b5! para chocar contra c6. Aunque es una minoría de peones atacando a una mayoría, su objetivo es forzar ...cxb5 dejando al negro con un peón aislado en d5, o bien permitir que el blanco capture bxc6 creando un peón retrasado y débil en c6 sobre la columna semiabierta c."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo jugar c4 en el movimiento 2 si mi rival no ha jugado 1...d5?",
+      "answer": "Contra 1...Cf6, jugar 2.c4 sigue siendo excelente (lleva a la Defensa India de Rey, Nimzoindia o Benoni). Sin embargo, si el rival responde con algo inusual, siempre conviene comprobar que 2.c4 no deja huecos tácticos en la diagonal e1-h4 antes de avanzar."
+    },
+    {
+      "question": "¿Es difícil jugar el Gambito de Dama si soy principiante?",
+      "answer": "Al contrario: es una de las aperturas más recomendables para aprender ajedrez sólido porque enseña control central, desarrollo armónico y planes estratégicos claros sin depender de trucos baratos."
+    },
+    {
+      "question": "¿Qué hago con el Alfil de c8 si juego el Gambito de Dama Rehusado con negras?",
+      "answer": "Puedes sacarlo por b7 tras jugar ...b6 (variante Tartakower), cambiarlo en la diagonal c8-h3 tras preparar ...e5 o ...c5, o bien jugar la Defensa Eslava (2...c6) para desarrollarlo a f5 o g4 antes de cerrar con ...e6."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

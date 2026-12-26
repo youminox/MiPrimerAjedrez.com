@@ -1,0 +1,223 @@
+{
+  "id": 31,
+  "slug": "como-colocar-tablero-y-piezas-de-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-de-madera",
+  "title": "Cómo Colocar el Tablero y las Piezas de Ajedrez Correctamente",
+  "metaDescription": "Regla infalible de la casilla blanca a la derecha y 'la Dama en su color' para montar las 32 piezas sin errores desde el primer día.",
+  "primaryKeyword": "como colocar el tablero y las piezas de ajedrez",
+  "secondaryKeywords": [
+    "como colocar el tablero y las piezas de ajedrez paso a paso",
+    "como colocar el tablero y las piezas de ajedrez ejemplos",
+    "como colocar el tablero y las piezas de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como colocar el tablero y las piezas de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Wegiel Senator 41 cm",
+    "Cayro Madera Deluxe"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "64 casillas (8x8)",
+    "kingHeightOrStandard": "32 piezas iniciales",
+    "levelOrAudience": "Principiantes y Familias",
+    "techOrMaterial": "Reglas FIDE"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar correctamente un tablero de ajedrez, orienta siempre una casilla blanca (clara) en la esquina inferior derecha de cada jugador. Después, sitúa los ocho peones en la segunda fila, las torres en las esquinas, los caballos junto a ellas, los alfiles al lado de los caballos y, en las dos casillas centrales, aplica la regla infalible: la Dama va siempre en su propio color (dama blanca en casilla blanca d1, dama negra en casilla negra d8) y el Rey a su lado.",
+  "verdictBullets": [
+    "Regla 1 (Tablero): «Blanca a la derecha», es decir, las casillas h1 para blancas y a8 para negras son claras.",
+    "Regla 2 (Dama): «La Dama en su color», ocupando siempre la columna d (d1 blanca y d8 negra).",
+    "Regla 3 (Simetría): ambos reyes quedan exactamente enfrentados en la columna e (e1 y e8).",
+    "Si tu tablero tiene coordenadas impresas, los números del 1 al 8 van a los lados y las letras a-h frente a los jugadores."
+  ],
+  "comparisonTable": {
+    "caption": "Posición inicial exacta de las 16 piezas blancas y negras en notación algebraica",
+    "headers": [
+      "Pieza",
+      "Cantidad por Bando",
+      "Casillas Blancas",
+      "Casillas Negras",
+      "Truco para Recordarlo"
+    ],
+    "rows": [
+      [
+        "Torre",
+        "2",
+        "a1 y h1",
+        "a8 y h8",
+        "Como las torres de un castillo en las esquinas"
+      ],
+      [
+        "Caballo",
+        "2",
+        "b1 y g1",
+        "b8 y g8",
+        "Justo dentro de las torres"
+      ],
+      [
+        "Alfil",
+        "2",
+        "c1 y f1",
+        "c8 y f8",
+        "Los consejeros escoltan a Rey y Dama"
+      ],
+      [
+        "Dama",
+        "1",
+        "d1 (casilla blanca)",
+        "d8 (casilla negra)",
+        "Siempre en el color de su vestido"
+      ],
+      [
+        "Rey",
+        "1",
+        "e1 (casilla negra)",
+        "e8 (casilla blanca)",
+        "En la casilla central restante"
+      ],
+      [
+        "Peón",
+        "8",
+        "Fila 2 (a2 a h2)",
+        "Fila 7 (a7 a h7)",
+        "Forman la muralla delantera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wegiel Senator Tablero de Ajedrez de Madera 41 cm",
+      "badge": "Con Coordenadas Grabadas",
+      "bestFor": "Familias y jugadores que quieren un tablero artesanal con letras y números claros",
+      "sizeOrFormat": "Tablero plegable de 41 x 41 cm con piezas Staunton de madera",
+      "materialOrTech": "Madera de carpe y sicómoro con inserto de fieltro",
+      "levelOrStandard": "Hogar y club inicial",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Coordenadas algebraicas (a-h y 1-8) pirograbadas en el marco",
+        "Interior forrado en fieltro verde con huecos individuales por pieza",
+        "Rey de 8 cm con base afelpada suave",
+        "Contraste cálido de madera natural que facilita la orientación"
+      ],
+      "pros": [
+        "Las coordenadas grabadas impiden equivocarse al orientar el tablero",
+        "Cada pieza tiene su compartimento propio al recoger",
+        "Acabado artesanal europeo muy duradero"
+      ],
+      "cons": [
+        "Tamaño mediano, ligeramente menor que el formato oficial de torneo Nº 5",
+        "No incluye imanes para viajes"
+      ],
+      "analysis": "El Wegiel Senator de 41 cm es uno de los tableros más cómodos para aprender a montar y leer el ajedrez en casa. Al incluir las letras `a–h` y los números `1–8` grabados en el borde de madera, cualquier principiante sabe al instante dónde colocar las piezas blancas (fila 1 y fila 2) y dónde va la dama blanca (`d1`). Además, su bandeja interior con compartimentos individuales enseña a recoger y contar las 32 piezas al terminar la partida.",
+      "queryES": "wegiel senator tablero ajedrez 41 cm",
+      "queryUS": "wegiel senator wooden chess set 16 inch"
+    },
+    {
+      "name": "Cayro Ajedrez de Madera Deluxe",
+      "badge": "Opción Familiar Económica",
+      "bestFor": "Primer tablero de madera en casa para jugar tardes en familia",
+      "sizeOrFormat": "Tablero plegable de madera con piezas Staunton clásicas",
+      "materialOrTech": "Madera barnizada ligera",
+      "levelOrStandard": "Iniciación familiar",
+      "priceRange": "25 - 38 €/$",
+      "keySpecs": [
+        "Estética clásica Staunton reconocible para niños y adultos",
+        "Tablero plegable que funciona como caja de guardado",
+        "Ligero y fácil de sacar del armario",
+        "Buena relación calidad-precio para partidas ocasionales"
+      ],
+      "pros": [
+        "Siluetas tradicionales muy fáciles de distinguir entre rey, dama y alfil",
+        "Precio muy accesible para iniciarse en madera",
+        "Ocupa poco espacio guardado"
+      ],
+      "cons": [
+        "Sin coordenadas en los bordes en la mayoría de versiones",
+        "Piezas sin plomar, más ligeras que un set de club"
+      ],
+      "analysis": "Para quienes buscan un primer tablero de madera sin gastar demasiado, el Cayro Deluxe cumple con creces. Su diseño Staunton clásico permite diferenciar claramente la corona redondeada de la dama frente a la cruz del rey, evitando uno de los errores más frecuentes al montar las casillas `d1` y `e1`.",
+      "queryES": "cayro ajedrez madera",
+      "queryUS": "cayro wooden chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-blanca-a-la-derecha",
+      "heading": "Paso 1: Orientar bien el tablero («Blanca a la derecha»)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar las piezas de la caja, comprueba la orientación del tablero. La esquina más cercana a tu mano derecha debe ser siempre una casilla blanca o clara (`h1` para quien lleva blancas, `a8` para quien lleva negras). Si esa esquina es oscura, gira el tablero 90 grados.",
+        "Este detalle que parece menor altera toda la partida si se hace mal: en películas y anuncios mal montados se ve a menudo el tablero girado, lo que cambia la posición de los reyes y rompe la correspondencia de diagonales y coordenadas."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si tu tablero tiene letras (a-h) y números (1-8), el jugador de blancas siempre debe leer las letras de izquierda a derecha (a, b, c, d, e, f, g, h) frente a sí."
+      }
+    },
+    {
+      "id": "orden-colocacion-de-fuera-hacia-dentro",
+      "heading": "Paso 2: Colocar las piezas de fuera hacia dentro",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida y sin fallos de montar las 16 piezas de cada ejército es avanzar desde las esquinas hacia el centro por parejas simétricas:",
+        "En las cuatro esquinas del tablero van las torres (`a1`, `h1`, `a8`, `h8`). Justo a su lado van los caballos (`b1`, `g1`, `b8`, `g8`), mirando hacia el frente o ligeramente hacia el centro. A continuación se colocan los alfiles (`c1`, `f1`, `c8`, `f8`), escoltando a la pareja real."
+      ],
+      "bullets": [
+        "Esquinas: Torres (a1, h1 / a8, h8).",
+        "Junto a las torres: Caballos (b1, g1 / b8, g8).",
+        "Junto a los caballos: Alfiles (c1, f1 / c8, f8).",
+        "Segunda fila completa: los 8 peones delante de las piezas mayores."
+      ]
+    },
+    {
+      "id": "regla-dama-en-su-color",
+      "heading": "Paso 3: La Dama en su color y los Reyes enfrentados",
+      "level": 2,
+      "paragraphs": [
+        "Quedan exactamente dos casillas vacías en el centro de la primera fila (`d1` y `e1` para blancas; `d8` y `e8` para negras). Aquí se comete el error número uno de los principiantes: intercambiar al Rey y a la Dama.",
+        "Para no fallar nunca, recuerda la frase «la Dama en su color». La dama blanca se coloca en la casilla blanca (`d1`), y la dama negra en la casilla negra (`d8`). Automáticamente, los dos reyes quedan en el color opuesto al suyo (`e1` y `e8`), mirándose frente a frente en la misma columna."
+      ]
+    },
+    {
+      "id": "como-distinguir-rey-dama-y-alfil",
+      "heading": "Cómo distinguir físicamente al Rey, la Dama y el Alfil",
+      "level": 2,
+      "paragraphs": [
+        "En muchos sets modernos, especialmente de diseño minimalista o temático, cuesta distinguir el Rey de la Dama. En el diseño oficial Staunton, el Rey es siempre la pieza más alta y lleva una pequeña cruz en la cima; la Dama es ligeramente más baja y tiene una corona dentada con una bolita superior.",
+        "El Alfil es más bajo que la Dama y presenta una mitra redondeada con una muesca diagonal característica. Si juegas con piezas de madera nuevas, acostumbra la vista comparando las alturas antes de empezar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hacia dónde deben mirar los caballos al colocar el tablero?",
+      "answer": "El reglamento oficial FIDE no obliga a orientar los caballos hacia un lado concreto, aunque por costumbre y estética en torneos suelen colocarse mirando hacia el frente o ligeramente girados hacia el centro del tablero."
+    },
+    {
+      "question": "¿Quién empieza moviendo en una partida de ajedrez?",
+      "answer": "Las piezas blancas realizan siempre la primera jugada. En partidas amistosas alternad colores en cada juego o sorteando un peón blanco y otro negro escondidos en cada mano cerrada."
+    },
+    {
+      "question": "¿Qué pasa si empezamos una partida y nos damos cuenta de que el tablero o el Rey estaban mal puestos?",
+      "answer": "Según las reglas oficiales FIDE, si el tablero estaba mal orientado se traslada la posición a un tablero correcto; si Rey y Dama estaban intercambiados al inicio y ya se han hecho varias jugadas, la partida continúa o se reinicia según la fase del torneo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-madera",
+    "mejores-ajedreces-madera-wegiel",
+    "wegiel-ambassador-54-cm-analisis",
+    "house-of-staunton-grandmaster-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

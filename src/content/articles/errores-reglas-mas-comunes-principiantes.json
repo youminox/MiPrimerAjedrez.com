@@ -1,0 +1,204 @@
+{
+  "id": 205,
+  "slug": "errores-reglas-mas-comunes-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Los 8 Mitos y Errores de Reglas Más Comunes entre Principiantes",
+  "metaDescription": "Desmentimos mitos clásicos: ¿se puede capturar al Rey?, ¿hay que avisar 'jaque' en torneo?, ¿se puede coronar sin haber perdido tu Dama?",
+  "primaryKeyword": "errores de reglas mas comunes en ajedrez",
+  "secondaryKeywords": [
+    "errores de reglas mas comunes en ajedrez paso a paso",
+    "errores de reglas mas comunes en ajedrez ejemplos",
+    "errores de reglas mas comunes en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver errores de reglas mas comunes en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Peradix ABS 25 cm",
+    "No Stress Chess"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglamento Oficial FIDE",
+    "kingHeightOrStandard": "8 Reglas Esenciales",
+    "levelOrAudience": "Principiantes y Familias",
+    "techOrMaterial": "Guía de Reglamento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En ajedrez reglamentario no se puede capturar al Rey (el juego termina en jaque mate o tablas), no es obligatorio decir 'jaque' en voz alta en torneos FIDE y un peón que llega a la octava fila puede coronar en una segunda Dama aunque la original siga sobre el tablero. Conocer las ocho reglas oficiales evita discusiones frecuentes en partidas familiares y escolares.",
+  "verdictBullets": [
+    "Nunca se captura al Rey: dejarlo en jaque es una jugada ilegal que debe rectificarse.",
+    "Puedes tener dos o más Damas simultáneas coronando peones en la última fila.",
+    "El enroque queda prohibido si el Rey está en jaque o atraviesa una casilla atacada, aunque la Torre sí puede estar amenazada.",
+    "La captura al paso solo puede ejecutarse inmediatamente en la jugada siguiente al avance doble del peón rival."
+  ],
+  "comparisonTable": {
+    "caption": "Mitos populares frente al Reglamento Oficial FIDE",
+    "headers": [
+      "Mito Frecuente",
+      "Realidad FIDE",
+      "Consecuencia en Partida",
+      "Nivel de Confusión"
+    ],
+    "rows": [
+      [
+        "Hay que decir 'jaque' en voz alta",
+        "No es obligatorio en torneo",
+        "El rival debe detectar el jaque por sí mismo",
+        "Muy alto"
+      ],
+      [
+        "Solo puedes coronar una pieza capturada",
+        "Puedes pedir Dama, Torre, Alfil o Caballo libremente",
+        "Es legal tener 2 o más Damas a la vez",
+        "Muy alto"
+      ],
+      [
+        "No puedes enrocar si la Torre está amenazada",
+        "Sí puedes enrocar si la Torre está atacada",
+        "Solo se prohíbe si el Rey pasa o cae en jaque",
+        "Alto"
+      ],
+      [
+        "El ahogado es victoria del bando fuerte",
+        "El ahogado es empate (tablas) inmediato",
+        "Medio punto para cada jugador",
+        "Alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Peradix Ajedrez Magnético Plegable ABS 25 cm",
+      "badge": "Práctico para Aprender",
+      "bestFor": "Familias, viajes y principiantes que practican reglas básicas en cualquier lugar",
+      "sizeOrFormat": "25 x 25 cm plegable magnético",
+      "materialOrTech": "Plástico ABS resistente con imanes ocultos",
+      "levelOrStandard": "Iniciación y viaje",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Coordenadas impresas para aprender notación algebraica",
+        "Imanes suaves que evitan caídas accidentales",
+        "Peso ligero para llevar en mochila"
+      ],
+      "pros": [
+        "Muy económico y prácticamente irrompible",
+        "Incluye damas extra en algunos lotes o fácil reemplazo",
+        "Ideal para repasar reglas en casa o vacaciones"
+      ],
+      "cons": [
+        "Tamaño compacto no apto para torneo oficial",
+        "Plástico ligero sin el tacto de la madera"
+      ],
+      "analysis": "Para interiorizar sin discusiones reglas como el enroque, la captura al paso o la coronación, lo mejor es practicar sobre un tablero físico con coordenadas visibles. El modelo magnético de Peradix en plástico ABS de 25 cm resulta ideal para principiantes y familias porque resiste el uso diario, cuesta poco y se abre en segundos en cualquier mesa. Al tener letras y números en los bordes, ayuda además a memorizar las casillas y seguir explicaciones paso a paso.",
+      "queryES": "peradix ajedrez magnetico 25 cm",
+      "queryUS": "peradix magnetic chess set 10 inch"
+    },
+    {
+      "name": "No Stress Chess (Juego Didáctico)",
+      "badge": "Iniciación sin Estrés",
+      "bestFor": "Niños desde 7 años y adultos que empiezan desde cero absoluto",
+      "sizeOrFormat": "Tablero estándar de cartón grueso + baraja de cartas",
+      "materialOrTech": "Sistema guiado por tarjetas de movimiento",
+      "levelOrStandard": "Cero absoluto a 600 ELO",
+      "priceRange": "20 - 28 €/$",
+      "keySpecs": [
+        "Cartas que indican qué pieza mover y explican su regla",
+        "Tablero reversible: cara didáctica y cara tradicional",
+        "Reduce la frustración inicial de principiantes"
+      ],
+      "pros": [
+        "Enseña el movimiento de cada pieza jugando desde el minuto uno",
+        "Equilibra partidas entre padres e hijos",
+        "Permite pasar al ajedrez normal al darle la vuelta al tablero"
+      ],
+      "cons": [
+        "El factor azar de las cartas desaparece en cuanto sabes las reglas",
+        "Piezas de plástico básico"
+      ],
+      "analysis": "No Stress Chess es una herramienta magnífica para romper el hielo con jugadores nuevos que temen olvidar cómo mueve el caballo o qué ocurre al coronar. Al ir sacando cartas de acción, el jugador asimila las reglas de forma natural antes de dar la vuelta al tablero y disputar partidas reglamentarias.",
+      "queryES": "no stress chess juego ajedrez",
+      "queryUS": "no stress chess board game"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capturar-al-rey-y-cantar-jaque",
+      "heading": "1. Capturar al Rey y la obligación de cantar 'jaque'",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más extendidos en partidas caseras es creer que si un jugador no se da cuenta de que su Rey está amenazado, el rival puede 'comérselo' en la jugada siguiente. Según el reglamento oficial, el Rey jamás se captura: si alguien realiza una jugada que deja a su propio Rey en jaque, ha cometido una jugada ilegal y debe retirar ese movimiento para hacer uno válido.",
+        "De igual modo, en competiciones FIDE no existe la obligación de decir 'jaque' en voz alta. En el silencio de una sala de torneo se considera incluso una distracción innecesaria, ya que cada jugador es responsable de comprobar si su Rey está bajo ataque."
+      ]
+    },
+    {
+      "id": "coronacion-con-dama-en-el-tablero",
+      "heading": "2. Coronar un peón sin haber perdido la Dama",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que al llegar con un peón a la octava fila (o primera para las negras) solo puedes recuperar una pieza que ya te hayan capturado. Es completamente falso: puedes promocionar tu peón a Dama, Torre, Alfil o Caballo independientemente de cuántas piezas conserves.",
+        "Por eso, en partidas reales es perfectamente legal llegar a tener dos o tres Damas blancas sobre el tablero al mismo tiempo. Si no tienes una segunda Dama física en tu caja, en torneos puedes pedir una al árbitro o sustituirla en casa de forma provisional si ambos jugadores están de acuerdo, aunque lo reglamentario es usar una Dama real y no una Torre boca abajo."
+      ],
+      "callout": {
+        "label": "Regla FIDE",
+        "text": "En torneo oficial, colocar una Torre invertida para simular una segunda Dama se considera oficialmente una Torre, no una Dama. Si necesitas otra Dama, debes pausar el reloj y pedírsela al árbitro."
+      }
+    },
+    {
+      "id": "enroque-y-amenazas-sobre-torre",
+      "heading": "3. Mitos sobre el enroque: ¿puede estar la Torre atacada?",
+      "level": 2,
+      "paragraphs": [
+        "Existen cuatro condiciones reales para enrocar: ni el Rey ni la Torre elegida pueden haberse movido antes; no debe haber piezas entre ambos; el Rey no puede estar actualmente en jaque; y el Rey no puede pasar ni aterrizar en una casilla atacada por una pieza enemiga.",
+        "Sin embargo, muchos principiantes creen erróneamente que tampoco puedes enrocar si la Torre está amenazada o si la casilla b1/b8 (en el enroque largo) está atacada. Tanto la Torre como la casilla b1 pueden estar bajo ataque enemigo sin impedir en absoluto el enroque."
+      ]
+    },
+    {
+      "id": "captura-al-paso-y-ahogado",
+      "heading": "4. La captura al paso y el empate por rey ahogado",
+      "level": 2,
+      "paragraphs": [
+        "La captura al paso (en passant) solo ocurre cuando un peón avanza dos casillas desde su posición inicial y se sitúa justo al lado de un peón enemigo en la quinta fila (cuarta para negras). El detalle que más se olvida es la caducidad: debes capturar al paso en la jugada inmediatamente siguiente o pierdes ese derecho para siempre.",
+        "Por otro lado, el rey ahogado sigue generando discusiones en mesas familiares. Si te toca mover, tu Rey no está en jaque y no dispones de ninguna jugada legal con ninguna pieza, la partida finaliza en tablas (empate) de inmediato, sin importar que tu rival tenga cinco Damas de ventaja."
+      ]
+    },
+    {
+      "id": "pieza-tocada-pieza-movida",
+      "heading": "5. Pieza tocada, pieza movida y cómo 'componer'",
+      "level": 2,
+      "paragraphs": [
+        "En partidas serias, si tocas deliberadamente una pieza propia que tenga al menos un movimiento legal, estás obligado a moverla. Si tocas una pieza del rival que puedas capturar legalmente, debes capturarla. Para recolocar una pieza torcida en su casilla sin quedar obligado a jugarla, debes pronunciar claramente 'compongo' antes de tocarla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enroque cuenta como movimiento de Rey o de Torre?",
+      "answer": "Reglamentariamente el enroque se considera un movimiento del Rey. Por eso en torneo debes tocar y desplazar primero el Rey dos casillas hacia la Torre, y después pasar la Torre por encima. Si tocas primero la Torre, tu rival podría exigirte mover solo la Torre."
+    },
+    {
+      "question": "¿Cuántas veces se puede repetir una posición antes de ser tablas?",
+      "answer": "Cuando la misma posición exacta (con el mismo turno de juego y los mismos derechos de enroque y captura al paso) se produce por tercera vez en el tablero, cualquiera de los dos jugadores puede reclamar tablas. No hace falta que las tres repeticiones sean consecutivas."
+    },
+    {
+      "question": "¿Se puede hacer jaque mate moviendo el Rey?",
+      "answer": "No de forma directa, porque ningún Rey puede situarse junto al Rey rival, pero sí puedes dar jaque mate a la descubierta moviendo tu propio Rey para destapar la línea de ataque de una Torre, Dama o Alfil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 185,
+  "slug": "apertura-vienesa-y-gambito-vienes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Apertura Vienesa (2.Cc3) y Gambito Vienés: Arma Letal en Club y Online",
+  "metaDescription": "Cómo sorprender a rivales de 1...e5 combinando solidez con el ataque directo f4 sin caer en los riesgos del Gambito de Rey.",
+  "primaryKeyword": "apertura vienesa y gambito vienes ajedrez",
+  "secondaryKeywords": [
+    "apertura vienesa y gambito vienes ajedrez paso a paso",
+    "apertura vienesa y gambito vienes ajedrez ejemplos",
+    "apertura vienesa y gambito vienes ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver apertura vienesa y gambito vienes ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "El Método Zugzwang",
+    "Escuela de Táctica Antonio Gude"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "1.e4 e5 2.Cc3",
+    "kingHeightOrStandard": "Apertura Abierta (ECO C25–C29)",
+    "levelOrAudience": "Principiantes a 2100 ELO",
+    "techOrMaterial": "Ataque f4 / Sorpresa Táctica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Apertura Vienesa (1.e4 e5 2.Cc3) retrasa la salida del caballo de rey para preparar un golpe rápido con f4 sin sufrir los jaques molestos en h4 del Gambito de Rey. Si las negras responden 2...Cf6, el blanco entra en el Gambito Vienés con 3.f4, obteniendo ventaja de espacio y columnas abiertas; si juegan 2...Cc6, la variante tranquila 3.Ac4 permite presionar f7 y atacar el flanco de rey con seguridad.",
+  "verdictBullets": [
+    "Evita el jaque ...Dh4+ que hace tan peligroso al Gambito de Rey inmediato (2.f4).",
+    "Contra 2...Cf6 3.f4, el error negro 3...exf4? pierde rápidamente tras 4.e5 De7 5.De2 Cg8.",
+    "Combina un esquema fácil de recordar con trampas tácticas letales en partidas rápidas de club y online."
+  ],
+  "comparisonTable": {
+    "caption": "Respuestas principales del negro frente a la Apertura Vienesa (1.e4 e5 2.Cc3)",
+    "headers": [
+      "Respuesta Negra",
+      "Continuación Blanca",
+      "Carácter",
+      "Evaluación Práctica"
+    ],
+    "rows": [
+      [
+        "2...Cf6",
+        "3.f4 (Gambito Vienés)",
+        "Muy agudo y táctico",
+        "El negro debe jugar 3...d5! para igualar; 3...exf4 es ventaja blanca"
+      ],
+      [
+        "2...Cc6",
+        "3.Ac4 Cf6 4.d3 (o 3.f4)",
+        "Sólido con ataque gradual",
+        "Estructura tipo Italiana mejorada con f4 en reserva"
+      ],
+      [
+        "2...Ac5",
+        "3.Cf3 d6 4.Ca4 (o 3.f4)",
+        "Posicional o táctico",
+        "3.Ca4 busca ganar la pareja de alfiles; 3.Ac4 es muy segura"
+      ],
+      [
+        "2...d6",
+        "3.d4 o 3.f4",
+        "Abierto con ventaja espacial",
+        "El blanco domina el centro con facilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Escuela de Táctica en Ajedrez (Antonio Gude)",
+      "badge": "Entrenamiento Táctico",
+      "bestFor": "Jugadores que adoptan aperturas agresivas como la Vienesa y necesitan afilar el cálculo de combinaciones",
+      "sizeOrFormat": "Tapa blanda (manual clásico en español)",
+      "materialOrTech": "Libro físico con cientos de ejercicios temáticos",
+      "levelOrStandard": "1000 a 1900 ELO",
+      "priceRange": "20 - 27 €/$",
+      "keySpecs": [
+        "Clasifica los motivos tácticos por temas: ataque a f7, desviación, clavada y rayo X",
+        "Ejercicios progresivos ideales para acompañar aperturas abiertas de 1.e4",
+        "Terminología moderna en español y soluciones detalladas"
+      ],
+      "pros": [
+        "Mejora la visión táctica necesaria para rematar cuando el rival cae en las trampas del Gambito Vienés.",
+        "Uno de los manuales en español mejor valorados por entrenadores de club."
+      ],
+      "cons": [
+        "No es un libro específico de aperturas, sino de táctica general.",
+        "Requiere resolver ejercicios con paciencia sin mirar la solución."
+      ],
+      "analysis": "Quien juega la Apertura Vienesa busca posiciones abiertas donde el punto f7, la columna f y la diagonal a2-g8 arden desde la jugada cinco. Para sacar partido a esa iniciativa hace falta ojo táctico entrenado. Escuela de Táctica de Antonio Gude aporta exactamente ese músculo de cálculo, mientras que El Método Zugzwang ayuda a estructurar un repertorio práctico completo con blancas sin perderse en variantes secundarias.",
+      "queryES": "escuela de tactica ajedrez antonio gude",
+      "queryUS": "tactical chess manual spanish antonio gude"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-2-cc3-sorprende-a-los-rivales",
+      "heading": "Por qué 2.Cc3 funciona mejor que 2.f4 en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "En el Gambito de Rey clásico (1.e4 e5 2.f4 exf4), las blancas debilitan inmediatamente su rey y deben lidiar con ...Dh4+ o con defensas sólidas como 2...d5. Al jugar primero 2.Cc3, el blanco defiende e4, controla la casilla clave d5 y mantiene la amenaza de jugar f4 en el siguiente turno con mucha mayor seguridad.",
+        "Incluso si el rival juega de forma tranquila y no cae en ninguna celada, la Vienesa ofrece un desarrollo natural y fluido: el peón de f2 puede avanzar a f4 en el momento oportuno para abrir la columna f tras el enroque corto, mientras el alfil de c1 sale sin obstáculos por g5 o e3."
+      ]
+    },
+    {
+      "id": "el-gambito-vienes-2-cf6-3-f4",
+      "heading": "El Gambito Vienés (2...Cf6 3.f4): la trampa mortal 3...exf4?!",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el negro responde de forma natural con 2...Cf6, las blancas lanzan 3.f4!, planteando el verdadero Gambito Vienés. En partidas online por debajo de 1700 ELO, muchísimos jugadores capturan automáticamente con 3...exf4? pensando que ganan un peón gratis.",
+        "Entonces llega 4.e5! y el caballo negro de f6 no tiene ninguna casilla buena: si se retira a g8 (4...Cg8), el negro ha perdido dos tiempos completos; si intenta 4...De7, tras 5.De2 Cg8 6.Cf3 el blanco recupera el peón con enorme ventaja de desarrollo y ataque. La única respuesta correcta del negro es 3...d5!, golpeando el centro de inmediato, ante lo cual el blanco mantiene una partida rica tras 4.fxe5 Cxe4 5.Df3."
+      ],
+      "bullets": [
+        "Contra 3...d5 4.fxe5 Cxe4, la jugada 5.Df3 es la más venenosa: presiona e4 y prepara d3.",
+        "Si el negro juega 3...Cc6? intentando defender e5, 4.fxe5 Cxe5 5.d4 gana el centro completo.",
+        "Si juega 3...d6, tras 4.Cf3 el blanco disfruta de un centro excelente y la columna f lista para abrirse."
+      ],
+      "callout": {
+        "label": "Celada Clásica",
+        "text": "Tras 1.e4 e5 2.Cc3 Cf6 3.f4 d5 4.fxe5 Cxe4 5.Df3 Cc6 6.Ab5 Cxc3 7.dxc3, el blanco compensa cualquier estructura doblada con ataque rapidísimo sobre f7 y el flanco de rey."
+      }
+    },
+    {
+      "id": "linea-contra-2-cc6-y-2-ac5",
+      "heading": "Cómo jugar contra 2...Cc6 y 2...Ac5",
+      "level": 2,
+      "paragraphs": [
+        "Si tu oponente responde 2...Cc6, puedes seguir igualmente con 3.f4 exf4 4.Cf3 g5 (entrando en líneas tipo Gambito de Rey pero con Cc3 ya desarrollado) o elegir la vía posicional agresiva 3.Ac4 Cf6 4.d3. Esta última es sumamente práctica porque evita cualquier sorpresa teórica y prepara f4 cuando ya tengas el rey seguro.",
+        "Contra 2...Ac5, una idea muy instructiva es 3.Cf3 d6 4.Ca4!, cambiando el caballo por el alfil negro de casillas negras para quedarte con la pareja de alfiles y un juego sencillo de ruptura central con c3 y d4."
+      ]
+    },
+    {
+      "id": "planes-de-medio-juego-en-la-vienesa",
+      "heading": "Planes típicos de medio juego tras el enroque corto",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que enrocas corto y has jugado f4 en la Apertura Vienesa, tu plan principal es doblar presión sobre la columna f con Tf1 y aprovechar la casilla d5 para tu caballo o alfil. Si el centro queda cerrado con d3 y e4, el avance g4-g5 en el flanco de rey suele abrir brechas decisivas contra el enroque negro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre la Apertura Vienesa y el Gambito Vienés?",
+      "answer": "La Apertura Vienesa comienza con 1.e4 e5 2.Cc3. Se convierte en Gambito Vienés específicamente cuando las blancas juegan 3.f4 (normalmente tras 2...Cf6 o 2...Cc6), ofreciendo el peón de f4 para abrir la columna f y ganar el centro."
+    },
+    {
+      "question": "¿Qué debe jugar el negro contra el Gambito Vienés 3.f4?",
+      "answer": "La mejor respuesta teórica tras 1.e4 e5 2.Cc3 Cf6 3.f4 es 3...d5!, contraatacando en el centro en lugar de capturar en f4. Capturar 3...exf4? permite 4.e5 con ventaja clara para las blancas."
+    },
+    {
+      "question": "¿Sirve la Apertura Vienesa en niveles altos de club?",
+      "answer": "Sí. Aunque en súper élite se ve menos que la Española, grandes maestros modernos como Hikaru Nakamura o Rapport la han empleado con éxito en rápidas y blitz, y hasta 2200 ELO es un arma muy práctica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

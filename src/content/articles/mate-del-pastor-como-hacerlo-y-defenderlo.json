@@ -1,0 +1,203 @@
+{
+  "id": 46,
+  "slug": "mate-del-pastor-como-hacerlo-y-defenderlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Mate del Pastor en 4 Jugadas: Cómo se Hace y Cómo Castigarlo",
+  "metaDescription": "Aprende el patrón exacto sobre f7 y la refutación sencilla (g6 y Cf6) que deja a la Dama blanca perdida de tiempos desde el inicio.",
+  "primaryKeyword": "mate del pastor ajedrez como defenderse",
+  "secondaryKeywords": [
+    "mate del pastor ajedrez como defenderse paso a paso",
+    "mate del pastor ajedrez como defenderse ejemplos",
+    "mate del pastor ajedrez como defenderse principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver mate del pastor ajedrez como defenderse con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Bobby Fischer Te Enseña Ajedrez",
+    "Cómo Ganar a tu Papá al Ajedrez"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Mate en 4 Jugadas",
+    "kingHeightOrStandard": "Ataque sobre f7",
+    "levelOrAudience": "Principiantes y Escolares",
+    "techOrMaterial": "Defensa y Refutación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1069,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mate del Pastor se produce en cuatro jugadas atacando la casilla débil f7 con el Alfil (Ac4) y la Dama (Dh5 o Df3): 1.e4 e5 2.Ac4 Cc6 3.Dh5 Cf6?? 4.Dxf7#. Para defenderte correctamente y castigar a las blancas, tras 3.Dh5 juega primero 3...g6 (expulsando la Dama; nunca juegues ...g6 antes de defender e5 con ...Cc6) y, tras 4.Df3, desarrolla 4...Cf6 bloqueando la amenaza y ganando ventaja de desarrollo.",
+  "verdictBullets": [
+    "La casilla f7 (y f2 para las blancas) es el punto más vulnerable al inicio porque solo la defiende el Rey.",
+    "NUNCA juegues 2...g6?? ante 2.Dh5 antes de defender el peón de e5, o sufrirás 3.Dxe5+ ganando la Torre de h8.",
+    "La secuencia defensiva perfecta tras 1.e4 e5 2.Dh5 Cc6 3.Ac4 es: 3...g6! 4.Df3 Cf6!.",
+    "Castigar el Mate del Pastor deja a las blancas con la Dama expuesta y varios tiempos perdidos."
+  ],
+  "comparisonTable": {
+    "caption": "Secuencia del Mate del Pastor y su defensa exacta jugada a jugada",
+    "headers": [
+      "Jugada",
+      "Ataque Blanco",
+      "Error Fatal Negro",
+      "Defensa Correcta Negra",
+      "Efecto en el Tablero"
+    ],
+    "rows": [
+      [
+        "Jugada 1",
+        "1.e4",
+        "1...e5",
+        "1...e5",
+        "Apertura estándar de peón de rey"
+      ],
+      [
+        "Jugada 2",
+        "2.Ac4 (o 2.Dh5)",
+        "2...Cc6",
+        "2...Cc6",
+        "Defiende el peón central de e5"
+      ],
+      [
+        "Jugada 3",
+        "3.Dh5",
+        "3...Cf6??",
+        "3...g6!",
+        "g6 bloquea y ataca a la Dama blanca"
+      ],
+      [
+        "Jugada 4",
+        "4.Df3 (insiste)",
+        "4.Dxf7# (Mate)",
+        "4...Cf6!",
+        "Bloquea f7 y desarrolla pieza con tiempo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bobby Fischer Te Enseña Ajedrez (Bobby Fischer)",
+      "badge": "Entrenamiento de Mates",
+      "bestFor": "Aprender a detectar y defender amenazas directas de mate sobre el Rey",
+      "sizeOrFormat": "Tapa blanda en español, 336 páginas",
+      "materialOrTech": "Método visual pregunta-respuesta",
+      "levelOrStandard": "Principiantes",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Más de 275 diagramas progresivos de ataque y defensa",
+        "Enseña a comprobar siempre qué casillas vigila la Dama rival",
+        "No requiere tablero físico para estudiar",
+        "Refuerza el reflejo defensivo ante jaques dobles y mates en 1"
+      ],
+      "pros": [
+        "Elimina para siempre las derrotas tontas en la apertura",
+        "Apto desde 10 años y para adultos que empiezan",
+        "Aprendizaje muy rápido y visual"
+      ],
+      "cons": [
+        "No trata aperturas completas más allá del patrón de mate",
+        "Edición clásica en blanco y negro"
+      ],
+      "analysis": "Quien cae en el Mate del Pastor suele olvidar mirar qué amenaza la última jugada del rival. El método de preguntas visuales de Bobby Fischer entrena exactamente ese hábito de comprobación antes de mover.",
+      "queryES": "bobby fischer te enseña ajedrez",
+      "queryUS": "bobby fischer teaches chess spanish"
+    },
+    {
+      "name": "Cómo Ganar a tu Papá al Ajedrez (Murray Chandler)",
+      "badge": "Favorito Infantil",
+      "bestFor": "Niños que quieren aprender patrones de mate rápidos y cómo frenarlos en clase o casa",
+      "sizeOrFormat": "Tapa blanda ilustrada en español",
+      "materialOrTech": "50 patrones tácticos comentados",
+      "levelOrStandard": "7 a 12 años / 0 - 900 ELO",
+      "priceRange": "14 - 19 €/$",
+      "keySpecs": [
+        "Explica la debilidad de f7 con ejemplos claros y divertidos",
+        "Muestra decenas de mates en pocas jugadas",
+        "Diagramas grandes con flechas fáciles de seguir",
+        "Ideal para sorprender a amigos y familiares"
+      ],
+      "pros": [
+        "Engancha muchísimo a jugadores jóvenes",
+        "Convierte la táctica sobre f7 en una lección inolvidable",
+        "Lectura muy ágil"
+      ],
+      "cons": [
+        "Requiere saber mover todas las piezas previamente",
+        "Enfoque centrado en táctica corta"
+      ],
+      "analysis": "Murray Chandler dedica varios ejemplos divertidos a explicar por qué atacar `f7` funciona contra rivales distraídos y cómo defenderse ganando tiempos sobre la Dama.",
+      "queryES": "como ganar a tu papa al ajedrez murray chandler",
+      "queryUS": "how to beat your dad at chess murray chandler spanish"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-hace-el-mate-del-pastor",
+      "heading": "Cómo se hace el Mate del Pastor en 4 jugadas",
+      "level": 2,
+      "paragraphs": [
+        "La idea del Mate del Pastor consiste en reunir dos atacantes —la Dama y el Alfil— sobre la casilla `f7` antes de que las negras hayan sacado sus piezas defensivas. El orden clásico es `1.e4 e5 2.Ac4 Cc6 3.Dh5` (o `3.Df3`).",
+        "Si las negras no detectan la amenaza y juegan `3...Cf6??` pensando en atacar a la Dama, las blancas capturan `4.Dxf7#`: el Rey negro en `e8` no puede escapar ni capturar a la Dama porque está protegida por el Alfil de `c4`."
+      ]
+    },
+    {
+      "id": "como-defenderse-paso-a-paso-sin-caer-en-la-trampa",
+      "heading": "Cómo defenderse paso a paso (y no perder la Torre en h8)",
+      "level": 2,
+      "paragraphs": [
+        "Existe una trampa muy peligrosa cuando las blancas juegan la Dama en la jugada 2 (`1.e4 e5 2.Dh5`). Muchos principiantes reaccionan rápido con `2...g6??` para echar a la Dama, olvidando que el peón de `e5` ha quedado sin defensa. Entonces las blancas juegan `3.Dxe5+` dando jaque al Rey y capturando gratis la Torre en `h8` en la jugada siguiente.",
+        "La regla de oro es: primero defiende `e5` con `2...Cc6`. Solo cuando el peón de `e5` está protegido y las blancas juegan `3.Ac4`, entonces SÍ expulsas a la Dama con `3...g6!`. Si insisten con `4.Df3`, bloqueas tranquilamente la columna `f` con `4...Cf6!`."
+      ],
+      "callout": {
+        "label": "Secuencia Memorizable",
+        "text": "Contra 1.e4 e5 2.Dh5: primero 2...Cc6 (defiende e5). Contra 3.Ac4: juega 3...g6!. Contra 4.Df3: juega 4...Cf6!. Después sal con ...Cd4 atacando Dama y c2."
+      }
+    },
+    {
+      "id": "como-castigar-al-rival-tras-defenderte",
+      "heading": "Cómo castigar a las blancas después de frenar el ataque",
+      "level": 2,
+      "paragraphs": [
+        "Una vez has jugado `3...g6` y `4...Cf6`, tu posición ya es mejor que la del rival. Las blancas han movido la Dama dos veces y te han regalado tiempos de desarrollo. En tus siguientes jugadas puedes sacar el Alfil por `g7`, enrocarte (`O-O`) y saltar con `...Cd4` atacando a la Dama en `f3` y amenazando `...Cxc2+` (horquilla a Rey y Torre).",
+        "Por eso ningún jugador de club intenta el Mate del Pastor en torneos serios: si el rival conoce la defensa de cuatro jugadas, quien atacó queda claramente peor."
+      ]
+    },
+    {
+      "id": "por-que-no-abusar-del-mate-del-pastor",
+      "heading": "Por qué no debes basar tu juego en el Mate del Pastor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Mate del Pastor sirve para ganar partidas rápidas contra principiantes absolutos en los primeros días, depender de él frena tu progreso. Cuando juegues contra rivales de más de 700–800 ELO que conocen `...Cc6`, `...g6` y `...Cf6`, empezarás todas las partidas con desventaja de desarrollo.",
+        "Es mucho más rentable usar `1.e4 e5 2.Cf3 Cc6 3.Ac4` (Apertura Italiana) atacando `f7` con piezas bien desarrolladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Mate del Pastor y el Mate del Loco?",
+      "answer": "El Mate del Loco es el jaque mate más rápido posible del ajedrez (en solo 2 jugadas: 1.f3 e5 2.g4?? Dh4#) y ocurre por un suicidio posicional de las blancas abriendo su diagonal. El Mate del Pastor dura 4 jugadas y ataca f7."
+    },
+    {
+      "question": "¿Qué hago si tras 3...g6 las blancas juegan 4.Dd1 en lugar de 4.Df3?",
+      "answer": "Significa que las blancas han perdido dos tiempos enteros devolviendo la Dama a casa. Simplemente sigue desarrollando tus piezas con 4...Cf6, 5...Ag7 y 6...O-O con ventaja clara."
+    },
+    {
+      "question": "¿Se puede intentar el Mate del Pastor con piezas negras?",
+      "answer": "Con negras es aún peor porque vas un tiempo por detrás. Intentar 1.e4 e5 2.Cf3 Dh4?? pierde de inmediato tras 3.Cxh4."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

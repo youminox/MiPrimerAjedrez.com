@@ -1,0 +1,206 @@
+{
+  "id": 84,
+  "slug": "por-que-importa-el-peso-piezas-plomadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-de-madera",
+  "title": "Piezas Plomadas en Ajedrez: Simple, Doble y Triple Peso Explicados",
+  "metaDescription": "Cómo influye el centro de gravedad bajo y el peso real en gramos en la estabilidad durante apuros de tiempo y partidas blitz.",
+  "primaryKeyword": "piezas de ajedrez plomadas ventajas peso",
+  "secondaryKeywords": [
+    "piezas de ajedrez plomadas ventajas peso paso a paso",
+    "piezas de ajedrez plomadas ventajas peso ejemplos",
+    "piezas de ajedrez plomadas ventajas peso principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver piezas de ajedrez plomadas ventajas peso con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "House of Staunton Triple Weighted",
+    "Wegiel Tournament Nº 5"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Juegos Staunton Nº 5 y Nº 6",
+    "kingHeightOrStandard": "800 a 1.500 gramos por set",
+    "levelOrAudience": "Jugadores de Club, Blitz y Torneo",
+    "techOrMaterial": "Contrapeso Interno + Fieltro Verde"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las piezas plomadas incorporan un contrapeso metálico en su base que baja el centro de gravedad, evitando que vuelquen ante roces accidentales de la mano o vibraciones en la mesa. Mientras un set hueco de plástico pesa apenas 350 gramos y un set de madera sin plomo ronda los 550 gramos, un juego doble o triple plomado alcanza entre 1.000 y 1.500 gramos, ofreciendo una estabilidad indispensable en partidas rápidas y torneos.",
+  "verdictBullets": [
+    "El plomado baja el centro de gravedad para que la pieza se mantenga erguida incluso al rozar piezas vecinas.",
+    "Un juego triple peso de plástico (aprox. 1 kg) ofrece mejor estabilidad en blitz que muchas piezas de madera sin plomar.",
+    "En madera, el doble plomado (1.100–1.300 g) suele ser el punto más equilibrado para partidas de varias horas.",
+    "Las piezas mal plomadas con pegamento barato pueden hacer ruido interno o soltar el peso tras caídas."
+  ],
+  "comparisonTable": {
+    "caption": "Comparativa de peso total y sensaciones según el nivel de plomado (Set de 32–34 piezas Nº 5/6)",
+    "headers": [
+      "Categoría de Peso",
+      "Peso Total del Set",
+      "Peso del Rey",
+      "Estabilidad en Blitz",
+      "Recomendado Para"
+    ],
+    "rows": [
+      [
+        "Sin Plomo (Plástico hueco)",
+        "300 – 450 g",
+        "18 – 25 g",
+        "Baja (vuelca al menor roce)",
+        "Solo iniciación escolar económica"
+      ],
+      [
+        "Simple Plomado (Madera/Plástico)",
+        "650 – 850 g",
+        "35 – 45 g",
+        "Media (aceptable en rápidas)",
+        "Uso doméstico y estudio tranquilo"
+      ],
+      [
+        "Doble Plomado",
+        "950 – 1.250 g",
+        "50 – 65 g",
+        "Alta (muy equilibrado)",
+        "Torneos oficiales FIDE y clubes"
+      ],
+      [
+        "Triple Plomado",
+        "1.300 – 1.650 g",
+        "70 – 90 g",
+        "Máxima (efecto tentetieso)",
+        "Blitz intenso, lujo y manos pesadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "House of Staunton Triple Weighted Tournament Set (Plástico Triple Peso)",
+      "badge": "Referencia en Plástico Plomado",
+      "bestFor": "Jugadores de club y blitz que quieren máxima estabilidad sin gastar en madera",
+      "sizeOrFormat": "Rey 95 mm (3.75\") / Base 38 mm / 34 piezas",
+      "materialOrTech": "Plástico sólido triple plomado + fieltro verde",
+      "levelOrStandard": "Estándar Torneo USCF / FIDE (aprox. 1.050 g)",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Peso total superior al kilogramo pese a ser de plástico",
+        "Incluye 2 damas adicionales de repuesto",
+        "Fieltro de calidad en la base para deslizamiento suave"
+      ],
+      "pros": [
+        "Sensación en mano sorprendentemente sólida al capturar",
+        "Prácticamente irrompible si cae al suelo durante un apuro",
+        "Excelente relación estabilidad-precio"
+      ],
+      "cons": [
+        "No incluye tablero (se vende como juego de piezas sueltas o en combo Quiver)",
+        "Brillo plástico ligeramente superior al acabado mate del set oficial DGT"
+      ],
+      "analysis": "Las piezas Triple Weighted de House of Staunton demuestran mejor que ningún otro producto por qué el peso importa más que el material en el juego rápido. Pese a estar moldeadas en polímero, su núcleo metálico en la base las hace más pesadas y estables que muchos tableros de madera baratos. Si juegas partidas de 3+2 en el club o al aire libre con algo de brisa, el salto respecto a unas piezas huecas de juguetería es abismal.",
+      "queryES": "House of Staunton piezas ajedrez triple peso",
+      "queryUS": "House of Staunton Triple Weighted chess pieces"
+    },
+    {
+      "name": "Wegiel Tournament Nº 5 (Madera Europea Plomada)",
+      "badge": "Madera Clásica Equilibrada",
+      "bestFor": "Quienes prefieren la calidez de la madera con peso honesto de torneo",
+      "sizeOrFormat": "Rey 90 mm / Tablero plegable 48 × 48 cm",
+      "materialOrTech": "Carpe y sicomoro con plomado en base",
+      "levelOrStandard": "Staunton Nº 5 de Club",
+      "priceRange": "65 - 85 €/$",
+      "keySpecs": [
+        "Piezas de madera torneadas y plomadas en su base",
+        "Fieltro protector verde en todas las figuras",
+        "Tablero de marquetería con coordenadas algebraicas"
+      ],
+      "pros": [
+        "Equilibrio muy natural entre ligereza y firmeza",
+        "Estética europea tradicional con almacenamiento interno",
+        "Silenciosas al apoyarlas sobre el tablero de madera"
+      ],
+      "cons": [
+        "Peso menor que un set indio de boj triple plomado",
+        "Solo incluye 32 piezas sin damas extra"
+      ],
+      "analysis": "Dentro de la gama artesanal polaca de Wegiel, el modelo Tournament Nº 5 incorpora contrapeso metálico en las piezas frente a otros sets puramente decorativos de la marca. Aunque no busca el extremo de 1,5 kilos de los juegos triple peso de lujo, ofrece la estabilidad justa para que un rey o una dama de madera no bailen sobre la casilla durante el análisis o una partida doméstica seria.",
+      "queryES": "Wegiel Tournament No 5 ajedrez madera",
+      "queryUS": "Wegiel Tournament No 5 chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-centro-de-gravedad-en-el-tablero",
+      "heading": "La física del centro de gravedad: por qué una pieza plomada no vuelca",
+      "level": 2,
+      "paragraphs": [
+        "Una pieza de ajedrez como la Dama o el Rey es alta y estrecha. Si toda su masa está repartida de manera uniforme desde la base hasta la corona, basta un pequeño empujón lateral en la parte superior para generar palanca y tumbarla sobre los peones vecinos.",
+        "Al insertar un cilindro o disco de hierro o plomo dentro de la base inferior (a menos de dos centímetros del tablero), el centro de gravedad desciende drásticamente. Aunque inclines ligeramente un caballo al soltarlo rápido, el peso inferior lo endereza de forma casi automática, un efecto similar al de un tentetieso."
+      ],
+      "callout": {
+        "label": "Dato de Torneo",
+        "text": "En partidas presenciales con reloj, si tumbas accidentalmente varias piezas propias o del rival en apuros de tiempo, debes recolocarlas consumiendo tu propio reloj antes de pulsar la palanca."
+      }
+    },
+    {
+      "id": "simple-doble-y-triple-peso-no-existe-norma-unica",
+      "heading": "Simple, doble y triple peso: qué significan realmente estas etiquetas",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un detalle importante de la industria: no existe una norma FIDE que defina exactamente cuántos gramos equivale a 'doble' o 'triple' peso. Son denominaciones comerciales que cada fabricante utiliza para escalar sus propias líneas de producto.",
+        "Como referencia práctica fiable en Amazon, un set estándar Nº 6 (rey de 95 mm) sin plomar pesa alrededor de 400–550 g; un set doble plomado suele moverse entre 950 y 1.200 g, y un triple plomado supera normalmente los 1.300 gramos en madera o el kilogramo en plástico macizo."
+      ]
+    },
+    {
+      "id": "cuando-un-exceso-de-peso-puede-ser-contraproducente",
+      "heading": "Cuándo demasiado peso puede ser incómodo (y qué vigilar en el fieltro)",
+      "level": 2,
+      "paragraphs": [
+        "Más gramos no siempre equivale a mejor experiencia en todos los escenarios. En sesiones largas de estudio de cuatro o cinco horas donde mueves piezas constantemente analizando variantes, un set excesivamente pesado (por encima de 1,7 kilos) puede fatigar ligeramente la muñeca o resultar ruidoso si se suelta con fuerza sobre un tablero fino.",
+        "Además, un contrapeso mal fijado dentro de madera muy seca puede llegar a aflojarse con los años si la pieza cae al suelo. Por eso es fundamental comprar marcas contrastadas que sellen el peso con resina o tacos roscados antes de adherir un fieltro grueso."
+      ],
+      "bullets": [
+        "Para niños menores de 8 años: mejor un plomado ligero-medio (600–800 g) fácil de manejar.",
+        "Para clubes y partidas rápidas: doble o triple peso en plástico o boj.",
+        "Para viento en exteriores o terrazas: piezas plomadas combinadas con tablero de silicona."
+      ]
+    },
+    {
+      "id": "como-comprobar-la-calidad-del-plomado-en-casa",
+      "heading": "Cómo comprobar si unas piezas están bien plomadas nada más recibirlas",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir un juego nuevo, agita suavemente el rey y la dama junto al oído para confirmar que el contrapeso interno está firmemente sellado y no produce ningún clic metálico al moverse.",
+        "Después, apoya la palma con suavidad sobre la corona y empuja lateralmente unos milímetros: una pieza bien plomada debe recuperar la vertical al instante y deslizarse de forma homogénea sobre su fieltro sin engancharse en el borde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las piezas plomadas llevan plomo tóxico hoy en día?",
+      "answer": "En la inmensa mayoría de fabricantes actuales (especialmente los vendidos en Europa y EE. UU.), el término 'plomado' es histórico: el contrapeso interior suele fabricarse con acero, hierro o aleaciones metálicas seguras y recubiertas bajo el fieltro."
+    },
+    {
+      "question": "¿Cuántos gramos debe pesar un buen juego de torneo de tamaño Nº 6?",
+      "answer": "Para un juego de tamaño torneo oficial (rey de 95 mm), el punto dulce se sitúa entre 1.000 y 1.350 gramos en total (alrededor de 50 a 65 gramos solo el Rey). Por debajo de 700 gramos se notan demasiado ligeras."
+    },
+    {
+      "question": "¿Se puede añadir peso casero a piezas de ajedrez huecas de plástico?",
+      "answer": "Sí, muchos aficionados retiran el fieltro inferior, rellenan la cavidad de la base con tuercas metálicas o masilla de fontanero/silicona caliente y vuelven a pegar fieltro nuevo, aunque el resultado nunca queda tan uniforme como un set plomado de fábrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-madera",
+    "mejores-ajedreces-madera-wegiel",
+    "wegiel-ambassador-54-cm-analisis",
+    "house-of-staunton-grandmaster-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

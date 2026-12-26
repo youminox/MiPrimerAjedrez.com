@@ -1,0 +1,269 @@
+{
+  "id": 75,
+  "slug": "mejores-tableros-ajedrez-dgt",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "tableros-electronicos",
+  "title": "Mejores Tableros de Ajedrez DGT: Centaur, Pegasus y e-Board",
+  "metaDescription": "Guía completa de la marca oficial FIDE Digital Game Technology (DGT): diferencias entre DGT Centaur, DGT Pegasus y Smart Board en Amazon.",
+  "primaryKeyword": "mejores tableros ajedrez dgt",
+  "secondaryKeywords": [
+    "mejores tableros ajedrez dgt amazon",
+    "mejores tableros ajedrez dgt opiniones",
+    "mejores tableros ajedrez dgt precio",
+    "dgt centaur español"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) enfocada en comparar y comprar mejores tableros ajedrez dgt en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DGT Centaur",
+    "DGT Pegasus",
+    "DGT Smart Board",
+    "DGT e-Board Walnut"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Escaques 40 - 55 mm",
+    "kingHeightOrStandard": "Marca Oficial FIDE",
+    "levelOrAudience": "Hogar, Online y Retransmisión",
+    "techOrMaterial": "E-Ink / LED / Sensores DGT"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1750,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Digital Game Technology (DGT) es el fabricante oficial de los tableros y relojes empleados en los Campeonatos del Mundo FIDE, pero cada uno de sus modelos está pensado para un uso distinto: el DGT Centaur es el mejor para jugar offline en casa contra una IA adaptativa sin móvil; el DGT Pegasus es la opción diseñada para partidas online en Lichess y Chess.com; y el DGT Smart Board junto al DGT e-Board Walnut son los tableros de tamaño torneo de 55 mm con reconocimiento individual de piezas para clubes, grabación PGN y retransmisión en directo.",
+  "verdictBullets": [
+    "DGT Centaur: 100 % autónomo con pantalla E-Ink y motor adaptativo; no sirve para jugar online en Lichess/Chess.com.",
+    "DGT Pegasus: pensado exclusivamente para jugar online por Bluetooth con anillos LED, aunque sin lectura individual de piezas.",
+    "DGT Smart Board: tablero de plástico de tamaño torneo FIDE (escaque 55 mm) con tecnología profesional DGT a menor precio que la madera.",
+    "DGT e-Board Walnut: el estándar de lujo en madera de nogal visto en torneos de élite para grabar partidas con LiveChess o ChessBase."
+  ],
+  "comparisonTable": {
+    "caption": "Comparativa de la gama de tableros electrónicos DGT",
+    "headers": [
+      "Modelo DGT",
+      "Uso Principal",
+      "Escaque y Material",
+      "Lectura Individual de Piezas",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "DGT Centaur",
+        "Jugar offline contra IA adaptativa",
+        "40 mm / Polímero mate",
+        "No (detección de presencia)",
+        "Entrenar y jugar en casa sin pantallas ni apps"
+      ],
+      [
+        "DGT Pegasus",
+        "Jugar online en Lichess y Chess.com",
+        "40 mm / Polímero mate",
+        "No (detección de presencia)",
+        "Partidas online rápidas con estética minimalista"
+      ],
+      [
+        "DGT Smart Board",
+        "Grabar partidas, análisis PC y retransmisión",
+        "55 mm / Polímero torneo",
+        "Sí (tecnología e-Board DGT)",
+        "Clubes, estudio serio con ChessBase y torneos"
+      ],
+      [
+        "DGT e-Board Walnut",
+        "Torneos profesionales y estudio de élite",
+        "55 mm / Madera de nogal",
+        "Sí (tecnología e-Board DGT)",
+        "Coleccionistas, clubes y retransmisión oficial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT Centaur",
+      "badge": "Mejor DGT para Casa Offline",
+      "bestFor": "Aficionados que quieren un rival físico silencioso sin conectar móvil ni ordenador",
+      "sizeOrFormat": "44 x 40 cm (escaques de 40 mm)",
+      "materialOrTech": "Superficie mate + pantalla de tinta electrónica E-Ink + LEDs circulares",
+      "levelOrStandard": "Adaptativo (600 - 2300+ ELO)",
+      "priceRange": "320 - 390 €/$",
+      "keySpecs": [
+        "Motor inteligente que adapta su fuerza en tiempo real a tu nivel de juego",
+        "Pantalla E-Ink lateral de alto contraste sin reflejos ni luz azul",
+        "Anillos LED circulares integrados en las casillas",
+        "Batería recargable integrada y piezas plomadas con fieltro"
+      ],
+      "pros": [
+        "Desconexión total de móviles y ordenadores: encender y jugar en 5 segundos",
+        "El modo adaptativo evita las jugadas artificiales de los bots antiguos",
+        "Muy silencioso y cómodo para partidas nocturnas en el salón"
+      ],
+      "cons": [
+        "No tiene conectividad oficial para jugar online en Chess.com o Lichess",
+        "No identifica piezas individuales si montas una posición desde cero sin configurar"
+      ],
+      "analysis": "El DGT Centaur es uno de los productos más originales y valorados de la marca neerlandesa porque resuelve una necesidad muy concreta: sentarse frente a un tablero real después del trabajo sin mirar otra pantalla brillante. Su pantalla E-Ink (como la de un lector Kindle) y sus discretos LEDs circulares blancos indican con elegancia las respuestas de la máquina. Al adaptarse de forma dinámica a tus errores y aciertos, ofrece partidas entretenidas tanto a un principiante de 800 ELO como a un jugador de club de 1800.",
+      "queryES": "DGT Centaur tablero ajedrez electronico",
+      "queryUS": "DGT Centaur electronic chess board"
+    },
+    {
+      "name": "DGT Pegasus",
+      "badge": "Mejor DGT para Juego Online",
+      "bestFor": "Jugadores de Chess.com y Lichess que prefieren el ecosistema DGT",
+      "sizeOrFormat": "35 x 35 cm (escaques de 40 mm)",
+      "materialOrTech": "Polímero mate blanco/negro + anillos LED + Bluetooth BLE",
+      "levelOrStandard": "Online (800 - 2200 ELO)",
+      "priceRange": "260 - 320 €/$",
+      "keySpecs": [
+        "Diseñado específicamente para conectarse vía Bluetooth con la app DGT Chess",
+        "Integración oficial con Chess.com y Lichess desde el teléfono o tablet",
+        "Piezas Staunton plomadas incluidas con tacto equilibrado"
+      ],
+      "pros": [
+        "Diseño limpio y moderno que ocupa poco espacio en el escritorio",
+        "Anillos LED muy estéticos alrededor de cada casilla",
+        "Compatible también con aplicaciones de terceros como WhitePawn"
+      ],
+      "cons": [
+        "Sin reconocimiento individual de piezas (requiere orden estricto al capturar)",
+        "En ritmos blitz muy rápidos puede desincronizarse si mueves con brusquedad"
+      ],
+      "analysis": "El DGT Pegasus nació como la respuesta de DGT al auge del ajedrez online doméstico. Mantiene la estética minimalista en blanco y negro del Centaur, pero sustituye la pantalla E-Ink y el motor interno por conectividad Bluetooth hacia tu smartphone. Para partidas rápidas de 10+0 o 15+10 en Lichess y Chess.com funciona con fluidez, aunque si buscas reconocimiento pieza a pieza mediante RFID para montar posiciones manuales, rivales como Chessnut Air ofrecen mayor versatilidad técnica por un precio similar.",
+      "queryES": "DGT Pegasus tablero ajedrez inteligente",
+      "queryUS": "DGT Pegasus smart chess board"
+    },
+    {
+      "name": "DGT Smart Board",
+      "badge": "Torneo FIDE Económico",
+      "bestFor": "Clubes, entrenadores y jugadores que quieren tecnología profesional DGT de 55 mm",
+      "sizeOrFormat": "52 x 52 cm (escaques reglamentarios de 55 mm)",
+      "materialOrTech": "Polímero resistente de torneo + lectura individual electrónica DGT",
+      "levelOrStandard": "Homologado FIDE / Clubes",
+      "priceRange": "420 - 520 €/$",
+      "keySpecs": [
+        "Misma electrónica de reconocimiento individual de piezas que los tableros de madera del Mundial",
+        "Escaques de tamaño oficial 55 mm compatibles con piezas electrónicas DGT Timeless o Plastic",
+        "Conexión USB/Serial y compatibilidad nativa con DGT LiveChess, Fritz y ChessBase"
+      ],
+      "pros": [
+        "Permite retransmitir torneos de club en directo a internet con fiabilidad absoluta",
+        "Reconoce al instante cualquier posición que coloques sobre el tablero",
+        "Mucho más ligero y económico que los tableros DGT de madera maciza"
+      ],
+      "cons": [
+        "No tiene luces LED en las casillas (muestra jugadas en la pantalla del PC o reloj DGT3000)",
+        "Las piezas electrónicas DGT suelen venderse aparte o en pack específico"
+      ],
+      "analysis": "El DGT Smart Board es el secreto mejor guardado del catálogo DGT para clubes y jugadores serios. Mientras los tableros DGT de madera superan fácilmente los 750-900 euros con piezas, el Smart Board mete exactamente los mismos sensores profesionales de reconocimiento individual dentro de un cuerpo plástico robusto con escaques de 55 mm. Es la herramienta ideal para grabar tus partidas presenciales en PGN automáticamente, conectar un reloj DGT 3000 o estudiar con ChessBase en ordenador.",
+      "queryES": "DGT Smart Board tablero ajedrez electronico",
+      "queryUS": "DGT Smart Board electronic chess"
+    },
+    {
+      "name": "DGT e-Board Walnut",
+      "badge": "Estándar de Élite Mundial",
+      "bestFor": "Jugadores avanzados, coleccionistas y clubes que exigen madera noble y precisión FIDE",
+      "sizeOrFormat": "54 x 54 cm (escaques de 55 mm)",
+      "materialOrTech": "Madera de nogal y arce + sensores e-Board DGT individuales",
+      "levelOrStandard": "Torneo FIDE / Retransmisión Oficial",
+      "priceRange": "750 - 950 €/$",
+      "keySpecs": [
+        "Tablero oficial utilizado en Campeonatos del Mundo y Torneos de Candidatos",
+        "Lectura instantánea de cada pieza individual sin necesidad de LEDs",
+        "Compatible con conexión USB-C/Bluetooth (según versión) y reloj DGT 3000"
+      ],
+      "pros": [
+        "Sensación insuperable de madera noble con piezas electrónicas DGT Timeless o Royal",
+        "Fiabilidad probada durante décadas en competiciones de élite",
+        "Graba automáticamente todas tus partidas en memoria o PC"
+      ],
+      "cons": [
+        "Inversión muy elevada orientada a entusiastas o clubes",
+        "Sin luces LED en el tablero (requiere reloj o pantalla de PC para ver jugadas remotas)"
+      ],
+      "analysis": "El DGT e-Board Walnut es el icono que ves en las mesas principales de cualquier gran torneo internacional. No intenta ser un juguete con luces LED de colores; es un tablero de madera de nogal artesanal con electrónica oculta de precisión quirúrgica. Si analizas a diario con ChessBase o quieres grabar automáticamente partidas clásicas con amigos sin anotar en papel, es el estándar de referencia mundial.",
+      "queryES": "DGT e-Board Walnut tablero ajedrez madera",
+      "queryUS": "DGT e-Board walnut electronic chess board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dgt-no-usa-leds-en-eboard",
+      "heading": "Por qué los tableros profesionales DGT (Smart Board y Walnut) no llevan luces LED",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores esperan que un tablero DGT de 800 euros se ilumine con LEDs al conectarlo a Lichess, pero la línea profesional e-Board está diseñada con otro propósito: la retransmisión de torneos y el análisis en ChessBase. En un campeonato oficial FIDE está prohibido que el tablero tenga luces que puedan distraer o dar señales.",
+        "Por eso, si quieres luces LED en los escaques para jugar contra máquinas o rivales online sin mirar el móvil, debes elegir dentro de DGT únicamente el Centaur (para offline) o el Pegasus (para online)."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "Comprueba siempre si el anuncio de Amazon del DGT Smart Board o e-Board incluye el juego de piezas electrónicas DGT. Muchos tableros profesionales se venden solos (Board Only) para quienes ya tienen piezas compatibles."
+      }
+    },
+    {
+      "id": "centaur-vs-pegasus-cual-elegir",
+      "heading": "DGT Centaur frente a DGT Pegasus: no compres el modelo equivocado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera el Centaur y el Pegasus se parecen mucho en estética mate y anillos LED, cumplen funciones opuestas. El Centaur es una consola autónoma: lleva ordenador interno y pantalla E-Ink para jugar offline contra su IA adaptativa, pero no sirve para jugar en Chess.com ni Lichess.",
+        "El Pegasus, por el contrario, no tiene ordenador ni pantalla propios: es un puente Bluetooth pensado exclusivamente para jugar partidas online en Lichess o Chess.com a través de tu teléfono."
+      ]
+    },
+    {
+      "id": "piezas-electronicas-dgt-compatibilidad",
+      "heading": "Compatibilidad de las piezas electrónicas DGT entre tableros",
+      "level": 2,
+      "paragraphs": [
+        "Las piezas electrónicas profesionales de DGT (modelos Timeless, Classic, Royal o Plastic e-Pieces) llevan bobinas pasivas calibradas en su base que funcionan tanto en el DGT Smart Board como en el DGT e-Board Walnut o Rosewood. En cambio, las piezas del Centaur y el Pegasus son específicas de esos dos modelos compactos y no son intercambiables con los tableros de torneo de 55 mm."
+      ]
+    },
+    {
+      "id": "software-compatible-dgt",
+      "heading": "Software compatible con DGT: LiveChess, ChessBase y apps móviles",
+      "level": 2,
+      "paragraphs": [
+        "Para sacar todo el partido a un DGT Smart Board o Walnut en el ordenador, la propia marca ofrece gratuitamente el software DGT LiveChess y los controladores RabbitPlugin para conectar el tablero directamente con ChessBase, Fritz y Arena.",
+        "En el caso del DGT Pegasus, todo el control pasa por la app oficial DGT Chess en iOS o Android, aunque muchos usuarios avanzados prefieren la app WhitePawn por su estabilidad adicional en Lichess."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tablero DGT adecuado para tu perfil de jugador",
+    "paragraphs": [
+      "Identifica primero tu escenario principal de uso. Si quieres jugar partidas tranquilas en el salón contra un rival inteligente sin usar el teléfono, el DGT Centaur es insuperable en su categoría. Si tu objetivo es jugar partidas en Lichess y Chess.com desde el escritorio con marca DGT, el Pegasus es el modelo indicado.",
+      "Por último, si eres entrenador, gestionas un club o analizas partidas serias con ChessBase y quieres tamaño reglamentario de 55 mm con reconocimiento individual de piezas, elige el DGT Smart Board (en plástico de torneo) o el DGT e-Board Walnut (en madera noble)."
+    ],
+    "bullets": [
+      "¿Jugar offline en casa sin móvil ni apps? -> DGT Centaur.",
+      "¿Jugar online en Lichess/Chess.com con LEDs? -> DGT Pegasus.",
+      "¿Tamaño torneo FIDE 55 mm para PC, ChessBase o club? -> DGT Smart Board o e-Board Walnut.",
+      "Verifica siempre en Amazon si el pack incluye las piezas electrónicas y cables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre el DGT Smart Board y el DGT e-Board Walnut?",
+      "answer": "La electrónica interna de sensores es prácticamente idéntica (ambos reconocen cada pieza individualmente en tamaño torneo de 55 mm), pero el Smart Board está fabricado en plástico resistente de competición a un precio mucho más accesible, mientras que el e-Board Walnut está hecho en madera de nogal."
+    },
+    {
+      "question": "¿Se puede usar un reloj DGT 3000 conectado directamente a un DGT Pegasus o Centaur?",
+      "answer": "No. El puerto de conexión directa para relojes DGT 3000/DGT Pi está disponible únicamente en la gama profesional (DGT Smart Board y DGT e-Board de madera), no en los modelos domésticos Centaur y Pegasus."
+    },
+    {
+      "question": "¿Qué tablero DGT es mejor para un jugador principiante?",
+      "answer": "El DGT Centaur es el más amigable para principiantes porque su motor se adapta automáticamente a niveles bajos (desde unos 600 ELO) sin necesidad de configurar aplicaciones complejas en el móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

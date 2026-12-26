@@ -1,0 +1,207 @@
+{
+  "id": 86,
+  "slug": "que-pasa-si-se-acaba-el-tiempo-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Qué Ocurre al Caer la Bandera del Reloj: Victoria o Tablas Reglamentarias",
+  "metaDescription": "Cuándo pierdes automáticamente al quedarte sin tiempo y en qué casos concretos la FIDE decreta tablas si el rival no tiene mate posible.",
+  "primaryKeyword": "que pasa si se acaba el tiempo en ajedrez",
+  "secondaryKeywords": [
+    "que pasa si se acaba el tiempo en ajedrez paso a paso",
+    "que pasa si se acaba el tiempo en ajedrez ejemplos",
+    "que pasa si se acaba el tiempo en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que pasa si se acaba el tiempo en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 2500",
+    "Leap KK9908"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglamento Oficial FIDE Art. 6.9",
+    "kingHeightOrStandard": "Caída de Bandera / Tiempo Agotado",
+    "levelOrAudience": "Jugadores de Torneo y Online",
+    "techOrMaterial": "Relojes Digitales FIDE / Plataformas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando se te acaba el tiempo en ajedrez (caída de bandera), pierdes la partida automáticamente salvo en dos excepciones clave del reglamento FIDE: si ya se produjo un jaque mate o ahogado previo sobre el tablero, o si tu rival no puede darte jaque mate mediante ninguna serie posible de jugadas legales (material insuficiente o posición bloqueada). En ese último caso, la partida termina en tablas reglamentarias.",
+  "verdictBullets": [
+    "Por norma general, agotar el reloj supone derrota inmediata, aunque tengas ventaja decisiva de dama y torres.",
+    "Si tu oponente solo conserva su Rey, o Rey y un Caballo/Alfil sin más piezas en el tablero, el resultado es tablas (nunca derrota).",
+    "En plataformas online (Chess.com / Lichess), el criterio sobre Rey+Caballo vs Rey+Peón puede variar respecto a la FIDE presencial.",
+    "Si ambos relojes muestran 0:00 sin que nadie reclamara a tiempo, en torneo presencial suele aplicarse la regla de tablas si no es el último periodo."
+  ],
+  "comparisonTable": {
+    "caption": "Resultado oficial FIDE cuando cae tu bandera según el material restante del rival",
+    "headers": [
+      "Material del Rival (con tiempo)",
+      "Tu Material (sin tiempo)",
+      "Resultado FIDE",
+      "Motivo Reglamentario"
+    ],
+    "rows": [
+      [
+        "Rey solo",
+        "Dama, Torre y Peones",
+        "Tablas",
+        "El rey solitario jamás puede dar jaque mate"
+      ],
+      [
+        "Rey + 1 Alfil (o 1 Caballo)",
+        "Rey solo",
+        "Tablas",
+        "Imposible construir mate sin otras piezas que bloqueen"
+      ],
+      [
+        "Rey + 1 Alfil",
+        "Rey + 1 Peón (o Caballo)",
+        "Derrota (gana el rival)",
+        "Existe una secuencia legal (mate de ayuda) en la esquina"
+      ],
+      [
+        "Rey + 1 Peón",
+        "Rey solo",
+        "Derrota (gana el rival)",
+        "El peón puede coronar Dama o Torre y dar mate"
+      ],
+      [
+        "Rey + 2 Caballos",
+        "Rey solo",
+        "Tablas (FIDE) / Varía online",
+        "No hay mate forzado, pero sí mate legal si el rival coopera (en FIDE gana el rival si hay secuencia legal)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 2500 Reloj de Ajedrez Oficial FIDE",
+      "badge": "Referencia de Torneo",
+      "bestFor": "Evitar disputas en apuros de tiempo gracias a su barra visual de bandera",
+      "sizeOrFormat": "198 × 110 × 59 mm / Pantalla alto contraste",
+      "materialOrTech": "Plástico ABS + 2 pilas AA (4.000+ horas)",
+      "levelOrStandard": "Homologado FIDE 2023+",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "Barra inferior visual que parpadea al entrar en el último periodo",
+        "Muestra la bandera caída de forma inequívoca con el orden de llegada",
+        "30 ritmos preprogramados incluyendo Fischer y Bronstein"
+      ],
+      "pros": [
+        "Indica claramente qué jugador agotó el tiempo primero si caen ambos",
+        "Contraste excelente incluso en salas poco iluminadas",
+        "Aprobado para todos los torneos federados oficiales"
+      ],
+      "cons": [
+        "No tiene conexión lateral para tableros electrónicos DGT",
+        "Precio superior a relojes chinos genéricos"
+      ],
+      "analysis": "En partidas rápidas presenciales, la caída de bandera suele generar discusiones cuando ambos jugadores tienen menos de diez segundos. El DGT 2500 resuelve este problema con una pantalla más nítida que su antecesor (el 2010) y una barra indicadora en la base que muestra a distancia quién tiene el turno y congela automáticamente el reloj perdedor con el símbolo de bandera, impidiendo que el otro siga descontando por error.",
+      "queryES": "DGT 2500 reloj ajedrez",
+      "queryUS": "DGT 2500 chess clock"
+    },
+    {
+      "name": "Leap KK9908 / PQ9907S Reloj Digital Económico",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Clubes escolares, partidas amistosas en cafetería y práctica blitz",
+      "sizeOrFormat": "Compacto 140 × 88 × 45 mm",
+      "materialOrTech": "ABS ligero con alarma sonora opcional",
+      "levelOrStandard": "Uso doméstico y escolar",
+      "priceRange": "18 - 28 €/$",
+      "keySpecs": [
+        "Soporta incremento Fischer, Delay y cuenta atrás simple",
+        "Aviso acústico configurable cuando quedan pocos segundos",
+        "Muy ligero para llevar en la funda del tablero enrollable"
+      ],
+      "pros": [
+        "Precio imbatible para entrenar apuros de tiempo en casa",
+        "Permite fijar tiempos distintos para dar ventaja entre niveles",
+        "Botones grandes fáciles de pulsar en partidas de 3+2"
+      ],
+      "cons": [
+        "No homologado para campeonatos nacionales oficiales FIDE",
+        "Plástico más ligero que la gama DGT"
+      ],
+      "analysis": "Si quieres entrenar la gestión de los últimos treinta segundos sin gastar sesenta euros en un reloj oficial, los modelos Leap como el PQ9907S o KK9908 cumplen perfectamente en partidas de club o café. Su pitido opcional y la lectura clara de décimas en los últimos segundos ayudan a interiorizar el ritmo antes de competir en torneos federados.",
+      "queryES": "Leap reloj ajedrez digital",
+      "queryUS": "Leap digital chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-principio-basico-de-la-caida-de-bandera",
+      "heading": "Qué es la caída de bandera y quién puede reclamarla",
+      "level": 2,
+      "paragraphs": [
+        "El término 'caer la bandera' proviene de los antiguos relojes analógicos de ajedrez: cuando el minutero se acercaba a las doce en punto, levantaba una pequeña pestaña roja de plástico que caía bruscamente al llegar a cero. En los relojes digitales actuales aparece un icono de bandera junto a 0:00.",
+        "En un torneo presencial oficial, el árbitro o cualquiera de los dos jugadores puede señalar la caída de bandera en cuanto ocurre. Sin embargo, si sobre el tablero ya hay un jaque mate o una posición de ahogado antes de que el árbitro observe la bandera caída, prevalece lo ocurrido en el tablero (el mate gana y el ahogado es tablas)."
+      ],
+      "callout": {
+        "label": "Regla FIDE Importante",
+        "text": "En partidas presenciales sin incremento, si te das cuenta de que tu rival se quedó sin tiempo, debes detener el reloj y reclamarlo antes de que realice o confirme otro movimiento si el tablero ya está en posición final."
+      }
+    },
+    {
+      "id": "excepcion-de-tablas-por-material-insuficiente",
+      "heading": "La excepción de tablas: cuando el rival no puede dar mate ni con tu ayuda",
+      "level": 2,
+      "paragraphs": [
+        "El artículo 6.9 de las Leyes del Ajedrez de la FIDE introduce un matiz fascinante que sorprende a muchos aficionados. Si se te acaba el tiempo, pierdes salvo que el rival no pueda darte jaque mate mediante ninguna serie posible de jugadas legales.",
+        "Fíjate en la palabra clave: 'posible', no 'forzada'. Por ejemplo, si te quedas sin tiempo teniendo Rey y Peón contra Rey y Alfil del rival, pierdes la partida. Aunque un Rey y un Alfil no pueden dar mate forzoso a un Rey solitario, tu propio peón podría avanzar, coronar en caballo y encerrar a tu propio rey en una esquina (h8) para recibir mate del alfil rival. Como esa secuencia legal existe aunque nadie la jugaría voluntariamente, el reglamento FIDE decreta derrota."
+      ]
+    },
+    {
+      "id": "diferencias-entre-fide-chess-com-y-lichess",
+      "heading": "Diferencias entre el reglamento FIDE, Chess.com y Lichess",
+      "level": 2,
+      "paragraphs": [
+        "Las plataformas online simplifican ligeramente la regla FIDE porque automatizar millones de posiciones posibles de mate de ayuda en tiempo real tiene matices distintos según el servidor.",
+        "Tanto Chess.com como Lichess declaran tablas automáticas cuando al jugador con tiempo solo le queda Rey, Rey+Alfil, Rey+Caballo o Rey+2 Caballos contra Rey solitario (en Chess.com). En cambio, en Lichess, si tienes Rey+Caballo contra Rey+Peón y se te acaba el tiempo al de los peones, suele evaluarse si existe mate posible igual que en la FIDE."
+      ],
+      "bullets": [
+        "Rey + Alfil vs Rey solo: siempre tablas en FIDE, Chess.com y Lichess.",
+        "Rey + 2 Caballos vs Rey + Peón: en FIDE el bando de los dos caballos gana si el otro cae por tiempo (incluso puede ganar en el tablero), y contra Rey solo también existe mate de ayuda en la esquina.",
+        "Posiciones totalmente cerradas: en torneo presencial, si las cadenas de peones impiden cualquier acceso al rey, el árbitro puede decretar tablas aunque haya torres en el tablero."
+      ]
+    },
+    {
+      "id": "como-evitar-perder-por-tiempo-en-finales-ganados",
+      "heading": "Cómo evitar perder por tiempo cuando tienes partida ganada",
+      "level": 2,
+      "paragraphs": [
+        "La derrota por tiempo en posición completamente ganada es una de las experiencias más frustrantes del ajedrez. La mejor vacuna es jugar siempre modalidades con incremento (como 3+2, 5+3 o 10+5), donde cada movimiento añade segundos suficientes para ejecutar mates básicos de torre o dama sin pánico.",
+        "En partidas presenciales sin incremento, recuerda que no estás obligado a seguir anotando en tu planilla si te quedan menos de cinco minutos en el reloj durante el primer control. Concéntrate en simplificar piezas y hacer jugadas seguras rápidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si doy jaque mate justo cuando mi reloj marca 0:00 pero antes de pulsar el reloj, gano la partida?",
+      "answer": "Sí. Según las Leyes del Ajedrez de la FIDE, el jaque mate termina la partida inmediatamente en el instante en que la pieza se suelta sobre la casilla legal, sin necesidad de pulsar el reloj, siempre que la bandera no hubiera caído antes de completar la jugada."
+    },
+    {
+      "question": "¿Qué pasa si a los dos jugadores se nos acaba el tiempo en el reloj?",
+      "answer": "Si ambos relojes muestran 0:00 y no es posible determinar qué bandera cayó primero, en el último periodo de tiempo la partida se declara tablas. En relojes digitales modernos como el DGT 2500, el reloj congela al primero que llegó a cero."
+    },
+    {
+      "question": "¿Puedo reclamar tablas si me queda poco tiempo y la posición está completamente muerta?",
+      "answer": "En torneos presenciales sin incremento (ritmo finish), el antiguo artículo 10.2 que permitía pedir tablas al árbitro si el rival no intentaba ganar fue sustituido por el uso generalizado de incrementos o la regla de las 50 jugadas / triple repetición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

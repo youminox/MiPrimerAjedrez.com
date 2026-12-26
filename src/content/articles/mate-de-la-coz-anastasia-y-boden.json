@@ -1,0 +1,194 @@
+{
+  "id": 245,
+  "slug": "mate-de-la-coz-anastasia-y-boden",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Mate de la Coz, Mate de Anastasia y Mate de Boden Paso a Paso",
+  "metaDescription": "Aprende a ejecutar sacrificios de Dama para encerrar al rey enemigo con sus propias piezas y rematar con el caballo o los dos alfiles.",
+  "primaryKeyword": "mate de la coz ahogado caballo ajedrez",
+  "secondaryKeywords": [
+    "mate de la coz ahogado caballo ajedrez paso a paso",
+    "mate de la coz ahogado caballo ajedrez ejemplos",
+    "mate de la coz ahogado caballo ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver mate de la coz ahogado caballo ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Chess 5334 Problems László Polgár",
+    "Escuela de Táctica Antonio Gude"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "3 patrones clásicos de sacrificio y mate",
+    "kingHeightOrStandard": "Nivel: 1000–2000 ELO",
+    "levelOrAudience": "Jugadores tácticos que buscan remates brillantes",
+    "techOrMaterial": "Sacrificio de Dama + bloqueo de casillas de escape"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mate de la Coz (o mate ahogado) encierra al Rey rival en la esquina rodeado por sus propias piezas mediante un sacrificio de Dama (Dg8+! Txg8) para que el Caballo remate con Cf7#. El Mate de Anastasia combina un Caballo en e7 (controlando g8 y g6) con un sacrificio en h7 y una Torre entrando por la columna h. El Mate de Boden usa dos Alfiles en diagonales cruzadas tras sacrificar la Dama en c6 para abrir la diagonal.",
+  "verdictBullets": [
+    "Los tres patrones comparten una idea artística: sacrificas la Dama para forzar el bloqueo o apertura exacta del remate.",
+    "El Mate de la Coz requiere que el Rey esté en el rincón (h8/h1) y un caballo alcance f7/f2 mientras una dama o alfil cubre la diagonal.",
+    "El Mate de Anastasia funciona de maravilla cuando la columna h está abierta y tu caballo controla e7.",
+    "Practicar estos patrones en bloques repetitivos permite ver el sacrificio de Dama en dos segundos durante una partida."
+  ],
+  "comparisonTable": {
+    "caption": "Guía visual de los tres mates tácticos con sacrificio",
+    "headers": [
+      "Patrón de Mate",
+      "Piezas rematadoras",
+      "Sacrificio típico",
+      "Posición clave del Rey rival"
+    ],
+    "rows": [
+      [
+        "Mate de la Coz",
+        "Caballo solo (Cf7#)",
+        "Dama en g8+ (obligando Txg8)",
+        "En h8 rodeado por torre en g8 y peones g7/h7"
+      ],
+      [
+        "Mate de Anastasia",
+        "Caballo (e7) + Torre (h-file)",
+        "Dama o pieza en h7+",
+        "En h8 con peón en g7 y casillas g8/g6 cubiertas"
+      ],
+      [
+        "Mate de Boden",
+        "Dos Alfiles en X",
+        "Dama en c6+ (obligando bxc6)",
+        "En c8/d8 tras enroque largo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chess: 5334 Problems, Combinations and Games – László Polgár",
+      "badge": "Biblia de Patrones",
+      "bestFor": "Grabar en el subconsciente cientos de variaciones de Mate de la Coz, Anastasia y Boden",
+      "sizeOrFormat": "Tapa dura/blanda monumental, más de 1.100 páginas",
+      "materialOrTech": "5334 diagramas ordenados de mate en 1 a mate en 3",
+      "levelOrStandard": "800–2100 ELO",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Miles de ejercicios de mate en 2 y mate en 3 jugadas sin texto superfluo",
+        "Incluye secciones completas de mates con caballo y alfiles cruzados",
+        "El libro con el que László Polgár entrenó a las hermanas Polgár"
+      ],
+      "pros": [
+        "Repetición espaciada natural que automatiza la visión de sacrificios de dama",
+        "Prácticamente no requiere idioma: son diagramas universales",
+        "Te dura años de entrenamiento diario"
+      ],
+      "cons": [
+        "Libro muy pesado para llevar en la mochila",
+        "No contiene explicaciones teóricas largas entre ejercicios"
+      ],
+      "analysis": "Para ver un Mate de Boden o un Mate de la Coz en una partida rápida de 5 minutos, tu cerebro no puede ponerse a inventar el concepto desde cero: tiene que haber visto ese dibujo cincuenta veces antes. El compendio de 5334 problemas de László Polgár es la herramienta más efectiva jamás impresa para construir esa biblioteca visual.",
+      "queryES": "5334 problems Laszlo Polgar ajedrez",
+      "queryUS": "Chess 5334 Problems Combinations and Games Polgar"
+    },
+    {
+      "name": "Escuela de Táctica – Antonio Gude",
+      "badge": "Explicación en Español",
+      "bestFor": "Entender la lógica paso a paso detrás de cada patrón de mate y su defensa",
+      "sizeOrFormat": "Libro técnico en español",
+      "materialOrTech": "Teoría táctica clasificada por temas",
+      "levelOrStandard": "1000–1900 ELO",
+      "priceRange": "20 - 28 €/$",
+      "keySpecs": [
+        "Capítulos dedicados específicamente a redes de mate clásicas",
+        "Ejemplos reales de partidas magistrales en español",
+        "Ejercicios comentados para corregir errores de cálculo"
+      ],
+      "pros": [
+        "Explica cómo preparar la red de mate antes de sacrificar",
+        "Notación española clara y comentarios didácticos",
+        "Excelente equilibrio entre teoría y práctica"
+      ],
+      "cons": [
+        "Menor volumen total de diagramas rápidos que Polgár",
+        "Requiere lectura atenta"
+      ],
+      "analysis": "Antonio Gude descompone cada motivo de mate mostrando primero las piezas que deben estar coordinadas antes de lanzar el sacrificio ganador.",
+      "queryES": "Escuela de tactica Antonio Gude",
+      "queryUS": "Antonio Gude chess tactics"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mate-de-la-coz-paso-a-paso",
+      "heading": "El Mate de la Coz (mate ahogado): la secuencia exacta de 4 jugadas",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que el Rey negro está en h8 con sus peones en g7 y h7. Tu Dama está en la diagonal a2-g8 (por ejemplo en b3 o c4) y tu Caballo está en g5. La secuencia ganadora arranca con 1.Cf7+ Rg8.",
+        "Ahora llega el famoso jaque doble que obliga al rey a volver al rincón: 2.Ch6++ Rh8 (si 2...Rf8, sigue 3.Df7#). Y en ese instante ejecutas el sacrificio estético: 3.Dg8+! Txg8 (el Rey no puede capturar porque la dama está defendida por el caballo en h6). Finalmente, el caballo salta para dar el golpe mortal: 4.Cf7#, con el Rey completamente asfixiado por su propia torre y peones."
+      ],
+      "callout": {
+        "label": "Detalle clave del Mate de la Coz",
+        "text": "Si el negro tiene una segunda torre o dama defendiendo g8, o si el peón de h7 ya avanzó a h6 dejando una casilla libre al Rey, el sacrificio 3.Dg8+ falla. Comprueba siempre las casillas de escape antes de entregar la dama."
+      }
+    },
+    {
+      "id": "mate-de-anastasia-caballo-y-torre",
+      "heading": "El Mate de Anastasia: el caballo en e7 y la columna h",
+      "level": 2,
+      "paragraphs": [
+        "El Mate de Anastasia recibe su nombre de una novela del siglo XIX y es sorprendentemente frecuente en partidas reales tras enroques cortos. Requiere un Caballo blanco en e7 (dando jaque si el Rey estaba en g8) que obliga al Rey a retirarse a h8.",
+        "Una vez el Rey está en h8, ese mismo Caballo de e7 controla dos casillas vitales: g8 y g6. Con el peón negro de g7 bloqueando la salida intermedia, solo falta abrir la columna h para tu Torre mediante un sacrificio en h7: 1.Dxh7+! Rxh7 2.Th5# (o Th3–Th3# según la columna disponible)."
+      ]
+    },
+    {
+      "id": "mate-de-boden-dos-alfiles-en-cruz",
+      "heading": "El Mate de Boden: el poder de la pareja de alfiles contra el enroque largo",
+      "level": 2,
+      "paragraphs": [
+        "Popularizado por Samuel Boden en 1853, este mate castiga al Rey que ha enrocado largo (c8) cuando las diagonales a6-f1 y h1-a8 quedan expuestas. Un Alfil blanco apunta a d8 desde g5 o f4, y el otro Alfil espera en g2 o a6.",
+        "El obstáculo suele ser la cadena de peones b7-c7. Para romperla, el blanco juega 1.Dxc6+!! bxc6, abriendo de golpe la diagonal a6-f1, y remata inmediatamente con 2.Aa6#! Los dos alfiles cortan todas las casillas alrededor del Rey en c8."
+      ],
+      "bullets": [
+        "Patrón típico: cuando veas al rey rival en c8 sin el alfil de casillas negras defendiéndolo, busca siempre Dxc6+.",
+        "Los mismos tres esquemas funcionan con colores invertidos si eres tú quien ataca con negras."
+      ]
+    },
+    {
+      "id": "como-defenderse-de-estos-mates",
+      "heading": "Cómo evitar sufrir un Mate de la Coz, Anastasia o Boden",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza por no dejar el Rey completamente encajonado en la esquina sin aire ni piezas defensoras en la octava fila. En la Defensa Siciliana o en esquemas con enroque largo, vigila siempre el sacrificio en c6 cuando el rival conserva sus dos alfiles.",
+        "Del mismo modo, si ves un caballo enemigo saltando hacia g5 o e7 mientras tu Rey está en h8, detente a calcular si existe una entrada de Dama o Torre antes de lanzar peones en el otro flanco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se llama Mate de la Coz al mate ahogado con caballo?",
+      "answer": "En español recibe el nombre popular de 'Mate de la Coz' porque el salto final del caballo en L recuerda a la coz de un caballo, rematando a un rey inmovilizado por sus propias piezas."
+    },
+    {
+      "question": "¿Qué hago si en el Mate de la Coz el rival no captura la Dama en g8?",
+      "answer": "En la posición clásica (Rey en h8, torre en f8, peones g7/h7), la única pieza que puede capturar en g8 es la torre (si el rey captura, el caballo lo defiende), y el rey no tiene ninguna casilla legal a la que huir, así que está obligado a jugar ...Txg8."
+    },
+    {
+      "question": "¿Estos mates ocurren en partidas normales o solo en problemas?",
+      "answer": "Ocurren constantemente en partidas de club y online, especialmente el Mate de la Coz cuando el defensor retira la dama o olvida que la diagonal a2-g8 quedó abierta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

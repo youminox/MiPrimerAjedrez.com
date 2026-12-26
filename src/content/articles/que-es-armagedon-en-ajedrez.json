@@ -1,0 +1,190 @@
+{
+  "id": 102,
+  "slug": "que-es-armagedon-en-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Qué es una Partida Armagedón en Ajedrez y Por Qué Decide Torneos",
+  "metaDescription": "Reglas del desempate definitivo donde las Blancas reciben más tiempo pero están obligadas a ganar porque las tablas clasifican a las Negras.",
+  "primaryKeyword": "que es una partida armagedon en ajedrez",
+  "secondaryKeywords": [
+    "que es una partida armagedon en ajedrez paso a paso",
+    "que es una partida armagedon en ajedrez ejemplos",
+    "que es una partida armagedon en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que es una partida armagedon en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 3000",
+    "DGT 2500"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Formato de Desempate FIDE",
+    "kingHeightOrStandard": "Blancas 5 min vs Negras 4 min",
+    "levelOrAudience": "Torneos y Espectadores",
+    "techOrMaterial": "Reloj Digital Programable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1231,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una partida Armagedón en ajedrez es el desempate definitivo que garantiza un ganador en una sola partida cuando dos jugadores siguen empatados tras las rondas rápidas y blitz. En su formato clásico, las Blancas reciben más tiempo en el reloj (normalmente 5 minutos frente a 4 de las Negras), pero están obligadas a ganar: si la partida termina en tablas, las Negras se proclaman vencedoras de la eliminatoria.",
+  "verdictBullets": [
+    "Elimina los empates infinitos y asegura un ganador en menos de 15 minutos.",
+    "Compensa el valor de las tablas otorgando ventaja de tiempo y la salida a las Blancas.",
+    "Desde la jugada 61 suele activarse un incremento de 2 o 3 segundos por jugada para evitar apuros caóticos.",
+    "En formatos modernos como el Norway Chess se subasta el tiempo de las Negras para equilibrar aún más el duelo."
+  ],
+  "comparisonTable": {
+    "caption": "Configuraciones habituales de partida Armagedón en torneos internacionales",
+    "headers": [
+      "Torneo / Formato",
+      "Tiempo Blancas",
+      "Tiempo Negras",
+      "Incremento",
+      "Resultado si hay Tablas"
+    ],
+    "rows": [
+      [
+        "Clásico FIDE (5 vs 4)",
+        "5 minutos",
+        "4 minutos",
+        "+2 o +3 seg desde jugada 61",
+        "Ganan las Negras"
+      ],
+      [
+        "Copa del Mundo FIDE",
+        "5 minutos",
+        "4 minutos",
+        "+2 seg desde jugada 61",
+        "Ganan las Negras"
+      ],
+      [
+        "Norway Chess (Rápido)",
+        "10 minutos",
+        "7 minutos",
+        "+1 seg desde jugada 41",
+        "Ganan las Negras"
+      ],
+      [
+        "Armagedón con Subasta",
+        "15 minutos fijos",
+        "Tiempo pujado (<15 min)",
+        "Sin incremento o desde j. 61",
+        "Ganan las Negras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 3000 Reloj de Ajedrez Oficial",
+      "badge": "Estándar de Desempates",
+      "bestFor": "Clubes y árbitros que programan ritmos asimétricos por jugador",
+      "sizeOrFormat": "155 x 115 x 65 mm",
+      "materialOrTech": "Plástico ABS con puerto DGT e-Board y 5 memorias",
+      "levelOrStandard": "Homologado FIDE Oficial",
+      "priceRange": "75 - 95 €",
+      "keySpecs": [
+        "Permite configurar tiempos distintos para Blancas y Negras (5 vs 4 min)",
+        "Soporte nativo para añadir incremento automático tras la jugada 60",
+        "Pantalla grande de alta legibilidad con visualización de segundos desde el inicio"
+      ],
+      "pros": [
+        "Configuración asimétrica exacta para Armagedón FIDE",
+        "Compatible con tableros electrónicos DGT",
+        "Memorias manuales reutilizables para torneos de club"
+      ],
+      "cons": [
+        "Precio superior al DGT 2500 básico",
+        "Curva inicial de botones algo más técnica"
+      ],
+      "analysis": "Para jugar una partida Armagedón reglamentaria en un club o campeonato local necesitas un reloj que admita tiempos diferentes en cada lado y cambio de control tras la jugada 60. El DGT 3000 resuelve ambos requisitos con precisión milimétrica gracias a sus opciones manuales de múltiples periodos, permitiendo programar 5 minutos para las Blancas, 4 para las Negras y el incremento de 2 segundos por movimiento a partir de la jugada 61.",
+      "queryES": "DGT 3000 reloj ajedrez",
+      "queryUS": "DGT 3000 chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-armagedon",
+      "heading": "Por qué nació la partida Armagedón en el ajedrez moderno",
+      "level": 2,
+      "paragraphs": [
+        "En los torneos por eliminatorias —como la Copa del Mundo o los antiguos desempates del Campeonato del Mundo— puede ocurrir que dos Grandes Maestros empaten en las partidas clásicas, empaten en rápidas y vuelvan a empatar en blitz. Para evitar que un encuentro se alargue indefinidamente y rompa el calendario televisivo o de la sala, la FIDE introdujo la muerte súbita o Armagedón.",
+        "El nombre refleja la tensión extrema del formato: no existe una segunda oportunidad. Todo el torneo se decide en una sola partida de unos diez minutos totales donde cada segundo y cada decisión psicológica pesan el doble."
+      ]
+    },
+    {
+      "id": "reglas-y-eleccion-de-color",
+      "heading": "Reglas básicas y cómo se sortea quién lleva Blancas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar el reloj se realiza un sorteo. El jugador que gana el sorteo tiene derecho a elegir el color con el que prefiere jugar: puede escoger las piezas blancas (con más tiempo en el reloj pero obligado a ganar) o las piezas negras (con menos tiempo pero con la ventaja de que las tablas le clasifican).",
+        "Históricamente, la mayoría de jugadores de élite elegían las Negras porque en ajedrez forzar la victoria contra un Gran Maestro que solo busca simplificar resulta muy exigente. Sin embargo, con 5 minutos frente a 4, un minuto completo de ventaja en blitz permite a las Blancas plantear complicaciones tácticas constantes."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "En la mayoría de reglamentos FIDE modernos, el incremento de 2 segundos por jugada no empieza en la jugada 1, sino a partir de la jugada 61 para impedir que la partida se decida por un accidente físico con el reloj."
+      }
+    },
+    {
+      "id": "armagedon-con-subasta-de-tiempo",
+      "heading": "La evolución justa: el Armagedón con subasta de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Para corregir cualquier desequilibrio percibido en el 5 contra 4 fijo, circuitos modernos como el Champions Chess Tour o torneos de élite han popularizado la subasta ciega. Ambos jugadores escriben en secreto cuánto tiempo están dispuestos a aceptar jugando con Negras frente a los 15 minutos fijos de las Blancas.",
+        "Quien puja el tiempo más bajo —por ejemplo, 9 minutos y 20 segundos frente a 10 minutos del rival— se queda con las piezas negras y ese tiempo exacto. De este modo desaparece la suerte del sorteo y cada jugador valora en directo cuánto cuesta para él la ventaja del empate."
+      ]
+    },
+    {
+      "id": "estrategia-practica-blancas-y-negras",
+      "heading": "Estrategia práctica: cómo jugar con Blancas y cómo defender con Negras",
+      "level": 2,
+      "paragraphs": [
+        "Con Blancas debes evitar cambios masivos de damas y líneas simétricas. Aperturas agudas como el Gambito de Rey, variantes abiertas de la Siciliana (1.e4 c5 2.Cf3 d6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 a6 6.Ag5) o ataques con enroques opuestos mantienen la tensión viva y obligan a las Negras a calcular bajo presión.",
+        "Con Negras tu objetivo no es jugar pasivo —porque la pasividad acaba en mate o pérdida de material—, sino buscar posiciones sólidas pero dinámicas donde puedas cambiar piezas pesadas en el momento oportuno. Defensas como la Berlinesa (1.e4 e5 2.Cf3 Cc6 3.Ab5 Cf6) o estructuras de Caro-Kann reducen el riesgo de colapso rápido y fuerzan a las Blancas a arriesgar de más."
+      ],
+      "bullets": [
+        "Con Blancas: evita repetir jugadas y busca desequilibrios en la estructura de peones.",
+        "Con Blancas: usa tu minuto extra en las primeras 20 jugadas para crear amenazas reales.",
+        "Con Negras: simplifica torres y damas en cuanto tengas la posición igualada.",
+        "Con Negras: recuerda que puedes ofrecer o forzar jaque continuo para ganar la eliminatoria."
+      ]
+    },
+    {
+      "id": "como-programarlo-en-tu-club",
+      "heading": "Cómo organizar un Armagedón en tu club o entre amigos",
+      "level": 2,
+      "paragraphs": [
+        "Incorporar una partida Armagedón en torneos sociales de fin de semana o en ligas escolares añade muchísima emoción a las eliminatorias. Solo necesitas un reloj digital con ajuste de tiempos independientes, como el DGT 2500 o el DGT 3000, y explicar claramente antes de empezar que las tablas otorgan el punto completo a las Negras.",
+        "Si juegas con amigos sin incremento tras la jugada 60, el formato 6 minutos contra 4 minutos suele resultar más justo para jugadores aficionados que el 5 contra 4 profesional, ya que reduce la probabilidad de perder por caída de bandera en posiciones completamente ganadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué ganan las Negras si la partida Armagedón termina en tablas?",
+      "answer": "Porque las Negras juegan con menos tiempo en el reloj (por ejemplo 4 minutos frente a 5) y sin la ventaja de realizar el primer movimiento. Otorgarles la victoria en caso de empate es el mecanismo que compensa esa desventaja inicial y garantiza que siempre haya un vencedor."
+    },
+    {
+      "question": "¿Qué pasa si en un Armagedón se acaba el tiempo de las Blancas?",
+      "answer": "Si a las Blancas se les cae la bandera, pierden automáticamente salvo que las Negras no tengan material suficiente para dar jaque mate ni siquiera mediante la secuencia de jugadas legales más absurda (por ejemplo, rey solo contra rey solo)."
+    },
+    {
+      "question": "¿Qué reloj necesito para programar un Armagedón con tiempos distintos?",
+      "answer": "Necesitas un reloj digital que permita configurar tiempos iniciales asimétricos para el jugador izquierdo y el derecho. Modelos homologados como el DGT 2500, el DGT 3000 o relojes económicos programables como el Leap PQ9907S permiten ajustar minutos diferentes en cada lado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

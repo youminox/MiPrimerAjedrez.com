@@ -1,0 +1,205 @@
+{
+  "id": 157,
+  "slug": "coronacion-promocion-peon-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-magnetico-viaje",
+  "title": "Coronación del Peón en Ajedrez: Reglas y Cuándo Subpromocionar a Caballo",
+  "metaDescription": "Puedes tener dos o más Damas a la vez al coronar un peón; descubre además los casos tácticos donde coronar Caballo o Torre evita el ahogado.",
+  "primaryKeyword": "coronacion promocion del peon en ajedrez",
+  "secondaryKeywords": [
+    "coronacion promocion del peon en ajedrez paso a paso",
+    "coronacion promocion del peon en ajedrez ejemplos",
+    "coronacion promocion del peon en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para explicar coronacion promocion del peon en ajedrez con reglas FIDE y subpromoción táctica.",
+  "amazonBrandsModels": [
+    "Amerous 15 Pulgadas",
+    "Los 100 Finales Jesús de la Villa"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Fila 8 (Blancas) / Fila 1 (Negras)",
+    "kingHeightOrStandard": "Reglamento FIDE Art. 3.7",
+    "levelOrAudience": "Principiantes a Club",
+    "techOrMaterial": "Dama, Torre, Alfil o Caballo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1391,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La coronación o promoción del peón ocurre en el instante en que un peón alcanza la última fila del tablero (la fila 8 para las blancas o la fila 1 para las negras). Es obligatorio transformarlo inmediatamente en Dama, Torre, Alfil o Caballo del mismo color, sin importar cuántas piezas de ese tipo sigan vivas sobre el tablero: es totalmente legal tener dos, tres o más damas a la vez.",
+  "verdictBullets": [
+    "Nunca puedes dejar el peón sin promocionar ni transformarlo en un segundo Rey.",
+    "La promoción se completa al retirar el peón y colocar la nueva pieza en la casilla de llegada en el mismo turno.",
+    "Subpromocionar a Caballo gana partidas mediante jaques dobles inmediatos; subpromocionar a Torre o Alfil evita empates por rey ahogado."
+  ],
+  "comparisonTable": {
+    "caption": "Opciones legales al coronar un peón y cuándo elegir cada pieza",
+    "headers": [
+      "Pieza Elegida",
+      "Frecuencia Real",
+      "Legalidad con Dama Viva",
+      "Cuándo Conviene Elegirla",
+      "Riesgo Principal"
+    ],
+    "rows": [
+      [
+        "Dama (D)",
+        "~97% de las veces",
+        "Sí (puedes tener 2 o más)",
+        "Casi siempre por ser la pieza más poderosa",
+        "Puede provocar rey ahogado accidental en finales"
+      ],
+      [
+        "Caballo (C)",
+        "~2% de las veces",
+        "Sí",
+        "Cuando corona con jaque doble a Rey y Dama",
+        "Menor alcance a larga distancia si no hay táctica"
+      ],
+      [
+        "Torre (T)",
+        "<1% de las veces",
+        "Sí",
+        "Para evitar ahogado en diagonales o dar mate en banda",
+        "Ninguno si asegura mate o evita tablas"
+      ],
+      [
+        "Alfil (A)",
+        "<0,2% de las veces",
+        "Sí",
+        "Casos rarísimos de ahogado por filas/columnas",
+        "No puede controlar casillas del color opuesto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amerous Ajedrez Magnético de Madera 15 Pulgadas",
+      "badge": "Incluye 2 Damas Extra",
+      "bestFor": "Jugadores domésticos y escolares que quieren practicar finales con varias damas sin improvisar",
+      "sizeOrFormat": "38 x 38 cm / Piezas magnéticas con ranuras",
+      "materialOrTech": "Madera de pino/haya + imanes + 2 damas adicionales",
+      "levelOrStandard": "Hogar y Entrenamiento",
+      "priceRange": "32 - 45 €/$",
+      "keySpecs": [
+        "Viene de serie con dos damas adicionales (una blanca y una negra)",
+        "Imanes firmes ideales para repasar finales de peones en cualquier mesa",
+        "Interior plegable con ranuras individuales para transportar las 34 piezas"
+      ],
+      "pros": [
+        "Evita tener que usar una torre boca abajo al coronar una segunda dama",
+        "Excelente relación calidad-precio para partidas familiares",
+        "Incluye coordenadas claras en el borde del tablero"
+      ],
+      "cons": [
+        "Escaques de tamaño doméstico, algo menores que un tablero de torneo",
+        "No es un tablero plomado de competición"
+      ],
+      "analysis": "Uno de los detalles más agradecidos del ajedrez magnético Amerous de 15 pulgadas es que incluye dos damas extra en la caja. Muchos jugadores principiantes dudan al llegar a la octava fila porque creen que si su dama original sigue viva no pueden pedir otra; disponer físicamente de la segunda dama despeja esa duda desde la primera partida y evita el clásico truco de colocar una torre boca abajo (que en torneos FIDE oficiales está regulado como torre si no se avisa al árbitro). Es un set práctico y resistente para entrenar finales de peones en casa.",
+      "queryES": "amerous ajedrez magnetico madera 15 pulgadas",
+      "queryUS": "amerous magnetic wooden chess set 15 inch"
+    },
+    {
+      "name": "Los 100 Finales que Hay que Saber — Jesús de la Villa",
+      "badge": "Referencia en Finales de Peones",
+      "bestFor": "Jugadores de 1000 a 2000 ELO que quieren dominar la coronación y carreras de peones",
+      "sizeOrFormat": "Tapa blanda / Manual técnico ilustrado",
+      "materialOrTech": "Libro de finales en español",
+      "levelOrStandard": "Club y Competición",
+      "priceRange": "20 - 28 €/$",
+      "keySpecs": [
+        "Explica regla del cuadrado, oposición y casillas críticas para coronar",
+        "Cubre finales de dama contra peón en séptima fila",
+        "Ejercicios prácticos de subpromoción y ahogado"
+      ],
+      "pros": [
+        "Claridad pedagógica excepcional escrita originalmente en español",
+        "Enseña exactamente cuándo un peón corona por fuerza y cuándo es tablas",
+        "Útil durante toda la vida ajedrecística del jugador"
+      ],
+      "cons": [
+        "Exige atención concentrada para memorizar posiciones clave",
+        "Demasiado técnico para quien acaba de aprender las reglas hoy"
+      ],
+      "analysis": "Entender la regla de la coronación toma dos minutos, pero conseguir que tu peón llegue vivo a la octava fila requiere técnica real de finales. Los 100 Finales que Hay que Saber de Jesús de la Villa dedica capítulos brillantes a las carreras de peones, la regla del cuadrado y los sorprendentes recursos de ahogado en finales de dama contra peón en séptima fila (como los peones de alfil o de torre que empatan gracias al ahogado). Es el mejor libro en español para convertir un peón pasado en victoria segura.",
+      "queryES": "los 100 finales que hay que saber jesus de la villa",
+      "queryUS": "100 endgames you must know jesus de la villa"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-coronacion-regla-fide",
+      "heading": "Cómo funciona exactamente la coronación según el reglamento FIDE",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un peón blanco alcanza cualquier casilla de la fila 8 (desde a8 hasta h8) o un peón negro llega a la fila 1 (de a1 a h1), ese peón debe ser reemplazado inmediatamente por una Dama, Torre, Alfil o Caballo del mismo color como parte de esa misma jugada. En notación algebraica se indica añadiendo la inicial de la pieza elegida tras la casilla, por ejemplo e8=D o a1=C+.",
+        "La elección es completamente independiente de las piezas que hayan sido capturadas previamente. Si no has perdido ninguna pieza, puedes tener dos damas, tres caballos o tres torres en el tablero al mismo tiempo. Lo único prohibido por el reglamento es dejar el peón transformado en nada (sigue siendo un error ilegal) o convertirlo en un segundo Rey."
+      ],
+      "callout": {
+        "label": "Regla de Torneo",
+        "text": "En torneo oficial, si colocas una torre boca abajo para simular una dama sin pedir una dama real al árbitro, la pieza sigue contando reglamentariamente como una Torre. Si no hay dama de repuesto en la mesa, detén el reloj y llama al árbitro."
+      }
+    },
+    {
+      "id": "procedimiento-en-tablero-fisico-y-reloj",
+      "heading": "El orden correcto al mover en partida presencial con reloj",
+      "level": 2,
+      "paragraphs": [
+        "En partidas amistosas la gente suele cambiar el peón de cualquier manera, pero en torneos con reloj hay un detalle importante: la jugada no termina hasta que el peón ha sido retirado y la nueva pieza toca la casilla de coronación. Si sueltas una pieza equivocada sobre la casilla de llegada, estás obligado a quedarte con ella por la regla de pieza tocada.",
+        "Tampoco puedes pulsar el reloj dejando el peón sobre la fila 8 mientras buscas la dama en la caja; eso se considera jugada ilegal o incompleta. Lo más limpio es tener la dama extra preparada cerca del tablero cuando un peón se acerca a la séptima fila, retirar el peón, colocar la dama con la misma mano y entonces pulsar el reloj."
+      ]
+    },
+    {
+      "id": "subpromocion-cuando-coronar-caballo-o-torre",
+      "heading": "Subpromoción: cuándo conviene coronar Caballo, Torre o Alfil",
+      "level": 2,
+      "paragraphs": [
+        "Casi siempre elegirás la Dama porque combina la fuerza de la Torre y el Alfil. Sin embargo, existen dos motivos tácticos reales por los que un jugador atento elige una pieza menor o una Torre (lo que llamamos subpromoción):",
+        "El primer motivo es el jaque inmediato de Caballo. Como la Dama no puede saltar en forma de L, coronar Caballo (por ejemplo 1.e8=C+) puede dar un jaque doble simultáneo al Rey y a la Dama rival, ganando la partida en el acto mientras que coronar Dama permitiría al oponente dar mate o salvarse. El segundo motivo es evitar el rey ahogado: si tu rival tiene su rey acorralado y coronar Dama le quita todas sus casillas legales sin darle jaque, la partida terminaría en tablas. Coronando una Torre (1.c8=T) o un Alfil, dejas al rey enemigo una casilla libre para mover y ganas en la jugada siguiente."
+      ],
+      "bullets": [
+        "Corona Caballo si la casilla de llegada da jaque directo al Rey enemigo y forma horquilla.",
+        "Corona Torre si tu Dama recién nacida ahogaría al Rey rival en la esquina.",
+        "Corona Alfil en situaciones excepcionales donde incluso una Torre provocaría ahogado por la columna o fila."
+      ]
+    },
+    {
+      "id": "coronacion-con-captura-y-jaque",
+      "heading": "Coronar capturando una pieza en la última fila",
+      "level": 2,
+      "paragraphs": [
+        "Un peón también puede coronar capturando en diagonal hacia la última fila, por ejemplo desde g7 capturando una torre negra en h8 (gxh8=D). En ese caso retiras tanto la pieza capturada como tu peón, y colocas la nueva Dama directamente en h8.",
+        "Además, la pieza recién coronada ejerce su poder de ataque de forma inmediata. Si coronas Dama y esa casilla apunta directamente al Rey enemigo (gxh8=D+), el rival está en jaque desde ese mismo instante y debe defenderse en su turno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tener dos o tres Damas a la vez si ya tengo la mía en el tablero?",
+      "answer": "Sí, totalmente. No existe ningún límite en el reglamento. Teóricamente un jugador podría llegar a tener nueve Damas a la vez si coronara los ocho peones sin perder la Dama inicial."
+    },
+    {
+      "question": "¿Puedo coronar una pieza aunque no me la hayan capturado todavía?",
+      "answer": "Sí. No hace falta que tu Dama o tu Caballo hayan sido capturados previamente. Si no hay suficientes piezas en la caja física, en torneos puedes pedir una pieza adicional al árbitro."
+    },
+    {
+      "question": "¿Qué pasa si corono y doy jaque mate en el mismo movimiento?",
+      "answer": "La partida termina inmediatamente con tu victoria. Por ejemplo, si tu peón llega a e8 transformándose en Dama y ataca al Rey negro sin escapatoria (e8=D#), es jaque mate legal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ajedreces-magneticos-viaje",
+    "amerous-ajedrez-magnetico-madera-15-pulgadas",
+    "ajedrez-magnetico-madera-plegable",
+    "como-se-juega-al-ajedrez-reglas-basicas",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 243,
+  "slug": "mate-del-loco-mate-legal-y-pasillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Mate del Loco (2 Jugadas), Mate de Legal y Mate del Pasillo",
+  "metaDescription": "Los tres patrones de mate que todo jugador debe reconocer al instante para ganar miniaturas y blindar su primera fila con una ventana (h3/g3).",
+  "primaryKeyword": "mate del loco mate de legal y mate del pasillo",
+  "secondaryKeywords": [
+    "mate del loco mate de legal y mate del pasillo paso a paso",
+    "mate del loco mate de legal y mate del pasillo ejemplos",
+    "mate del loco mate de legal y mate del pasillo principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver mate del loco mate de legal y mate del pasillo con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Bobby Fischer Te Enseña Ajedrez",
+    "Cómo Ganar a tu Papá al Ajedrez"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "3 patrones de mate esenciales",
+    "kingHeightOrStandard": "Nivel: Iniciación y Club (400–1500 ELO)",
+    "levelOrAudience": "Principiantes, niños y jugadores en apuro de tiempo",
+    "techOrMaterial": "Diagonal e1-h4, sacrificio en f7 y primera fila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1168,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mate del Loco (1.f3 e5 2.g4?? Dh4#) es el jaque mate más rápido posible del ajedrez (2 jugadas) al debilitar la diagonal e1-h4. El Mate de Legal sacrifica la Dama clavada en una apertura clásica para rematar con dos caballos y un alfil en f7 y d5. El Mate del Pasillo ocurre cuando una Torre o Dama da jaque en la primera u octava fila contra un Rey encerrado por sus propios tres peones.",
+  "verdictBullets": [
+    "Evita mover el peón f (f3 o f6) sin necesidad en las primeras jugadas: abre la diagonal mortal hacia tu Rey.",
+    "El Mate de Legal demuestra que clavar un caballo contra la dama no siempre es seguro si f7 está vulnerable.",
+    "Abre una 'ventana' (aire con h3/h6 o g3/g6) antes de entrar en el final de torres para impedir el Mate del Pasillo.",
+    "Reconocer estos tres patrones te evita derrotas rápidas y te regala victorias en menos de 15 jugadas."
+  ],
+  "comparisonTable": {
+    "caption": "Resumen técnico de los tres mates clásicos de iniciación",
+    "headers": [
+      "Patrón de Mate",
+      "Jugadas / Piezas",
+      "Debilidad explotada",
+      "Cómo evitarlo"
+    ],
+    "rows": [
+      [
+        "Mate del Loco",
+        "2 jugadas (1.f3 e5 2.g4?? Dh4#)",
+        "Diagonal e1-h4 sin defensa",
+        "No avanzar f3 y g4 en apertura"
+      ],
+      [
+        "Mate de Legal",
+        "Apertura (Axf7+ + Cd5#)",
+        "Casilla f7 y falsa clavada sobre Dama",
+        "No capturar ...Axd1 sin calcular Axf7+"
+      ],
+      [
+        "Mate del Pasillo",
+        "Medio juego / Final (Torre o Dama)",
+        "Rey atrapado tras sus 3 peones de enroque",
+        "Crear casilla de escape (h3 / g3)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bobby Fischer Te Enseña Ajedrez – Manual Programado",
+      "badge": "Clásico para Mates",
+      "bestFor": "Automatizar el reconocimiento visual del Mate del Pasillo y mates en 1–3 jugadas",
+      "sizeOrFormat": "Tapa blanda, ~340 páginas",
+      "materialOrTech": "Método de preguntas y respuestas visuales sin notación compleja",
+      "levelOrStandard": "400–1300 ELO",
+      "priceRange": "14 - 22 €/$",
+      "keySpecs": [
+        "Más de 275 diagramas centrados exclusivamente en dar jaque mate",
+        "Bloque completo dedicado a la debilidad de la última fila (Mate del Pasillo)",
+        "Ideal para leer sin tablero en ratos libres"
+      ],
+      "pros": [
+        "Graba en tu mente los patrones de mate en última fila en pocos días",
+        "No requiere saber notación algebraica avanzada",
+        "Muy motivador para principiantes adultos y jóvenes"
+      ],
+      "cons": [
+        "No enseña aperturas ni finales de peones",
+        "Enfoque exclusivamente táctico de remate"
+      ],
+      "analysis": "El libro de Bobby Fischer es famoso precisamente por cómo enseña el Mate del Pasillo y sus variantes con sacrificio de desviación. Empieza con diagramas elementales y avanza progresivamente hasta posiciones donde debes sacrificar una dama en c8 para que tu torre remate en la octava fila.",
+      "queryES": "Bobby Fischer te ensena ajedrez libro",
+      "queryUS": "Bobby Fischer Teaches Chess"
+    },
+    {
+      "name": "Cómo Ganar a tu Papá al Ajedrez – Murray Chandler",
+      "badge": "Excelente para Familias",
+      "bestFor": "Niños y principiantes que quieren aprender los 50 trucos tácticos y mates clásicos",
+      "sizeOrFormat": "Tapa blanda ilustrada, ~128 páginas",
+      "materialOrTech": "Guía visual de 50 motivos tácticos esenciales",
+      "levelOrStandard": "500–1300 ELO",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Explica de forma divertida el Mate del Loco, Mate del Pastor, Legal y Pasillo",
+        "Diagramas claros con ilustraciones amenas",
+        "Ejercicios de repaso al final de cada bloque"
+      ],
+      "pros": [
+        "Lenguaje divertido perfecto para niños de 7 a 13 años",
+        "Cubre todos los mates rápidos de apertura en un solo libro",
+        "Fácil de leer en familia"
+      ],
+      "cons": [
+        "Demasiado básico si ya superas los 1300 ELO",
+        "Poca profundidad estratégica"
+      ],
+      "analysis": "Un clásico moderno de la divulgación infantil que explica con humor cómo cazar reyes incautos en las primeras jugadas y cómo defender la primera fila.",
+      "queryES": "Como ganar a tu papa al ajedrez Murray Chandler",
+      "queryUS": "How to Beat Your Dad at Chess Murray Chandler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mate-del-loco-en-2-jugadas",
+      "heading": "El Mate del Loco: cómo se pierde (o gana) en solo dos jugadas",
+      "level": 2,
+      "paragraphs": [
+        "Es el jaque mate más corto posible en el ajedrez legal. Se produce con las blancas tras 1.f3 e5 2.g4?? Dh4# (o con las negras en tres jugadas si juegan ...f6 y ...g5). Al avanzar los peones de f y g, el Rey en e1 queda completamente desnudo en la diagonal e1-h4.",
+        "Ninguna pieza blanca puede interponerse ni capturar a la dama en h4, y el Rey no tiene casilla de escape. Aunque rara vez ocurre en torneos, su lección es vital: no muevas el peón f al principio de la partida sin una razón muy clara."
+      ],
+      "callout": {
+        "label": "Lección de seguridad del rey",
+        "text": "Tanto el Mate del Loco como el Mate del Pastor (Dh5/Ac4 amenazando f7) recuerdan una regla básica: el punto f2/f7 es el talón de Aquiles inicial porque solo lo defiende el Rey."
+      }
+    },
+    {
+      "id": "mate-de-legal-sacrificio-de-dama",
+      "heading": "El Mate de Legal: el sacrificio de Dama más famoso de la apertura",
+      "level": 2,
+      "paragraphs": [
+        "Atribuido al maestro francés Kermur Sire de Légal en el siglo XVIII, este patrón aparece tras 1.e4 e5 2.Cf3 Cc6 3.Ac4 d6 4.Cc3 Ag4?! (clavando el caballo de f3 contra la dama). Si el blanco juega 5.h3 y el negro comete el error de retirar 5...Ah5?? en lugar de capturar en f3, cae en la trampa.",
+        "El blanco responde 6.Cxe5!! entregando su Dama. Si el negro acepta ambiciosamente con 6...Axd1??, llega el castigo inmediato: 7.Axf7+ Re7 8.Cd5#!. Dos caballos y un alfil dan mate al Rey negro en el centro del tablero."
+      ],
+      "bullets": [
+        "Condición clave: el caballo de c3 debe poder saltar a d5 cubierto por otro apoyo o controlando e7.",
+        "Si tras 6.Cxe5 el negro juega 6...Cxe5 (en vez de Axd1), el blanco recupera su pieza con 7.Dxh5 y queda con un peón limpio de ventaja."
+      ]
+    },
+    {
+      "id": "mate-del-pasillo-y-como-prevenirlo",
+      "heading": "El Mate del Pasillo: el terror de los finales de torre",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enrocas en corto, tus peones de f2, g2 y h2 forman un muro protector muy cómodo contra ataques frontales. Sin embargo, si retiras todas tus torres y la dama de la primera fila, esos tres peones se convierten en una cárcel.",
+        "Basta con que una torre o dama rival baje hasta la primera fila (por ejemplo, 1...Td1# o 1...Te1#) para dar mate instantáneo porque tu Rey no puede subir a la segunda fila. Por eso los jugadores experimentados abren una 'ventana' o 'aire' jugando h3 (o g3) en cuanto llegan al medio juego avanzado."
+      ]
+    },
+    {
+      "id": "ejercicios-rapidos-para-reconocerlos",
+      "heading": "Cómo entrenar estos tres patrones en tus próximas diez partidas",
+      "level": 2,
+      "paragraphs": [
+        "Al iniciar cada partida, recuerda dos reglas preventivas: no debilitar f2/f7 ni la diagonal e1-h4 sin motivo, y verificar siempre si una pieza clavada contra tu dama es realmente segura antes de capturar en el centro.",
+        "Cuando cambies damas o avances hacia el final con torres en el tablero, pregunta antes de mover tu última torre desde la primera fila: '¿Tiene mi Rey una casilla de escape si me dan jaque abajo?'. Ese segundo de prevención salva decenas de puntos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el Mate del Loco y el Mate del Pastor?",
+      "answer": "El Mate del Loco ocurre en 2 jugadas (1.f3 e5 2.g4?? Dh4#) por error grave del blanco en el flanco de rey. El Mate del Pastor ocurre en 4 jugadas (1.e4 e5 2.Dh5 Cc6 3.Ac4 Cf6?? 4.Dxf7#) atacando la casilla f7."
+    },
+    {
+      "question": "¿Cuándo debo hacer 'aire' (h3) para evitar el Mate del Pasillo?",
+      "answer": "Conviene hacerlo cuando las columnas centrales se abren y las piezas mayores (torres y damas) empiezan a disputar las columnas abiertas, antes de entrar en apuros de tiempo."
+    },
+    {
+      "question": "¿El Mate de Legal funciona si el negro responde 5...Axf3 en lugar de 5...Ah5?",
+      "answer": "No. Si el negro captura 5...Axf3 6.Dxf3, evita el sacrificio de Legal porque ya eliminó el caballo que saltaba a e5 y el alfil ya no está en la diagonal d1-h5."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

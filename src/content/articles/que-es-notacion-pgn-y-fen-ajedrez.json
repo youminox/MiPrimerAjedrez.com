@@ -1,0 +1,203 @@
+{
+  "id": 228,
+  "slug": "que-es-notacion-pgn-y-fen-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tableros-electronicos",
+  "title": "Qué son los Formatos PGN y FEN en Ajedrez y Cómo Usarlos",
+  "metaDescription": "Aprende a guardar, importar y compartir partidas completas (.pgn) y posiciones exactas (código FEN) en bases de datos y tableros electrónicos.",
+  "primaryKeyword": "que es archivo pgn y fen en ajedrez",
+  "secondaryKeywords": [
+    "que es archivo pgn y fen en ajedrez paso a paso",
+    "que es archivo pgn y fen en ajedrez ejemplos",
+    "que es archivo pgn y fen en ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver que es archivo pgn y fen en ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Chessnut Pro",
+    "Millennium eONE"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Estándares universales de texto plano",
+    "kingHeightOrStandard": "Compatibles con Lichess, Chess.com, Fritz y ChessBase",
+    "levelOrAudience": "Todos los niveles (desde principiantes a clubes)",
+    "techOrMaterial": "PGN (partidas) / FEN (fotografía de posición)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1180,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "PGN (Portable Game Notation) es un archivo de texto estándar que guarda una partida completa de ajedrez: nombres de jugadores, fecha, resultado, jugadas en notación algebraica inglesa y comentarios. FEN (Forsyth-Edwards Notation) es una línea única de texto que describe la fotografía exacta de una posición concreta (piezas, turno, derechos de enroque y captura al paso) para cargarla al instante en motores o tableros electrónicos.",
+  "verdictBullets": [
+    "Usa PGN cuando quieras guardar, analizar o compartir una partida entera desde la jugada 1.",
+    "Usa FEN cuando quieras estudiar un problema táctico, un final o una posición suelta del medio juego.",
+    "Ambos son texto plano: puedes abrirlos en el Bloc de notas y copiarlos en Lichess o Chess.com.",
+    "Los tableros electrónicos modernos exportan tus partidas presenciales directamente a archivos .pgn."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre los formatos PGN y FEN",
+    "headers": [
+      "Característica",
+      "Formato PGN (.pgn)",
+      "Formato FEN (código)",
+      "Uso habitual"
+    ],
+    "rows": [
+      [
+        "Qué almacena",
+        "Partida completa, metadatos y variantes",
+        "Una única posición estática en el tablero",
+        "Archivo vs fotografía"
+      ],
+      [
+        "Extensión habitual",
+        "Archivo .pgn o texto multilínea",
+        "Cadena de 1 sola línea de texto",
+        "Bases de datos vs portapapeles"
+      ],
+      [
+        "Notación de piezas",
+        "Inglesa estándar (K, Q, R, B, N)",
+        "Mayúsculas blancas / minúsculas negras",
+        "Universal en software"
+      ],
+      [
+        "Compatible con tableros",
+        "Sí (exportación de partidas jugadas)",
+        "Sí (configurar posiciones en LED/app)",
+        "Chessnut, DGT, Millennium"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chessnut Pro – Tablero Electrónico de Madera con Exportación PGN",
+      "badge": "Estándar Torneo + PGN",
+      "bestFor": "Jugadores que desean grabar sus partidas presenciales en PGN y cargar posiciones FEN al instante",
+      "sizeOrFormat": "Tablero tamaño torneo 55 × 55 cm, escaques 55 mm",
+      "materialOrTech": "Reconocimiento total de piezas RFID + LEDs + Bluetooth",
+      "levelOrStandard": "Club / FIDE / Entrenamiento avanzado",
+      "priceRange": "550 - 650 €/$",
+      "keySpecs": [
+        "Detecta cada pieza individualmente sin necesidad de colocar en orden inicial",
+        "Exportación automática de todas tus partidas en formato .pgn",
+        "Permite cargar cualquier código FEN desde Lichess o Chess.com con luz LED"
+      ],
+      "pros": [
+        "Configurar un problema desde un FEN lleva segundos gracias a sus sensores individuales",
+        "Almacena partidas en memoria interna para pasarlas luego a ChessBase o Lichess",
+        "Tamaño oficial de torneo cómodo para análisis largos"
+      ],
+      "cons": [
+        "Inversión elevada frente a modelos portátiles",
+        "Ocupa espacio fijo en escritorio"
+      ],
+      "analysis": "La gran ventaja de un tablero con reconocimiento completo de piezas como el Chessnut Pro frente a los tableros antiguos es cómo maneja los archivos FEN. Si estás estudiando un libro de finales y quieres probar la posición en madera, basta con escanear o pegar el FEN en la app: los LEDs te indican qué piezas colocar y el sensor verifica en tiempo real que no falte ningún peón, listo para jugar contra Stockfish o exportar tu análisis en PGN.",
+      "queryES": "Chessnut Pro tablero ajedrez electronico",
+      "queryUS": "Chessnut Pro electronic chess board"
+    },
+    {
+      "name": "Millennium eONE – Tablero Electrónico Compacto",
+      "badge": "Portátil para PGN",
+      "bestFor": "Llevar partidas PGN y jugar online desde cualquier mesa",
+      "sizeOrFormat": "31 × 31 cm (escaques 30 mm)",
+      "materialOrTech": "Plástico de alta calidad con sensores de presión y LEDs",
+      "levelOrStandard": "Viaje / Entrenamiento diario",
+      "priceRange": "170 - 220 €/$",
+      "keySpecs": [
+        "Conexión directa a Lichess, Chess.com y Tornelo",
+        "Registro de partidas para descarga en formato PGN",
+        "Batería recargable vía USB-C de larga duración"
+      ],
+      "pros": [
+        "Muy ligero y fácil de guardar en mochila",
+        "Respuesta rápida al mover piezas en partidas rápidas",
+        "Compatible con apps estándar de exportación PGN"
+      ],
+      "cons": [
+        "Escaques pequeños para estudio prolongado en casa",
+        "No identifica el tipo de pieza por RFID individual"
+      ],
+      "analysis": "Para quienes juegan partidas rápidas en Lichess o Chess.com y quieren revisar luego sus errores en un ordenador, el Millennium eONE registra automáticamente las jugadas y permite descargar el historial en PGN desde la plataforma vinculada. Es una puerta práctica para abandonar el ratón sin renunciar a tu archivo digital de partidas.",
+      "queryES": "Millennium eONE tablero ajedrez electronico",
+      "queryUS": "Millennium eONE electronic chess board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-archivo-pgn",
+      "heading": "Cómo está escrito un archivo PGN por dentro",
+      "level": 2,
+      "paragraphs": [
+        "Un archivo PGN consta de dos partes muy fáciles de reconocer si lo abres con cualquier editor de texto. La primera parte son las etiquetas entre corchetes (Event, Site, Date, White, Black, Result), que funcionan como la ficha técnica de la partida.",
+        "La segunda parte es el cuerpo de movimientos en notación algebraica inglesa (K=Rey, Q=Dama, R=Torre, B=Alfil, N=Caballo). Incluso si estás acostumbrado a leer libros en español (R, D, T, A, C), los archivos .pgn utilizan casi siempre las iniciales inglesas para garantizar que cualquier programa del mundo pueda leerlos sin errores."
+      ],
+      "callout": {
+        "label": "Ejemplo real de cabecera PGN",
+        "text": "[Event \"Torneo Club\"] [White \"García, A.\"] [Black \"López, M.\"] [Result \"1-0\"] 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 1-0"
+      }
+    },
+    {
+      "id": "como-leer-un-codigo-fen",
+      "heading": "Cómo descifrar una cadena FEN en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "El código FEN parece críptico a primera vista, pero sigue una lógica impecable dividida en seis campos separados por espacios. El primer campo describe las ocho filas del tablero desde la fila 8 hasta la fila 1, separadas por barras inclinadas (/).",
+        "Las letras mayúsculas representan piezas blancas (RNBQKP) y las minúsculas piezas negras (rnbqkp). Los números del 1 al 8 indican casillas vacías consecutivas. Por ejemplo, la posición inicial estándar se escribe así: rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1."
+      ],
+      "bullets": [
+        "Campo 1: Distribución de piezas fila por fila (de 8 a 1).",
+        "Campo 2: Turno de juego ('w' para blancas, 'b' para negras).",
+        "Campo 3: Enroques disponibles (K=corto blanco, Q=largo blanco, k=corto negro, q=largo negro, '-' si ninguno).",
+        "Campo 4: Casilla objetivo de captura al paso (o '-' si no hay).",
+        "Campos 5 y 6: Contador de la regla de 50 jugadas y número de jugada actual."
+      ]
+    },
+    {
+      "id": "como-importar-y-exportar-lichess-chesscom",
+      "heading": "Cómo importar y exportar PGN y FEN en Lichess y Chess.com",
+      "level": 2,
+      "paragraphs": [
+        "En Lichess, solo tienes que ir al menú Herramientas > Importar partida para pegar un texto PGN completo, o Herramientas > Editor de tablero para pegar una cadena FEN y comenzar a analizar con Stockfish al instante.",
+        "En Chess.com, el proceso es igual de directo: entra en Aprender > Análisis, pulsa el icono de cargar/pegar PGN o FEN en la barra inferior derecha y la posición aparecerá lista para explorar variantes, pedir pistas o descargar el archivo actualizado con tus comentarios."
+      ]
+    },
+    {
+      "id": "uso-en-tableros-electronicos-y-bases",
+      "heading": "Por qué importan el PGN y el FEN en tableros electrónicos",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas con un tablero electrónico conectado por Bluetooth o analizas partidas de torneo en ChessBase, PGN y FEN son el puente que evita introducir jugadas manualmente una por una.",
+        "Cuando terminas una partida larga en casa frente a un tablero con sensores, guardar el archivo .pgn te permite construir tu propia base de datos de errores recurrentes. Y si quieres practicar un final concreto del libro de Jesús de la Villa, cargar su FEN en la aplicación del tablero te permite jugar esa posición exacta sobre piezas reales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo abrir un archivo .pgn con el Bloc de notas de Windows o Mac?",
+      "answer": "Sí. Un archivo .pgn es texto plano puro, por lo que puedes abrirlo con cualquier editor de texto básico para copiar las jugadas, corregir el nombre de un jugador o pegarlo en una plataforma online."
+    },
+    {
+      "question": "¿Por qué mi archivo PGN usa N y B en lugar de C y A?",
+      "answer": "Porque el estándar internacional PGN exige las iniciales en inglés (K, Q, R, B, N) para que el archivo funcione en cualquier software sin importar el idioma. El programa que lo abre es el encargado de mostrar las figuritas o letras en español."
+    },
+    {
+      "question": "¿Un código FEN guarda los movimientos anteriores de la partida?",
+      "answer": "No. El FEN solo guarda la fotografía exacta del tablero en un instante concreto (incluyendo quién mueve y si aún puede enrocar), pero no recuerda qué jugadas llevaron hasta ahí. Para guardar el historial completo necesitas PGN."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

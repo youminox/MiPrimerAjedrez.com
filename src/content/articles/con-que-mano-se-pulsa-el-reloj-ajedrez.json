@@ -1,0 +1,169 @@
+{
+  "id": 118,
+  "slug": "con-que-mano-se-pulsa-el-reloj-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Normas Oficiales del Reloj en Torneo: Qué Mano Usar y Dónde Colocarlo",
+  "metaDescription": "Por qué debes pulsar siempre con la misma mano con la que moviste la pieza, cómo se decide el lado del reloj y qué sucede en el enroque.",
+  "primaryKeyword": "con que mano se pulsa el reloj de ajedrez",
+  "secondaryKeywords": [
+    "con que mano se pulsa el reloj de ajedrez paso a paso",
+    "con que mano se pulsa el reloj de ajedrez ejemplos",
+    "con que mano se pulsa el reloj de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver con que mano se pulsa el reloj de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 2500",
+    "Leap PQ9918"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Artículo 6.2 Leyes de la FIDE",
+    "kingHeightOrStandard": "Misma Mano del Movimiento",
+    "levelOrAudience": "Principiantes de Torneo y Club",
+    "techOrMaterial": "Protocolo Oficial de Reloj"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según las Leyes del Ajedrez de la FIDE, debes pulsar el reloj obligatoriamente con la misma mano con la que realizaste la jugada sobre el tablero. Está estrictamente prohibido mover una pieza con una mano y pulsar el reloj simultáneamente con la otra, o mantener un dedo apoyado sobre la palanca mientras piensas.",
+  "verdictBullets": [
+    "Regla de oro FIDE: mueve la pieza y pulsa el reloj siempre con la misma mano.",
+    "Incluso en el enroque o al capturar una pieza, todo el proceso (mover, retirar la pieza capturada y pulsar el reloj) se ejecuta con una sola mano.",
+    "Las Negras deciden a qué lado del tablero se coloca el reloj en torneos estándar.",
+    "Nunca golpees el reloj con violencia ni dejes la mano planeando encima de la palanca."
+  ],
+  "comparisonTable": {
+    "caption": "Acciones permitidas y prohibidas con el reloj en torneos oficiales FIDE",
+    "headers": [
+      "Situación",
+      "Permitido (Correcto)",
+      "Prohibido (Sancionable)"
+    ],
+    "rows": [
+      [
+        "Jugada normal",
+        "Mover con mano derecha y pulsar con derecha (o ambas con izquierda)",
+        "Mover con una mano y pulsar con la otra"
+      ],
+      [
+        "Captura de pieza",
+        "Retirar pieza rival, colocar la tuya y pulsar con la misma mano",
+        "Coger la pieza rival con izquierda mientras mueves con derecha"
+      ],
+      [
+        "Enroque",
+        "Mover rey y luego torre con una sola mano y pulsar con esa misma mano",
+        "Mover rey y torre a dos manos o pulsar antes de soltar la torre"
+      ],
+      [
+        "Entre turnos",
+        "Retirar la mano del reloj tras pulsarlo",
+        "Dejar dedos apoyados sobre la palanca o golpear fuerte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 2500 Reloj de Ajedrez Oficial",
+      "badge": "Estándar FIDE",
+      "bestFor": "Jugadores que entrenan hábitos reglamentarios de torneo desde el primer día",
+      "sizeOrFormat": "198 x 110 x 59 mm",
+      "materialOrTech": "Plástico ABS con palanca basculante suave y silenciosa",
+      "levelOrStandard": "Homologado FIDE Oficial",
+      "priceRange": "55 - 70 €",
+      "keySpecs": [
+        "Palanca basculante ergonómica que requiere mínima presión",
+        "Barra visual inferior para ver el turno desde lejos",
+        "30 modos preprogramados FIDE con incremento y delay"
+      ],
+      "pros": [
+        "Tacto de palanca muy suave que evita golpes bruscos",
+        "Estándar exacto que encontrarás en casi todos los torneos oficiales",
+        "Batería de años de duración con 2 pilas AA"
+      ],
+      "cons": [
+        "Sin conexión para tableros electrónicos DGT",
+        "Precio superior al de relojes básicos no homologados"
+      ],
+      "analysis": "Practicar en casa o en el club con un reloj de palanca basculante real como el DGT 2500 automatiza el gesto correcto de mover y pulsar con la misma mano. Su palanca inclinada responde a una pulsación suave con las yemas de los dedos, desincentivando el mal hábito de dar manotazos en apuros de tiempo.",
+      "queryES": "DGT 2500 reloj ajedrez",
+      "queryUS": "DGT 2500 chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-la-regla-de-una-sola-mano",
+      "heading": "Por qué la FIDE obliga a usar una sola mano",
+      "level": 2,
+      "paragraphs": [
+        "En partidas rápidas y blitz, si un jugador pudiera mover una pieza con la mano derecha mientras mantiene la mano izquierda preparada sobre el botón del reloj, ahorraría décimas de segundo artificiales y acabaría pulsando el reloj antes de soltar la pieza sobre el tablero.",
+        "Para garantizar que el movimiento se complete íntegramente antes de detener el propio tiempo, el artículo 6.2.2 de las Leyes de la FIDE exige ejecutar la jugada y pulsar el reloj con la misma mano. Así es físicamente imposible pulsar antes de soltar la pieza."
+      ],
+      "callout": {
+        "label": "Dato Arbitral",
+        "text": "Puedes cambiar de mano de una jugada a otra (por ejemplo, jugar una con la izquierda y otra con la derecha), pero dentro de la misma jugada debes usar exactamente la misma mano para mover y pulsar."
+      }
+    },
+    {
+      "id": "capturas-coronacion-y-enroque-a-una-mano",
+      "heading": "Qué pasa en capturas, coronaciones y enroque",
+      "level": 2,
+      "paragraphs": [
+        "El mismo principio aplica en movimientos complejos. Si capturas un caballo rival, debes retirar el caballo enemigo con tu mano, colocar tu pieza en esa casilla con la misma mano y pulsar el reloj con esa mano. Usar la mano libre para apartar piezas capturadas mientras la otra mueve es infracción.",
+        "En el enroque ocurre igual: con una sola mano coges el rey, lo desplazas dos casillas, luego coges la torre, la pasas al otro lado y finalmente pulsas el reloj. Y al coronar un peón, si necesitas coger la dama adicional de fuera del tablero, hazlo también con esa misma mano antes de pulsar."
+      ]
+    },
+    {
+      "id": "donde-se-coloca-el-reloj-y-quien-elige",
+      "heading": "A qué lado del tablero se coloca el reloj",
+      "level": 2,
+      "paragraphs": [
+        "En los torneos oficiales organizados, el árbitro suele orientar todos los relojes hacia el pasillo central para poder vigilar las pantallas de un vistazo sin entrar entre las filas de mesas. Cuando no hay indicación del árbitro (por ejemplo, en un club o partida amistosa), la regla dice que el jugador con piezas negras elige a qué lado del tablero se coloca el reloj.",
+        "Si eres diestro y llevas Negras, normalmente preferirás colocar el reloj a tu derecha (a la izquierda de las Blancas) para alcanzarlo cómodamente con tu mano hábil sin cruzar el brazo por encima del tablero."
+      ],
+      "bullets": [
+        "Si llevas Negras y no hay orden arbitral, tú eliges el lado del reloj.",
+        "En torneos grandes, el árbitro fija la orientación de todas las mesas.",
+        "Nunca muevas el reloj de sitio una vez iniciada la partida sin permiso."
+      ]
+    },
+    {
+      "id": "sanciones-por-uso-incorrecto-del-reloj",
+      "heading": "Qué pasa si pulsas con la otra mano o golpeas el reloj",
+      "level": 2,
+      "paragraphs": [
+        "Si por los nervios de tu primer torneo pulsas el reloj con la mano contraria, el árbitro suele dar primero una advertencia verbal recordando la norma. Si repites la infracción o golpeas el reloj con fuerza de forma reiterada, el reglamento faculta al árbitro para sancionar con pérdida de tiempo, bonificación de minutos al rival o incluso pérdida de la partida en casos graves."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo anotar la jugada en la planilla antes de pulsar el reloj?",
+      "answer": "Sí, en ritmo clásico está permitido anotar tu propia jugada después de mover sobre el tablero y antes o después de pulsar el reloj. Lo que está prohibido es anotar la jugada ANTES de realizarla sobre el tablero (salvo en el caso especial de reclamar tablas por triple repetición)."
+    },
+    {
+      "question": "¿Qué hago si mi rival mueve con la derecha y pulsa el reloj con la izquierda?",
+      "answer": "En torneo oficial, puedes recordárselo educadamente una vez o detener el reloj y avisar al árbitro si lo hace de forma reiterada o en apuros de tiempo."
+    },
+    {
+      "question": "¿Se puede usar la mano izquierda si soy zurdo?",
+      "answer": "Por supuesto. No hay obligación de usar la mano derecha; la única exigencia reglamentaria es que la mano que mueve la pieza en ese turno sea la misma que pulsa el reloj."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

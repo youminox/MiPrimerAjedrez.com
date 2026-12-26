@@ -1,0 +1,201 @@
+{
+  "id": 64,
+  "slug": "como-mueven-torre-alfil-dama-rey",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-ninos-tematicos",
+  "title": "Cómo se Mueven la Torre, el Alfil, la Dama y el Rey Explicado Fácil",
+  "metaDescription": "Guía ilustrada en palabras sencillas de las cuatro piezas mayores y menores con reglas nemotécnicas ideales para escolares y familias.",
+  "primaryKeyword": "como se mueven la torre alfil dama y rey",
+  "secondaryKeywords": [
+    "como se mueven la torre alfil dama y rey paso a paso",
+    "como se mueven la torre alfil dama y rey ejemplos",
+    "como se mueven la torre alfil dama y rey principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como se mueven la torre alfil dama y rey con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "No Stress Chess",
+    "DGT Starter Box"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Líneas Rectas, Diagonales y Rey",
+    "kingHeightOrStandard": "Iniciación FIDE",
+    "levelOrAudience": "Escolares, Niños y Familias",
+    "techOrMaterial": "Reglas Nemotécnicas Fáciles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cuatro piezas principales del ajedrez se recuerdan con una regla visual muy sencilla: la Torre camina en líneas rectas formando una cruz (+), el Alfil se desliza solo en diagonal formando una equis (×), la Dama combina ambos movimientos (+ y ×) sin límite de casillas, y el Rey se mueve exactamente igual que la Dama pero dando un solo pasito de 1 casilla por turno sin poder entrar jamás en una casilla amenazada.",
+  "verdictBullets": [
+    "Torre: horizontal y vertical (en fila o columna) tantas casillas libres como quieras.",
+    "Alfil: siempre en diagonal y siempre sobre el mismo color de casilla durante toda la partida.",
+    "Dama: la pieza más fuerte, combina Torre + Alfil, pero nunca puede saltar como el Caballo.",
+    "Rey: 1 casilla en cualquier dirección (recta o diagonal), salvo en el enroque donde avanza 2 casillas."
+  ],
+  "comparisonTable": {
+    "caption": "Guía visual rápida de Torre, Alfil, Dama y Rey",
+    "headers": [
+      "Pieza",
+      "Forma de Movimiento",
+      "Distancia Máxima",
+      "¿Puede Saltar?",
+      "Truco para Recordarlo"
+    ],
+    "rows": [
+      [
+        "Torre",
+        "Horizontal y vertical (+)",
+        "Todo el tablero (hasta chocar)",
+        "No",
+        "Sus almenas rectas marcan caminos rectos"
+      ],
+      [
+        "Alfil",
+        "Diagonal (×)",
+        "Todo el tablero (mismo color)",
+        "No",
+        "Cada alfil vive siempre en casillas blancas o negras"
+      ],
+      [
+        "Dama",
+        "Recto y diagonal (+ y ×)",
+        "Todo el tablero",
+        "No",
+        "Es la suma de una Torre y un Alfil juntos"
+      ],
+      [
+        "Rey",
+        "Recto y diagonal (+ y ×)",
+        "1 casilla (2 en el enroque)",
+        "No",
+        "Es muy valioso pero camina despacio: un paso cada vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "No Stress Chess",
+      "badge": "Mejor Juego para Aprender en Familia",
+      "bestFor": "Niños y familias que quieren practicar el movimiento de cada pieza sin agobios",
+      "sizeOrFormat": "Tablero reversible + baraja de cartas de piezas + set completo",
+      "materialOrTech": "Cartón grueso y piezas Staunton con guía",
+      "levelOrStandard": "Principiantes absolutos (desde 7 años)",
+      "priceRange": "22 - 30 €/$",
+      "keySpecs": [
+        "Sistema de cartas que indica qué pieza debes mover en cada turno y recuerda cómo se mueve",
+        "Tablero de dos caras: una con dibujos de colocación inicial y otra estándar",
+        "Elimina la parálisis inicial al no tener que pensar las 16 piezas a la vez"
+      ],
+      "pros": [
+        "Cada carta muestra el dibujo y las flechas de movimiento de Torre, Alfil, Dama o Rey",
+        "Equilibra partidas entre adultos que ya saben jugar y niños principiantes",
+        "Permite pasar al ajedrez normal en cuanto se dominan las reglas"
+      ],
+      "cons": [
+        "El factor azar de las cartas no sirve cuando ya quieres jugar ajedrez estratégico real",
+        "Las cartas están en inglés en algunas ediciones (aunque los iconos se entienden solos)"
+      ],
+      "analysis": "No Stress Chess es una herramienta brillante para las primeras cinco tardes de ajedrez en familia. Cuando un niño aprende de golpe cómo mueven Torre, Alfil, Dama, Rey, Caballo y Peón, suele olvidar la mitad en su primer turno. Con la baraja de cartas, cada turno roba una carta (por ejemplo 'Alfil' o 'Torre') que le recuerda gráficamente sus líneas de movimiento. De este modo asimila las piezas de forma natural antes de dar la vuelta al tablero para jugar sin cartas.",
+      "queryES": "No Stress Chess juego ajedrez principiantes",
+      "queryUS": "No Stress Chess board game"
+    },
+    {
+      "name": "DGT Starter Box",
+      "badge": "Material Duradero de Club",
+      "bestFor": "Escuelas y padres que prefieren piezas Staunton clásicas con tablero con coordenadas",
+      "sizeOrFormat": "Tablero de torneo + piezas Staunton + caja organizadora",
+      "materialOrTech": "Plástico resistente y cartón laminado",
+      "levelOrStandard": "Escolar / Iniciación",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Piezas con silueta Staunton clásica muy fácil de diferenciar",
+        "Coordenadas en letras y números para hacer ejercicios de recorrido",
+        "Material preparado para uso intenso en aulas o casa"
+      ],
+      "pros": [
+        "Las coronas del Rey y la Dama se distinguen claramente al primer vistazo",
+        "Tamaño grande ideal para colocar objetos o monedas en las casillas de práctica",
+        "Sirve para muchos años conforme el jugador sube de nivel"
+      ],
+      "cons": [
+        "No incluye juego de cartas pedagógicas",
+        "Precio más alto si solo buscas un tablero sencillo"
+      ],
+      "analysis": "Una vez aprendidos los movimientos básicos, practicar con piezas Staunton reales como las de la DGT Starter Box evita confusiones típicas de juegos temáticos donde el Rey y la Dama casi no se diferencian. Su tablero amplio permite realizar ejercicios clásicos de iniciación, como recorrer todas las casillas con una Torre o atrapar un Rey solitario usando únicamente la Dama y el Rey propio.",
+      "queryES": "DGT Starter Box ajedrez iniciacion",
+      "queryUS": "DGT Starter Box chess set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-torre-caminos-rectos",
+      "heading": "La Torre: la guardiana de filas y columnas",
+      "level": 2,
+      "paragraphs": [
+        "La Torre se coloca en las cuatro esquinas del tablero al empezar la partida (a1, h1 para las blancas; a8, h8 para las negras). Se mueve siempre en línea recta, hacia adelante, hacia atrás, hacia la izquierda o hacia la derecha, tantas casillas como quiera siempre que el camino esté libre.",
+        "Si una pieza enemiga se interpone en su camino recto, la Torre puede capturarla ocupando su casilla y deteniéndose ahí. Pero nunca puede saltar por encima de piezas propias ni rivales. Es una pieza muy fuerte al final de la partida cuando el tablero se vacía de peones."
+      ]
+    },
+    {
+      "id": "el-alfil-senor-de-las-diagonales",
+      "heading": "El Alfil: por qué nunca cambia de color de casilla",
+      "level": 2,
+      "paragraphs": [
+        "Cada jugador empieza con dos alfiles situados junto al rey y la dama (c1, f1 y c8, f8). El Alfil se mueve únicamente en diagonal, tanto hacia adelante como hacia atrás, tantas casillas vacías como desee.",
+        "Una propiedad curiosa y fundamental del Alfil es que el alfil que empieza en casilla blanca solo podrá pisar casillas blancas durante toda la partida, y el que empieza en casilla negra solo pisará casillas negras. Por eso los entrenadores dicen que los dos alfiles se complementan como un equipo."
+      ],
+      "callout": {
+        "label": "Truco Nemotécnico",
+        "text": "Recuerda la forma de sus iniciales visuales: la Torre forma una cruz (+) y el Alfil una equis (×). Cuando juntas ambos signos tienes todos los movimientos de la Dama."
+      }
+    },
+    {
+      "id": "la-dama-fuerza-combinada",
+      "heading": "La Dama: la pieza más poderosa del tablero",
+      "level": 2,
+      "paragraphs": [
+        "La Dama (a menudo llamada Reina) se coloca al principio en la casilla de su propio color: la dama blanca en d1 (casilla clara) y la dama negra en d8 (casilla oscura). Combina exactamente los poderes de la Torre y del Alfil: puede moverse en horizontal, vertical o diagonal tantas casillas libres como quiera.",
+        "El único movimiento que la Dama no puede hacer es el salto en 'L' del Caballo. Como vale 9 puntos y es tan valiosa, los principiantes deben evitar sacarla demasiado pronto en la apertura (como en 1.e4 e5 2.Dh5), porque las piezas menores del rival la atacarán y le harán perder tiempo."
+      ]
+    },
+    {
+      "id": "el-rey-el-objetivo-supremo",
+      "heading": "El Rey: paso corto, seguridad y la regla del jaque",
+      "level": 2,
+      "paragraphs": [
+        "El Rey es la pieza más alta del juego (coronada con una pequeña cruz) y el objetivo final de la partida. Puede moverse en cualquier dirección —recta o diagonal—, pero solo 1 casilla en cada turno.",
+        "Hay dos reglas sagradas sobre el Rey: primero, nunca puede moverse a una casilla que esté atacada por una pieza rival (sería jugada ilegal); segundo, dos reyes jamás pueden quedar en casillas pegadas lado a lado. La única vez que el Rey da dos pasos en un turno es al realizar el enroque junto a una de sus torres."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede la Dama capturar a un Caballo saltando por encima de un peón?",
+      "answer": "No. Ni la Dama, ni la Torre, ni el Alfil ni el Rey pueden saltar por encima de ninguna pieza. Si un peón propio o enemigo bloquea la línea recta o la diagonal, la pieza debe detenerse antes (o capturar al peón enemigo si es del rival)."
+    },
+    {
+      "question": "¿Pueden tocarse dos Reyes en el tablero para capturarse entre sí?",
+      "answer": "Nunca. Un Rey no puede capturar al otro Rey porque al entrar en una casilla contigua se estaría poniendo bajo amenaza (en jaque), lo cual es ilegal. Siempre debe haber al menos una casilla libre entre ambos reyes."
+    },
+    {
+      "question": "¿En qué casilla se coloca la Dama al empezar la partida?",
+      "answer": "La regla de oro para no equivocarse nunca es 'la dama en su color': la dama blanca empieza en la casilla blanca d1, y la dama negra empieza en la casilla negra d8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-juegos-ajedrez-para-ninos",
+    "story-time-chess-juego-analisis",
+    "lego-40719-ajedrez-tradicional-analisis",
+    "mejores-ajedreces-tematicos-coleccion",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

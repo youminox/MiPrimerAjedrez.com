@@ -1,0 +1,176 @@
+{
+  "id": 135,
+  "slug": "sistema-suizo-vs-round-robin-torneos-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piezas-torneo-accesorios",
+  "title": "Sistema Suizo vs Liga (Round-Robin) y Desempates Buchholz Explicados",
+  "metaDescription": "Entiende cómo te emparejan en un torneo abierto de 7 o 9 rondas y por qué el Buchholz o Sonneborn-Berger deciden los trofeos en caso de empate.",
+  "primaryKeyword": "como funciona sistema suizo en torneos ajedrez",
+  "secondaryKeywords": [
+    "como funciona sistema suizo en torneos ajedrez paso a paso",
+    "como funciona sistema suizo en torneos ajedrez ejemplos",
+    "como funciona sistema suizo en torneos ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como funciona sistema suizo en torneos ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Cuaderno Partidas Ajedrez FIDE",
+    "DGT 2500"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Reglamento Oficial FIDE",
+    "kingHeightOrStandard": "Emparejamientos y Desempates",
+    "levelOrAudience": "Jugadores de Club y Torneo",
+    "techOrMaterial": "Swiss-Manager / Vega / Planillas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Sistema Suizo empareja en cada ronda a jugadores con la misma puntuación sin eliminar a nadie y sin repetir rivales, permitiendo organizar torneos de cientos de participantes en solo 7 o 9 rondas. En cambio, el sistema Liga o Round-Robin enfrenta a todos contra todos y se reserva para grupos cerrados de 6 a 14 jugadores. En caso de empate a puntos, los trofeos se deciden mediante desempates como Buchholz (Suizo) o Sonneborn-Berger (Liga).",
+  "verdictBullets": [
+    "En el Sistema Suizo nadie queda eliminado aunque pierda la primera partida.",
+    "La primera ronda empareja a la mitad superior del ranking contra la mitad inferior (ej. tablero 1 contra el N/2 + 1).",
+    "El desempate Buchholz suma los puntos finales de todos los rivales contra los que jugaste.",
+    "El Sonneborn-Berger premia vencer o entablar contra los rivales mejor clasificados en torneos Round-Robin."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre Sistema Suizo y Liga (Round-Robin)",
+    "headers": [
+      "Criterio",
+      "Sistema Suizo",
+      "Liga (Round-Robin)",
+      "Impacto para el Jugador",
+      "Uso Habitual"
+    ],
+    "rows": [
+      [
+        "Número de participantes",
+        "De 16 a más de 500 jugadores",
+        "De 4 a 14 jugadores",
+        "El Suizo admite abiertos masivos",
+        "Abiertos de fin de semana"
+      ],
+      [
+        "Número de rondas",
+        "Fijas (típicamente 6, 7 o 9)",
+        "N - 1 (si hay N jugadores)",
+        "En Suizo no juegas contra todos",
+        "Magistrales cerrados (Liga)"
+      ],
+      [
+        "Alternancia de colores",
+        "Se intenta alternar B/N (máx. 2 seguidas)",
+        "Calendario equilibrado exacto",
+        "En Suizo puede variar según grupo de puntos",
+        "Torneos de club y FIDE"
+      ],
+      [
+        "Desempate principal",
+        "Buchholz (total o cortado -1)",
+        "Sonneborn-Berger",
+        "Importa contra quién puntuaste",
+        "Clasificación final oficial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuaderno de Planillas de Ajedrez para Torneos FIDE",
+      "badge": "Imprescindible en Torneo",
+      "bestFor": "Jugadores que disputan su primer torneo Suizo o de club y necesitan anotar sus partidas",
+      "sizeOrFormat": "Formato A5 (50 a 100 partidas, 80 jugadas por hoja)",
+      "materialOrTech": "Papel grueso encuadernado con tabla de resumen de rondas",
+      "levelOrStandard": "Reglamentario FIDE / FEDA",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Espacio para anotar ronda, mesa, color, rivales, ELO y resultado",
+        "Columnas limpias de notación algebraica hasta 80-100 movimientos",
+        "Cubierta resistente para guardar en la mochila entre rondas",
+        "Ideal para revisar partidas y calcular tu rendimiento tras el torneo"
+      ],
+      "pros": [
+        "Te permite conservar todo tu historial de torneos en un solo tomo",
+        "Evita que se pierdan hojas sueltas de planilla tras las rondas",
+        "Muy útil para analizar tus errores con un entrenador"
+      ],
+      "cons": [
+        "Algunos torneos grandes obligan a usar su propia planilla autocopiativa",
+        "No sirve para partidas rápidas sin obligación de anotar"
+      ],
+      "analysis": "En cualquier torneo por Sistema Suizo a ritmo clásico (como 90+30 o 60+30), la anotación de las jugadas en planilla es obligatoria según el reglamento FIDE. Aunque la organización suele repartir hojas sueltas en cada ronda, contar con tu propio cuaderno de torneo encuadernado te ayuda a llevar un control ordenado de tus rivales, sus ELO, los colores que te han tocado y tus resultados acumulados. Al finalizar el campeonato, tener todas las partidas reunidas facilita detectar en qué ronda bajó tu concentración o qué apertura te dio problemas.",
+      "queryES": "cuaderno planillas ajedrez torneo",
+      "queryUS": "chess scorebook tournament notation book"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-suizo",
+      "heading": "Cómo funciona el Sistema Suizo ronda a ronda",
+      "level": 2,
+      "paragraphs": [
+        "Inventado en Zúrich en 1895, el Sistema Suizo nació para resolver un problema logístico: ¿cómo decidir un campeón justo entre 60 o 200 jugadores en un solo fin de semana sin eliminar a nadie en la primera ronda? La respuesta fue agrupar a los jugadores por puntuación tras cada partida.",
+        "En la Ronda 1, como todos tienen 0 puntos, la lista se ordena por ELO de mayor a menor y se divide por la mitad. Si hay 100 jugadores, el nº 1 juega contra el nº 51, el nº 2 contra el nº 52, y así sucesivamente. En la Ronda 2, los que ganaron (1 punto) juegan entre sí, los que empataron (0,5 puntos) se enfrentan entre ellos, y los que perdieron (0 puntos) juegan contra otros con 0 puntos. Este filtro automático garantiza que, a partir de la ronda 3 o 4, juegues casi siempre contra rivales de tu misma fuerza actual en el torneo."
+      ],
+      "callout": {
+        "label": "Regla de Oro del Suizo",
+        "text": "Nunca puedes jugar dos veces contra el mismo rival en un Sistema Suizo, y el programa informático intenta que no juegues más de dos partidas seguidas con el mismo color (Blancas o Negras)."
+      }
+    },
+    {
+      "id": "que-es-el-round-robin",
+      "heading": "Cuándo se usa la Liga (Round-Robin) y por qué es el sistema más justo",
+      "level": 2,
+      "paragraphs": [
+        "En el sistema Liga o Round-Robin, todos los participantes juegan contra todos los demás al menos una vez (o a doble vuelta, una con blancas y otra con negras, como en el Torneo de Candidatos al Campeonato del Mundo). Es el formato matemáticamente más justo porque nadie tiene 'suerte' con los emparejamientos: todos se enfrentan exactamente a los mismos rivales.",
+        "Su único límite es el calendario. Un grupo de 10 jugadores requiere 9 rondas; un grupo de 30 requeriría 29 rondas, algo inviable en un torneo abierto. Por eso, la Liga se utiliza en torneos cerrados de club, campeonatos magistrales de élite o ligas escolares de grupos pequeños."
+      ]
+    },
+    {
+      "id": "desempate-buchholz-explicado",
+      "heading": "El desempate Buchholz explicado con un ejemplo numérico",
+      "level": 2,
+      "paragraphs": [
+        "En un abierto de 100 jugadores a 7 rondas, es normal que cuatro o cinco personas terminen empatadas con 5,5 puntos. Para repartir los trofeos y premios en metálico, el sistema más usado en el Suizo es el Buchholz. Su lógica es sencilla: suma los puntos totales que han conseguido al final del torneo todos los rivales contra los que te enfrentaste.",
+        "Imagina que tú y otro jugador termináis con 5 puntos. Si tus 7 rivales sumaron entre todos 28 puntos al acabar el torneo y los rivales del otro jugador sumaron 24 puntos, tú quedas por delante porque tu camino fue objetivamente más duro. Existen variantes muy comunes como el Buchholz Menos 1 (descarta la puntuación de tu rival más flojo para no castigarte si jugaste la Ronda 1 contra un principiante) o el Buchholz Mediano (descarta al mejor y al peor rival)."
+      ]
+    },
+    {
+      "id": "sonneborn-berger-y-progresivo",
+      "heading": "Otros desempates frecuentes: Sonneborn-Berger y Resultado Particular",
+      "level": 2,
+      "paragraphs": [
+        "En torneos por sistema Liga (Round-Robin), el Buchholz no sirve porque todos jugaron contra todos y tendrían exactamente la misma suma. Allí se aplica el desempate Sonneborn-Berger: suma el 100 % de los puntos finales de los rivales a los que ganaste, más el 50 % de los puntos finales de aquellos con los que hiciste tablas, y cero por las derrotas. Así se premia vencer a los líderes del torneo más que derrotar al colista.",
+        "Otros criterios habituales en las bases de los torneos son el Resultado Particular (quién ganó la partida directa entre los empatados, siempre que todos hayan jugado entre sí), el mayor número de victorias totales (penalizando las tablas rápidas) o la Performance ELO."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en un Sistema Suizo a veces juego contra alguien con medio punto más o menos que yo?",
+      "answer": "Cuando un grupo de puntuación tiene un número impar de jugadores, o cuando los jugadores restantes ya se han enfrentado entre sí en rondas anteriores, el programa arbitral debe 'bajar' o 'subir' a un jugador (llamado flotante) al grupo de puntos adyacente para poder completar la ronda."
+    },
+    {
+      "question": "¿Qué pasa si no puedo asistir a una ronda en un torneo Suizo?",
+      "answer": "Muchos torneos permiten solicitar un 'bye' (descanso autorizado) antes de que se publiquen los emparejamientos de esa ronda, recibiendo habitualmente medio punto (0,5) o cero puntos según las bases. Si faltas sin avisar al árbitro, suelen darte por perdido y retirarte del torneo."
+    },
+    {
+      "question": "¿Qué desempate es mejor: Buchholz Total o Buchholz Menos 1?",
+      "answer": "La FIDE recomienda el Buchholz Menos 1 (o Buchholz Corte 1) porque elimina la influencia del rival más débil de tu lista, evitando que un emparejamiento desafortunado en la primera ronda o un rival retirado hundan injustamente tu desempate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sets-ajedrez-torneo-fide",
+    "tableros-ajedrez-enrollables-vinilo-silicona",
+    "piezas-ajedrez-staunton-plomadas-sueltas",
+    "notacion-algebraica-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

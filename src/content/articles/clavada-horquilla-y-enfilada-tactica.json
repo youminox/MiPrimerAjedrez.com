@@ -1,0 +1,194 @@
+{
+  "id": 247,
+  "slug": "clavada-horquilla-y-enfilada-tactica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "libros-aperturas-tactica",
+  "title": "Clavada, Horquilla (Tenedor) y Enfilada: Los 3 Pilares de la Táctica",
+  "metaDescription": "Aprende a diferenciar clavada absoluta y relativa, detectar tenedores de caballo y peón, y explotar ataques en rayos X.",
+  "primaryKeyword": "clavada horquilla tenedor y enfilada ajedrez",
+  "secondaryKeywords": [
+    "clavada horquilla tenedor y enfilada ajedrez paso a paso",
+    "clavada horquilla tenedor y enfilada ajedrez ejemplos",
+    "clavada horquilla tenedor y enfilada ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver clavada horquilla tenedor y enfilada ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "1001 Ejercicios de Táctica",
+    "Escuela de Táctica Antonio Gude"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "3 motivos tácticos fundamentales",
+    "kingHeightOrStandard": "Nivel: 400–1600 ELO",
+    "levelOrAudience": "Principiantes y jugadores en progreso",
+    "techOrMaterial": "Ataques lineales (Alfil/Torre/Dama) y dobles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La clavada, la horquilla (o tenedor) y la enfilada son los tres motivos tácticos que deciden la mayoría de las partidas por debajo de 1600 ELO. En la clavada, una pieza no puede moverse sin exponer a otra más valiosa detrás (absoluta si es el Rey, relativa si es la Dama u otra pieza). En la horquilla, una sola pieza ataca dos objetivos a la vez. En la enfilada, atacas primero a la pieza más valiosa (por ejemplo el Rey o la Dama) para capturar la que está detrás cuando se aparte.",
+  "verdictBullets": [
+    "La diferencia entre clavada y enfilada es el orden: en la clavada la pieza valiosa está DETRÁS; en la enfilada está DELANTE.",
+    "Los caballos y los peones son los reyes de la horquilla porque atacan sin ponerse en la línea de tiro de las piezas mayores.",
+    "Cuando tengas una pieza clavada, aplica la regla 'PP' (Ponle Presión): atácala con un peón o una pieza menor antes de cambiarla.",
+    "Detectar piezas sin defensa ('en el aire') y reyes en la misma fila/diagonal dispara tu visión de estos tres motivos."
+  ],
+  "comparisonTable": {
+    "caption": "Diferencias claras entre Clavada, Horquilla y Enfilada",
+    "headers": [
+      "Motivo táctico",
+      "Piezas que lo ejecutan",
+      "Posición de los objetivos",
+      "Cómo defenderse"
+    ],
+    "rows": [
+      [
+        "Clavada",
+        "Alfil, Torre, Dama (piezas lineales)",
+        "Pieza menor delante / Pieza mayor o Rey detrás",
+        "Desclavarse moviendo el Rey/Dama o interponiendo peón"
+      ],
+      [
+        "Horquilla (Tenedor)",
+        "Cualquier pieza (especialmente Caballo y Peón)",
+        "Dos piezas separadas atacadas simultáneamente",
+        "Dar jaque intermedio o contraatacar una pieza mayor"
+      ],
+      [
+        "Enfilada",
+        "Alfil, Torre, Dama (piezas lineales)",
+        "Pieza mayor o Rey delante / Otra pieza detrás",
+        "Evitar alinear Rey y Dama/Torre en la misma línea"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Escuela de Táctica – Antonio Gude",
+      "badge": "Manual Completo en Español",
+      "bestFor": "Dominar clavadas, horquillas, enfiladas y sus combinaciones con explicaciones claras",
+      "sizeOrFormat": "Tapa blanda en español, +300 páginas",
+      "materialOrTech": "Teoría táctica progresiva + ejercicios comentados",
+      "levelOrStandard": "800–1800 ELO",
+      "priceRange": "20 - 28 €/$",
+      "keySpecs": [
+        "Capítulos dedicados individualmente a clavada absoluta/relativa, doble ataque y enfilada",
+        "Ejemplos clásicos comentados paso a paso en español",
+        "Bloques de problemas para comprobar tu progreso"
+      ],
+      "pros": [
+        "Explica no solo cómo ejecutar la táctica, sino cómo prevenirla",
+        "Ideal para estudiar en club o en casa con tablero",
+        "Terminología española precisa"
+      ],
+      "cons": [
+        "Requiere concentración para resolver los bloques avanzados",
+        "Formato físico algo grueso"
+      ],
+      "analysis": "Antonio Gude estructura su manual exactamente alrededor de estos pilares tácticos. Verás cómo una clavada en g5 se combina con un tenedor de caballo en d5, enseñándote a enlazar motivos simples.",
+      "queryES": "Escuela de tactica Antonio Gude ajedrez",
+      "queryUS": "Antonio Gude chess tactics"
+    },
+    {
+      "name": "1001 Ejercicios de Táctica (cuaderno práctico)",
+      "badge": "Entrenamiento Rápido",
+      "bestFor": "Practicar cientos de tenedores de caballo y clavadas hasta verlos en 2 segundos",
+      "sizeOrFormat": "Libro de ejercicios en papel",
+      "materialOrTech": "Diagramas ordenados por tema táctico",
+      "levelOrStandard": "600–1500 ELO",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Problemas cortos ideales para principiantes",
+        "Repetición enfocada en ataques dobles y piezas lineales",
+        "Soluciones claras al final"
+      ],
+      "pros": [
+        "Muy directo para mejorar el cálculo corto",
+        "Precio económico",
+        "Perfecto para 15 minutos diarios"
+      ],
+      "cons": [
+        "Menos explicaciones teóricas que el libro de Gude",
+        "Algunas posiciones son muy elementales para >1600 ELO"
+      ],
+      "analysis": "La clave de la táctica básica es la velocidad de reconocimiento. Resolver 15 diagramas diarios de horquillas y clavadas entrena el ojo para cazar errores rivales al instante.",
+      "queryES": "1001 ejercicios de tactica ajedrez",
+      "queryUS": "1001 chess exercises beginners"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clavada-absoluta-y-relativa",
+      "heading": "La clavada: diferencia entre clavada absoluta y clavada relativa",
+      "level": 2,
+      "paragraphs": [
+        "En una clavada absoluta, la pieza situada detrás es el Rey. Por ejemplo, tras 1.e4 e5 2.Cf3 Cc6 3.Ab5 a6 4.Aa4 d6, el caballo de c6 no puede moverse legalmente porque dejaría al Rey negro de e8 en jaque ante el alfil de a4. Como el movimiento es ilegal, esa pieza queda paralizada por completo.",
+        "En una clavada relativa, detrás hay una Dama, Torre o pieza valiosa (como 1.d4 d5 2.c4 e6 3.Cc3 Cf6 4.Ag5, clavando el caballo de f6 contra la dama de d8). Aquí el caballo sí puede moverse legalmente, pero hacerlo costaría perder la Dama. El truco ganador con piezas clavadas es acumular presión con peones o caballos (como Cd5) porque la pieza clavada no puede defender ni escapar."
+      ],
+      "callout": {
+        "label": "Regla PP: Ponle Presión",
+        "text": "Cuando claves un caballo enemigo, no lo cambies enseguida sin necesidad. Atácalo una segunda vez con un peón (e5/d5) o con otro caballo (Cd5/Ce4) para ganar la pieza limpia."
+      }
+    },
+    {
+      "id": "horquilla-o-tenedor-doble-ataque",
+      "heading": "La horquilla (tenedor): por qué el caballo y el peón son tan peligrosos",
+      "level": 2,
+      "paragraphs": [
+        "La horquilla ocurre cuando una sola pieza ataca dos o más objetivos rivales simultáneamente. El ejemplo clásico es el 'tenedor real' de caballo en c7 (dando jaque al Rey en e8 y atacando la Torre en a8 a la vez) o en f7.",
+        "Las horquillas de peón (como jugar d4 atacando un alfil en c5 y un caballo en e5 al mismo tiempo) son igual de letales porque sacrificas como mucho un peón para ganar una pieza entera. Recuerda: dos piezas que estén en casillas del mismo color separadas por un salto en L siempre son vulnerables a un tenedor de caballo."
+      ]
+    },
+    {
+      "id": "enfilada-o-ataque-en-rayos-x",
+      "heading": "La enfilada: la clavada al revés que aparece en los finales",
+      "level": 2,
+      "paragraphs": [
+        "La enfilada funciona exactamente al revés que la clavada: la pieza más valiosa (habitualmente el Rey o la Dama) está delante recibiendo el ataque directo, y detrás suyo —en la misma fila, columna o diagonal— hay una Torre u otra pieza valiosa.",
+        "Al recibir jaque o ataque a la Dama, el jugador está obligado a apartar la pieza delantera, dejando libre la captura de la pieza trasera. En finales de Torres y de Dama, la enfilada lateral o diagonal decide muchísimas partidas cuando un jugador descuida la alineación de su Rey y su Torre."
+      ],
+      "bullets": [
+        "Nunca dejes Rey y Dama en la misma diagonal si el rival aún conserva un alfil de ese color.",
+        "En finales de torres, vigila las enfiladas por la octava fila (por ejemplo Ta8+ ganando la torre de h8)."
+      ]
+    },
+    {
+      "id": "como-combinar-los-tres-motivos",
+      "heading": "Cómo encadenar clavada, horquilla y enfilada en una misma jugada",
+      "level": 2,
+      "paragraphs": [
+        "A partir de 1200 ELO, los motivos tácticos rara vez aparecen solos. Lo habitual es usar una clavada para inmovilizar al único defensor de una casilla clave y, acto seguido, saltar con el caballo a esa casilla para ejecutar una horquilla real.",
+        "Entrenar bloques mixtos de táctica te acostumbra a buscar estas combinaciones de dos pasos en lugar de quedarte solo con la amenaza directa de un movimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre horquilla y ataque doble?",
+      "answer": "Toda horquilla es un ataque doble ejecutado por una sola pieza sobre dos objetivos. El término 'ataque doble' es más amplio porque también incluye casos donde dos piezas distintas amenazan dos cosas a la vez (como en un ataque a la descubierta)."
+    },
+    {
+      "question": "¿Cómo se rompe una clavada molesta de alfil en g5 o b5?",
+      "answer": "Tienes tres formas clásicas: interponer un peón o pieza (como ...Ae7 desclavando el caballo de f6), expulsar al alfil atacante con ...h6 y ...g5 (si no debilita demasiado tu enroque), o apartar la pieza de atrás (el Rey o la Dama)."
+    },
+    {
+      "question": "¿Por qué caigo tantas veces en horquillas de caballo en partidas rápidas?",
+      "answer": "Porque tendemos a olvidar que dos piezas en casillas del mismo color (por ejemplo, Rey en g8 y Dama en d5, ambas en casillas claras o cercanas) están a tiro de un mismo salto de caballo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-ajedrez-espanol",
+    "mejores-libros-ajedrez-ninos-principiantes",
+    "principios-de-oro-aperturas-ajedrez",
+    "apertura-italiana-ajedrez-guia-completa",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

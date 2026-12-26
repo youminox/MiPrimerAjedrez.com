@@ -1,0 +1,201 @@
+{
+  "id": 100,
+  "slug": "como-reparar-fieltro-base-piezas-ajedrez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-de-madera",
+  "title": "Cómo Reemplazar el Fieltro de las Piezas de Ajedrez en Casa",
+  "metaDescription": "Tutorial paso a paso para despegar fieltro desgastado, cortar círculos de paño de billar verde y adherirlos sin manchar la madera.",
+  "primaryKeyword": "como cambiar fieltro base piezas de ajedrez",
+  "secondaryKeywords": [
+    "como cambiar fieltro base piezas de ajedrez paso a paso",
+    "como cambiar fieltro base piezas de ajedrez ejemplos",
+    "como cambiar fieltro base piezas de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como cambiar fieltro base piezas de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Philos Estuche Madera",
+    "Cayro Madera Deluxe"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Piezas Madera o Plástico Plomado",
+    "kingHeightOrStandard": "Paño de Billar / Fieltro 1,5–2 mm",
+    "levelOrAudience": "Restauración y Mantenimiento en Casa",
+    "techOrMaterial": "Fieltro Verde + Cola Blanca PVA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reemplazar el fieltro desgastado de las piezas de ajedrez en casa, retira primero el paño viejo y los restos de cola raspando suavemente en seco (nunca uses disolventes agresivos sobre madera barnizada), recorta círculos de fieltro de lana o paño de billar de 1,5 mm dejando un margen interior de 1 mm respecto al borde de la base, y pégalos con una capa fina de cola blanca PVA o adhesivo de contacto sin rebosar.",
+  "verdictBullets": [
+    "El paño de billar (o fieltro acrílico denso de 1,5 mm) desliza mucho mejor y suelta menos pelusa que el fieltro fino de manualidades.",
+    "Usa cola blanca de carpintero (PVA) aplicada con un palillo en capa fina: no daña el barniz si manchas y permite futuras reparaciones.",
+    "Recorta los círculos 1 mm más pequeños que la base de la pieza para que el fieltro nunca asome por los lados ni se despegue al deslizar.",
+    "Si una pieza tiene un contrapeso suelto dentro, fíjalo antes con masilla epoxi o silicona caliente antes de cerrar con el fieltro nuevo."
+  ],
+  "comparisonTable": {
+    "caption": "Materiales y adhesivos recomendados para re-afelpar piezas de ajedrez",
+    "headers": [
+      "Componente",
+      "Opción Recomendada",
+      "Opción a Evitar",
+      "Motivo Técnico"
+    ],
+    "rows": [
+      [
+        "Tejido de la base",
+        "Paño de billar o fieltro denso 1,5–2 mm",
+        "Fieltro muy fino (<1 mm) o goma EVA",
+        "El paño de billar desliza suave y no se aplasta"
+      ],
+      [
+        "Adhesivo",
+        "Cola blanca PVA o cemento de contacto suave",
+        "Superglue (cianoacrilato)",
+        "El superglue endurece el fieltro y deja manchas blancas"
+      ],
+      [
+        "Herramienta de corte",
+        "Sacabocados de golpe o tijera curva fina",
+        "Cúter sin apoyo sobre mesa",
+        "Un corte circular limpio evita bordes deshilachados"
+      ],
+      [
+        "Limpieza previa",
+        "Espátula de plástico + lija fina 320 en seco",
+        "Acetona o disolventes fuertes",
+        "La acetona levanta el barniz de las piezas negras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philos Estuche Madera / Piezas Staunton Clásicas",
+      "badge": "Estándar de Mantenimiento",
+      "bestFor": "Referencia de piezas de madera europea con base afelpada clásica",
+      "sizeOrFormat": "Staunton Nº 4 y Nº 5 / Base 32–36 mm",
+      "materialOrTech": "Madera de boj y estuche con fieltro",
+      "levelOrStandard": "Uso doméstico y club",
+      "priceRange": "45 - 68 €/$",
+      "keySpecs": [
+        "Base de fieltro verde tradicional sobre madera de boj",
+        "Caja de madera incluida para proteger los fieltros del polvo",
+        "Piezas equilibradas fáciles de restaurar tras años de uso"
+      ],
+      "pros": [
+        "Madera noble que merece la pena restaurar si el fieltro se gasta",
+        "Bases planas muy limpias para pegar paño nuevo",
+        "Excelente durabilidad general"
+      ],
+      "cons": [
+        "Como cualquier fieltro clásico, tras miles de partidas puede desgastarse",
+        "Requiere guardar en su caja para evitar humedad"
+      ],
+      "analysis": "Los juegos de madera maciza como los de Philos o Wegiel están hechos para durar décadas; lo único que realmente sufre desgaste con los años es el fieltro inferior de las bases al deslizarse por el tablero. Dedicar una tarde a renovar los 32 círculos de fieltro verde devuelve al instante el deslizamiento silencioso del primer día.",
+      "queryES": "Philos ajedrez madera estuche",
+      "queryUS": "Philos wooden chess pieces"
+    },
+    {
+      "name": "Cayro Ajedrez Madera Deluxe (Set Clásico Familiar)",
+      "badge": "Set Familiar Restaurable",
+      "bestFor": "Familias con sets antiguos de madera que quieren rejuvenecer sus piezas",
+      "sizeOrFormat": "Tablero 40×40 cm / Piezas Staunton madera",
+      "materialOrTech": "Madera natural barnizada + fieltro protector",
+      "levelOrStandard": "Iniciación y juego en casa",
+      "priceRange": "35 - 55 €/$",
+      "keySpecs": [
+        "Piezas de madera clásicas con base plana",
+        "Diseño Staunton fácil de medir para cortar fieltros nuevos",
+        "Tablero de contraste tradicional"
+      ],
+      "pros": [
+        "Fácil mantenimiento en casa con materiales de papelería/ferretería",
+        "Piezas resistentes a golpes familiares",
+        "Buena base de entrada en madera"
+      ],
+      "cons": [
+        "El fieltro de serie en sets económicos suele ser más fino que el paño de billar",
+        "Sin plomado pesado en la versión estándar"
+      ],
+      "analysis": "Incluso en sets familiares de madera como el Cayro Deluxe, sustituir el fieltro fino original por paño de billar verde de 1,5 mm transforma por completo el tacto al jugar: las piezas dejan de sonar secas al apoyarlas y protegen mucho mejor el barniz del tablero.",
+      "queryES": "Cayro ajedrez madera",
+      "queryUS": "Wooden chess set Cayro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-que-necesitas-antes-de-empezar",
+      "heading": "Materiales necesarios (y por qué evitar el cianoacrilato)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar las piezas, reúne una lámina de fieltro de lana o paño de billar verde (de 1,5 a 2 mm de grosor), cola blanca de carpintero (PVA) o adhesivo textil flexible, un lápiz blanco o bolígrafo para marcar plantillas, unas tijeras pequeñas bien afiladas y papel de lija muy fino (grano 320).",
+        "Evita por completo el pegamento instantáneo tipo Superglue: al ser líquido, empapa las fibras del fieltro creando una costra dura que raya el tablero de madera y deja cercos blanquecinos imposibles de quitar si cae una gota fuera."
+      ],
+      "callout": {
+        "label": "Truco de Restaurador",
+        "text": "Si quieres un acabado de fábrica perfecto sin tijeras, busca un juego de sacabocados circulares de golpe en tamaños de 20 a 38 mm: cortan los 32 círculos en cinco minutos con bordes impecables."
+      }
+    },
+    {
+      "id": "paso-1-retirar-el-fieltro-viejo-y-limpiar-la-base",
+      "heading": "Paso 1: Retirar el fieltro desgastado y nivelar la base",
+      "level": 2,
+      "paragraphs": [
+        "Levanta el fieltro viejo empezando por un borde con una uña o una espátula de plástico para no mellar la madera. Si el pegamento antiguo está muy seco y adherido, humedece ligeramente un bastoncillo con agua tibia (nunca empapes la madera) para ablandar la cola antigua y ráspala suavemente.",
+        "Una vez limpia la base, da dos pasadas muy suaves sobre una lija fina apoyada en la mesa para asegurarte de que la madera quede plana. Aprovecha este momento para comprobar que ninguna pieza plomada tiene el contrapeso metálico flojo."
+      ]
+    },
+    {
+      "id": "paso-2-y-3-cortar-con-margen-y-pegar-sin-rebosar",
+      "heading": "Paso 2 y 3: Cortar con margen de 1 mm y pegar sin manchas",
+      "level": 2,
+      "paragraphs": [
+        "Apoya cada tipo de pieza (peón, torre, caballo/alfil, dama/rey) sobre el reverso del fieltro y traza el contorno. Al recortar con las tijeras, hazlo por dentro de la línea marcada para que el círculo quede aproximadamente 1 milímetro más estrecho que el diámetro total de la base.",
+        "Ese margen de 1 mm es el secreto profesional: impide que el borde del fieltro se deshilache o se levante al deslizar la pieza por el tablero. Aplica una capa finísima de cola blanca sobre la base de madera (no sobre el fieltro), presiona el círculo centrado durante diez segundos y deja secar las piezas boca abajo durante al menos dos horas antes de volver a jugar."
+      ],
+      "bullets": [
+        "Clasifica las 32 piezas por diámetro de base antes de cortar (normalmente hay 3 o 4 medidas distintas en un mismo set).",
+        "No uses exceso de cola: si sale por los bordes al apretar, límpiala al instante con un paño ligeramente húmedo.",
+        "En piezas de plástico con base hueca y borde fino, usa fieltro autoadhesivo de buena densidad o cola de contacto."
+      ]
+    },
+    {
+      "id": "como-limpiar-el-fieltro-sin-despegarlo",
+      "heading": "Cómo limpiar el fieltro nuevo para que dure años sin pelusas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez pegados los fieltros nuevos, evita jugar sobre mesas con migas, arena o restos de bebida. Si con los meses notas polvo acumulado en las bases, pasa suavemente un rodillo quitapelusas adhesivo o un cepillo suave de ropa en seco.",
+        "Guardar las piezas en un estuche cerrado o bolsa de tela evita que el paño de billar absorba polvo ambiental y mantiene intacto el deslizamiento sobre la madera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar fieltro autoadhesivo de ferretería en lugar de cola blanca?",
+      "answer": "Sí, el fieltro autoadhesivo de calidad sirve para una reparación rápida, aunque con el calor del verano o el deslizamiento intenso tiende a despegarse antes que un buen paño de billar pegado con cola blanca PVA."
+    },
+    {
+      "question": "¿Qué grosor de fieltro es mejor para piezas de ajedrez?",
+      "answer": "El grosor ideal está entre 1,5 y 2 milímetros. Un fieltro de menos de 1 mm amortigua poco y deja pasar las irregularidades de la base; uno de más de 3 mm hace que las piezas altas parezcan inestables."
+    },
+    {
+      "question": "¿De qué color conviene poner el fieltro nuevo?",
+      "answer": "El verde billar es el estándar clásico universal, aunque en sets modernos con tableros de tonos grises o negros también queda muy elegante el fieltro negro o marrón oscuro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-madera",
+    "mejores-ajedreces-madera-wegiel",
+    "wegiel-ambassador-54-cm-analisis",
+    "house-of-staunton-grandmaster-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 32,
+  "slug": "medidas-oficiales-fide-tablero-piezas-staunton",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ajedrez-de-madera",
+  "title": "Medidas Oficiales FIDE de Tableros y Piezas Staunton (Nº 3 al Nº 6)",
+  "metaDescription": "Tabla completa de proporciones exactas: relación base del Rey/escaque (75–78%), altura en mm de cada tamaño Staunton y espacio de mesa necesario.",
+  "primaryKeyword": "medidas oficiales tablero y piezas ajedrez staunton",
+  "secondaryKeywords": [
+    "medidas oficiales tablero y piezas ajedrez staunton paso a paso",
+    "medidas oficiales tablero y piezas ajedrez staunton ejemplos",
+    "medidas oficiales tablero y piezas ajedrez staunton principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver medidas oficiales tablero y piezas ajedrez staunton con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Wegiel Tournament Nº 5",
+    "House of Staunton Grandmaster"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Escaques 50 a 58 mm",
+    "kingHeightOrStandard": "Staunton Nº 3 a Nº 6",
+    "levelOrAudience": "Clubes y Compradores Exigentes",
+    "techOrMaterial": "Normativa FIDE"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según la normativa oficial de la FIDE para torneos estándar, el tamaño reglamentario es Staunton Nº 5 o Nº 6: el Rey debe medir alrededor de 95 mm (entre 85 y 105 mm), la base del Rey debe ocupar entre el 75 % y el 78 % del ancho del escaque, y cada casilla del tablero debe medir entre 50 y 60 mm (con tableros totales de 48 a 55 cm de lado).",
+  "verdictBullets": [
+    "Staunton Nº 5 (Rey ~95 mm, escaque 50–55 mm) es el estándar universal en clubes y torneos de España y Latinoamérica.",
+    "La proporción ideal exige que la base del Rey mida un 75–78 % del escaque para que quepan 4 peones juntos.",
+    "Staunton Nº 3 y Nº 4 encajan mejor en escritorios pequeños o mesas domésticas de menos de 60 cm.",
+    "Para partidas lentas de competición, evita tableros con escaques menores de 50 mm."
+  ],
+  "comparisonTable": {
+    "caption": "Tabla de medidas oficiales Staunton (Nº 3 al Nº 6) y compatibilidad con tableros",
+    "headers": [
+      "Talla Staunton",
+      "Altura del Rey",
+      "Base del Rey",
+      "Escaque Ideal",
+      "Tamaño Total Tablero"
+    ],
+    "rows": [
+      [
+        "Staunton Nº 3",
+        "75 - 78 mm",
+        "28 - 30 mm",
+        "38 - 42 mm",
+        "35 - 40 cm"
+      ],
+      [
+        "Staunton Nº 4",
+        "82 - 86 mm",
+        "32 - 34 mm",
+        "43 - 47 mm",
+        "40 - 45 cm"
+      ],
+      [
+        "Staunton Nº 5 (FIDE Club)",
+        "90 - 96 mm",
+        "36 - 40 mm",
+        "50 - 55 mm",
+        "48 - 52 cm"
+      ],
+      [
+        "Staunton Nº 6 (FIDE Máster)",
+        "96 - 102 mm",
+        "40 - 43 mm",
+        "55 - 60 mm",
+        "53 - 58 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wegiel Tournament Nº 5 (Tablero y Piezas Staunton)",
+      "badge": "Estándar Oficial de Club",
+      "bestFor": "Jugadores que buscan las medidas exactas de torneo FIDE en madera europea a precio contenido",
+      "sizeOrFormat": "Tablero de 50 x 50 cm con escaques de 52 mm y Rey de 95 mm",
+      "materialOrTech": "Madera de haya, abedul y carpe con fieltro verde",
+      "levelOrStandard": "Staunton Nº 5 FIDE",
+      "priceRange": "55 - 78 €/$",
+      "keySpecs": [
+        "Altura del Rey de 95 mm acorde al reglamento FIDE",
+        "Escaques de 52 x 52 mm con coordenadas grabadas",
+        "Piezas con base afelpada y peso equilibrado",
+        "Tablero plegable con compartimento interior organizado"
+      ],
+      "pros": [
+        "Proporción perfecta entre base de piezas y tamaño de casilla",
+        "Excelente relación calidad-precio en madera maciza frente a sets de lujo",
+        "Acostumbra la vista al tamaño real de los campeonatos federados"
+      ],
+      "cons": [
+        "Las piezas no llevan triple plomado como gamas de 200+ euros",
+        "Requiere una mesa de al menos 65 cm de fondo para estar cómodo"
+      ],
+      "analysis": "El Wegiel Tournament Nº 5 representa el punto dulce exacto de la normativa FIDE para el hogar y el club. Con un Rey de 95 mm sobre escaques de 52 mm, las piezas respiran en el centro del tablero incluso en variantes complejas de la Defensa Siciliana o la India de Rey donde ambos ejércitos se amontonan. Si ya tienes piezas sueltas o quieres entrenar con medidas oficiales sin gastar cientos de euros, es la referencia más equilibrada.",
+      "queryES": "wegiel tournament n 5 ajedrez madera",
+      "queryUS": "wegiel tournament no 5 chess set"
+    },
+    {
+      "name": "House of Staunton Grandmaster Series (Nº 6)",
+      "badge": "Gama Alta de Competición",
+      "bestFor": "Coleccionistas y jugadores avanzados que desean piezas triple plomadas de 100 mm",
+      "sizeOrFormat": "Rey de 101 mm (4 pulgadas) para tableros con escaques de 57–60 mm",
+      "materialOrTech": "Boj / Palisandro / Ébano con triple lastrado",
+      "levelOrStandard": "Staunton Nº 6 Torneo Élite",
+      "priceRange": "150 - 280 €/$",
+      "keySpecs": [
+        "Rey de 101 mm con base de 44 mm de diámetro",
+        "Triple plomado interno para máxima estabilidad en blitz",
+        "Tallado artesanal de caballos con gran nivel de detalle",
+        "Acabado satinado y fieltro grueso de billar en la base"
+      ],
+      "pros": [
+        "Sensación de aplomo incomparable al capturar o dar jaque",
+        "No vuelcan fácilmente aunque golpees la mesa en apuros de tiempo",
+        "Estética atemporal digna de campeonatos internacionales"
+      ],
+      "cons": [
+        "Necesita un tablero grande de 55 a 60 cm con escaques de 58 mm",
+        "Inversión notable destinada a jugadores muy habituales"
+      ],
+      "analysis": "La serie Grandmaster de House of Staunton lleva la experiencia Staunton Nº 6 al terreno profesional. Su Rey de 4 pulgadas (101 mm) exige un tablero amplio con escaques de al menos 57 mm para mantener la regla del 75–78 %. Gracias al triple plomado en la base, cada movimiento se siente sólido y preciso, convirtiendo cualquier partida lenta en un placer táctil.",
+      "queryES": "house of staunton grandmaster ajedrez",
+      "queryUS": "house of staunton grandmaster chess pieces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-75-78-por-ciento",
+      "heading": "La regla matemática del 75–78 % (y la prueba de los cuatro peones)",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un tablero y unas piezas por separado, la regla de oro para que no queden apretados ni perdidos en el espacio es dividir el diámetro de la base del Rey entre el ancho del escaque: el resultado debe situarse entre 0,75 y 0,78 (75 % a 78 %).",
+        "También existe una comprobación visual muy usada por los árbitros FIDE: sobre una sola casilla vacía deben caber cuatro peones colocados en cuadrado sin salirse de los bordes. Si no caben, las piezas son demasiado grandes para ese tablero."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "Un Rey de 95 mm con base de 38 mm pide exactamente un escaque de 50 mm (38 / 50 = 0,76 = 76 %). Esa es la proporción de torneo por excelencia."
+      }
+    },
+    {
+      "id": "por-que-elegir-staunton-5-o-4",
+      "heading": "Cuándo conviene Staunton Nº 5 y cuándo es mejor Nº 4 o Nº 3",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el formato Nº 5 (tablero de ~50 cm) es el rey absoluto de los torneos presenciales, no siempre es el más cómodo para una mesa pequeña de estudio o una mesita auxiliar de café. Un tablero de 50 cm más el espacio del reloj de ajedrez y la planilla de anotación necesita al menos 75 x 60 cm de mesa libre.",
+        "Si juegas principalmente en un escritorio compacto o con niños pequeños cuyas manos aún no abarcan bien un Rey de 95 mm, un set Staunton Nº 3 o Nº 4 (tableros de 38 a 44 cm) ofrece una ergonomía excelente sin ocupar todo el salón."
+      ],
+      "bullets": [
+        "Staunton Nº 3 (35–40 cm): ideal para escritorios estrechos, estudiantes y viajes en coche.",
+        "Staunton Nº 4 (40–45 cm): equilibrio doméstico muy cómodo para partidas familiares.",
+        "Staunton Nº 5 (48–52 cm): imprescindible si compites en clubes o torneos federados.",
+        "Staunton Nº 6 (53–58 cm): formato señorial para mesas grandes de salón o despacho."
+      ]
+    },
+    {
+      "id": "altura-y-peso-de-las-piezas",
+      "heading": "El peso y el lastre: por qué no solo importa la altura",
+      "level": 2,
+      "paragraphs": [
+        "Dos juegos Staunton Nº 5 pueden medir ambos 95 mm de alto y comportarse de forma completamente distinta sobre el tablero. Un set sin plomo pesa alrededor de 450 gramos en total; en cambio, un juego de torneo con doble o triple plomado supera los 950 o 1.200 gramos.",
+        "En partidas rápidas (`3+2` o `5+0`), las piezas ligeras tienden a volcar con el roce de la manga al pulsar el reloj. Invertir en piezas plomadas con fieltro grueso aporta estabilidad y evita interrupciones incómodas."
+      ]
+    },
+    {
+      "id": "acabado-mate-y-contraste-visual",
+      "heading": "Acabado mate vs barniz brillante y contraste de maderas",
+      "level": 2,
+      "paragraphs": [
+        "La normativa FIDE exige acabados mates o satinados que no reflejen las luces del techo sobre las casillas. Los tableros muy lacados y brillantes cansan la vista tras dos horas de partida.",
+        "En cuanto a los colores, el contraste ideal combina maderas claras cálidas (arce, abedul o sicómoro) con tonos oscuros definidos pero no negros puros (nogal, caoba o palisandro) para que las piezas negras destaquen siempre sobre las casillas oscuras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida oficial de un tablero de ajedrez de torneo FIDE?",
+      "answer": "La FIDE recomienda escaques de entre 50 y 60 mm de lado (habitualmente 52 a 55 mm en tableros estándar Nº 5), lo que da un tablero total de unos 48 a 54 cm incluyendo los márgenes con coordenadas."
+    },
+    {
+      "question": "¿Puedo poner piezas Staunton Nº 6 en un tablero con escaques de 50 mm?",
+      "answer": "No es recomendable. Una base de Rey de 42–43 mm en un escaque de 50 mm supera el 84 % de ocupación, haciendo que las piezas se toquen entre sí y resulte incómodo capturar en el centro."
+    },
+    {
+      "question": "¿Qué tamaño de tablero es mejor para niños de 7 a 10 años?",
+      "answer": "En clubes escolares suelen entrenar directamente con tableros Staunton Nº 4 o Nº 5 enrollables porque en los campeonatos escolares oficiales se juega con tamaño Nº 5 desde los 6 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-madera",
+    "mejores-ajedreces-madera-wegiel",
+    "wegiel-ambassador-54-cm-analisis",
+    "house-of-staunton-grandmaster-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

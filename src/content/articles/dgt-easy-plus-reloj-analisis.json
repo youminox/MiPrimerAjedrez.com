@@ -1,0 +1,235 @@
+{
+  "id": 190,
+  "slug": "dgt-easy-plus-reloj-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "relojes-de-ajedrez",
+  "title": "DGT Easy Plus: Análisis del Temporizador Escolar para Niños",
+  "metaDescription": "Reseña del reloj DGT Easy Plus de manejo intuitivo con botones grandes, cuenta atrás y delay para aulas de ajedrez y familias.",
+  "primaryKeyword": "dgt easy plus reloj ajedrez analisis",
+  "secondaryKeywords": [
+    "dgt easy plus reloj ajedrez analisis amazon",
+    "dgt easy plus reloj ajedrez analisis opiniones",
+    "dgt easy plus reloj ajedrez analisis precio",
+    "dgt easy plus español"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) enfocada en comparar y comprar dgt easy plus reloj ajedrez analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "DGT Easy Plus",
+    "DGT 1002 Bonus",
+    "Leap PQ9907S"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "144 × 135 × 68 mm",
+    "kingHeightOrStandard": "Botones Grandes + Delay / Hándicap",
+    "levelOrAudience": "Niños, Colegios y Familias",
+    "techOrMaterial": "Plástico Reforzado / 2 Pilas AA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1343,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DGT Easy Plus es el reloj de ajedrez más resistente e intuitivo para niños pequeños, colegios y partidas familiares. A diferencia de los relojes planos de torneo, sustituye la palanca fina por dos grandes botones rojos independientes fáciles de pulsar, permite configurar tiempos distintos para cada jugador (ideal para equilibrar partidas padre-hijo) e incluye cuenta atrás, cuenta adelante y modo Delay.",
+  "verdictBullets": [
+    "Botones grandes de fácil pulsación y carcasa ancha que no vuelca sobre la mesa escolar.",
+    "Permite programar tiempos asimétricos (hándicap), por ejemplo 15 minutos para el niño y 5 minutos para el adulto.",
+    "Incluye modos Game Timer (cuenta atrás), Move Timer (tiempo por jugada) y Up-Count (cronómetro hacia arriba).",
+    "No incluye incremento Fischer tradicional ni homologación FIDE para torneos federados de club (en ese caso mira el DGT 1002 Bonus o DGT 2500)."
+  ],
+  "comparisonTable": {
+    "caption": "DGT Easy Plus frente a DGT 1002 Bonus y Leap PQ9907S",
+    "headers": [
+      "Modelo",
+      "Tipo de Pulsador",
+      "Tiempos Distintos (Hándicap)",
+      "Incremento Fischer / Delay",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "DGT Easy Plus",
+        "2 botones independientes grandes",
+        "Sí (por jugador)",
+        "Delay sí / Fischer según versión",
+        "Aulas escolares, niños 5–11 años y familias"
+      ],
+      [
+        "DGT 1002 Bonus",
+        "Palanca basculante fina",
+        "No (mismo tiempo ambos)",
+        "Incremento Fischer sí / Delay no",
+        "Partidas rápidas 5+3 en casa y bolsillo"
+      ],
+      [
+        "Leap PQ9907S",
+        "Palanca basculante estándar",
+        "Sí (por jugador)",
+        "Sí ambos (Fischer y Delay)",
+        "Clubes económicos y jugadores juveniles"
+      ],
+      [
+        "DGT 2500",
+        "Palanca FIDE profesional",
+        "Sí (multietapa)",
+        "Sí todos los modos FIDE",
+        "Torneos federados y árbitros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT Easy Plus (Reloj Escolar y Familiar)",
+      "badge": "Mejor para Niños y Aulas",
+      "bestFor": "Colegios, monitores de extraescolares y familias que juegan con niños pequeños",
+      "sizeOrFormat": "144 × 135 × 68 mm (pantalla grande inclinada)",
+      "materialOrTech": "Carcasa ABS negra de alto impacto + pulsadores rojos",
+      "levelOrStandard": "Escolar / Recreativo (2 pilas AA)",
+      "priceRange": "34 - 45 €/$",
+      "keySpecs": [
+        "Dos grandes botones superiores con retorno suave y visual claro de quién tiene el turno",
+        "Programación individual de tiempo para blancas y negras (modo hándicap)",
+        "Modos de juego: tiempo total por partida, tiempo por jugada (Delay) y cronómetro ascendente",
+        "Aviso sonoro opcional al finalizar el tiempo"
+      ],
+      "pros": [
+        "Estabilidad excelente sobre la mesa: su base ancha impide que salga volando en golpes nerviosos.",
+        "La pantalla inclinada se lee comodísimo desde ambos lados de la mesa.",
+        "El ajuste asimétrico permite que un niño juegue en igualdad de condiciones contra un adulto."
+      ],
+      "cons": [
+        "Bastante más voluminoso que el DGT 1002 Bonus para llevar en bolsas estrechas.",
+        "El modelo estándar se centra en Delay y cuenta atrás; no es un reloj de torneo FIDE con incremento multietapa."
+      ],
+      "analysis": "Cualquiera que haya dado clases de ajedrez a niños de 6 a 10 años sabe que los relojes finos y ligeros sufren muchísimo en el recreo: los golpes fuertes los desplazan por la mesa y las palancas delgadas acaban sufriendo. El DGT Easy Plus fue diseñado precisamente para resistir ese trote escolar. Su forma piramidal ancha se planta con firmeza, sus dos botones independientes indican sin lugar a dudas cuándo está activo tu lado y la interfaz frontal tiene iconos simples que los alumnos entienden en cinco minutos. Además, su función para poner tiempos distintos a cada jugador es oro puro en casa cuando un padre quiere dar ventaja de reloj a su hijo.",
+      "queryES": "dgt easy plus reloj ajedrez",
+      "queryUS": "dgt easy plus chess clock"
+    },
+    {
+      "name": "DGT 1002 Bonus",
+      "badge": "Alternativa Compacta con Bono",
+      "bestFor": "Jugadores juveniles o adultos que necesitan incremento Fischer en formato de bolsillo",
+      "sizeOrFormat": "155 × 60 × 42 mm",
+      "materialOrTech": "Plástico ligero + 1 pila AA",
+      "levelOrStandard": "Recreativo con Incremento Fischer",
+      "priceRange": "28 - 36 €/$",
+      "keySpecs": [
+        "Incluye incremento Fischer por jugada (+2s, +3s, +5s, etc.)",
+        "Tamaño fino fácil de guardar en cualquier funda de tablero"
+      ],
+      "pros": [
+        "Más barato y compacto que el Easy Plus.",
+        "Trae el incremento Fischer que hoy se usa en Chess.com y Lichess."
+      ],
+      "cons": [
+        "No permite poner tiempos distintos a cada jugador.",
+        "Menos estable frente a manotazos infantiles."
+      ],
+      "analysis": "Si el usuario es un adolescente o adulto que juega ritmos rápidos modernos (5+3 o 10+5) y lleva el reloj en una mochila pequeña, el DGT 1002 Bonus es mejor compra que el Easy Plus gracias al incremento Fischer y su tamaño fino. En cambio, para niños pequeños y colegios, la robustez del Easy Plus sigue mandando.",
+      "queryES": "dgt 1002 bonus reloj ajedrez",
+      "queryUS": "dgt 1002 bonus chess clock"
+    },
+    {
+      "name": "Leap PQ9907S",
+      "badge": "Máxima Versatilidad Económica",
+      "bestFor": "Clubes escolares con presupuesto ajustado que necesitan incremento Fischer y Delay",
+      "sizeOrFormat": "140 × 88 × 45 mm",
+      "materialOrTech": "ABS ligero + 1 pila AA",
+      "levelOrStandard": "Entrenamiento y Rápidas",
+      "priceRange": "18 - 25 €/$",
+      "keySpecs": [
+        "Incremento Fischer, retardo Delay y tiempos asimétricos incluidos",
+        "Precio muy económico para equipar aulas enteras"
+      ],
+      "pros": [
+        "Tiene más modos de tiempo que el DGT Easy Plus por menos dinero.",
+        "Muy ligero."
+      ],
+      "cons": [
+        "Construcción plástica menos robusta ante caídas fuertes en el patio del colegio."
+      ],
+      "analysis": "El Leap PQ9907S compite fuerte en precio y ofrece tanto incremento Fischer como hándicap asimétrico. Sin embargo, para uso intensivo con niños pequeños, la calidad constructiva y la ergonomía de los botones del DGT Easy Plus aguantan bastante mejor el paso de los cursos escolares.",
+      "queryES": "leap pq9907s reloj ajedrez",
+      "queryUS": "leap pq9907s chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-escolar-y-botones-grandes",
+      "heading": "Ergonomía pensada para niños: botones grandes y base estable",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo más reconocible del DGT Easy Plus es su chasis ancho con forma ligeramente trapezoidal y sus dos grandes botones rojos hundidos en la parte superior. Cuando un niño pulsa su botón, el botón contrario sube claramente, dando una señal visual y táctil inmediata de que le toca mover al rival.",
+        "Gracias a sus cuatro patas de goma y a su centro de gravedad bajo, no se desliza ni vuelca cuando los jugadores están emocionados en un apuro de tiempo, algo habitual con relojes ultrafinos."
+      ]
+    },
+    {
+      "id": "modos-de-tiempo-y-handicap-familiar",
+      "heading": "Modos de tiempo disponibles y la ventaja del hándicap familiar",
+      "level": 2,
+      "paragraphs": [
+        "El DGT Easy Plus permite configurar cuenta atrás tradicional (por ejemplo 10 o 15 minutos por jugador), cuenta hacia arriba (para medir cuánto tarda una partida sin límite) y modo Delay/Move Timer, que da unos segundos de gracia antes de empezar a descontar o asigna un límite por jugada.",
+        "Su función estrella en casa es la posibilidad de fijar tiempos diferentes para ambos lados: puedes darte 3 minutos mientras tu hijo o alumno dispone de 15 minutos. Así se eliminan las derrotas aburridas y ambos jugadores tienen tensión real hasta el final."
+      ],
+      "callout": {
+        "label": "Uso Extra",
+        "text": "Al tener botones grandes e independientes y modo de tiempo por turno, muchos profesores y familias utilizan el DGT Easy Plus también para partidas de Scrabble, Catan, Go o debates escolares."
+      }
+    },
+    {
+      "id": "cuando-dar-el-salto-a-un-reloj-fide",
+      "heading": "Cuándo conviene pasar del Easy Plus a un reloj FIDE como el DGT 2500",
+      "level": 2,
+      "paragraphs": [
+        "El DGT Easy Plus cumple de sobra desde los 5 hasta los 11–12 años en colegios, campamentos y partidas en casa. En el momento en que el jugador empieza a competir en torneos federados sub-12 o de club con ritmos oficiales de 90'+30\" o 15'+10\" Fischer, conviene dar el salto al DGT 2500 o al DGT 3000."
+      ]
+    },
+    {
+      "id": "durabilidad-en-aulas-y-pilas",
+      "heading": "Resistencia en aulas escolares y duración de las pilas",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo de ABS grueso del DGT Easy Plus soporta golpes diarios de niños pequeños sin que la pantalla pierda contraste ni los botones se queden atascados. Con 2 pilas AA estándar ofrece más de un curso escolar completo de clases extraescolares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si el DGT Easy Plus es el reloj adecuado",
+    "paragraphs": [
+      "Compra el DGT Easy Plus si buscas un reloj prácticamente indestructible para enseñar ajedrez a niños, equipar una extraescolar o jugar en familia con tiempos desiguales. Su facilidad de uso evita perder tiempo de clase configurando menús complejos.",
+      "Si en cambio juegas principalmente blitz adulto con incremento Fischer (3+2, 5+3) o necesitas llevar el reloj dentro de un estuche fino de viaje, el DGT 1002 Bonus o el Leap PQ9907S se ajustan mejor a tu rutina."
+    ],
+    "bullets": [
+      "Usa 2 pilas AA estándar de muy larga duración.",
+      "Fíjate en la versión 'Easy Plus' (negra con botones rojos, más completa que el Easy básico).",
+      "No es apto para torneos federados FIDE de ritmo clásico multietapa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DGT Easy Plus tiene incremento Fischer?",
+      "answer": "El DGT Easy Plus clásico incluye modo Delay (retardo) y cuenta atrás asimétrica, pero no el modo Bonus/Fischer tradicional en todas sus ediciones. Si el incremento Fischer (+2s o +3s sumados tras cada jugada) es imprescindible para ti, elige el DGT 1002 Bonus o el DGT 2500."
+    },
+    {
+      "question": "¿Se puede apagar el sonido del DGT Easy Plus?",
+      "answer": "Sí, el reloj dispone de un botón frontal específico para activar o silenciar el pitido de fin de tiempo, muy útil en aulas o bibliotecas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el DGT Easy y el DGT Easy Plus?",
+      "answer": "El DGT Easy Plus añade programación individual de tiempos distintos para cada jugador (hándicap), modo Delay y ajustes más flexibles de tiempo por movimiento respecto al DGT Easy básico original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}

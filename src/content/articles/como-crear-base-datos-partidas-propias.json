@@ -1,0 +1,199 @@
+{
+  "id": 246,
+  "slug": "como-crear-base-datos-partidas-propias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tableros-electronicos",
+  "title": "Cómo Organizar tu Propia Base de Datos de Partidas y Aperturas",
+  "metaDescription": "Estructura práctica para clasificar tus partidas ganadas y perdidas con blancas y negras y detectar patrones recurrentes cada mes.",
+  "primaryKeyword": "como crear base de datos de partidas de ajedrez",
+  "secondaryKeywords": [
+    "como crear base de datos de partidas de ajedrez paso a paso",
+    "como crear base de datos de partidas de ajedrez ejemplos",
+    "como crear base de datos de partidas de ajedrez principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como crear base de datos de partidas de ajedrez con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "Chessnut Pro",
+    "Cuaderno Partidas Ajedrez FIDE"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Gestión PGN (Lichess Studies / SCID / ChessBase)",
+    "kingHeightOrStandard": "Nivel: 1000–2200+ ELO",
+    "levelOrAudience": "Jugadores de club y autodidactas organizados",
+    "techOrMaterial": "Carpetas por color, apertura y errores clave"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1063,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para crear tu propia base de datos de partidas de ajedrez no necesitas software caro: puedes usar Estudios privados gratuitos en Lichess o programas de escritorio gratuitos como SCID vs PC / Lucas Chess (guardando archivos .pgn). Organiza cuatro carpetas principales —Blancas, Negras contra 1.e4, Negras contra 1.d4/flanco y Finales Instructivos— y etiqueta cada partida anotada con el motivo real de la derrota o victoria.",
+  "verdictBullets": [
+    "Separar tus partidas por color (Blancas vs Negras) y por tipo de ritmo evita mezclar partidas serias con blitz caótico.",
+    "Anotar 3 frases en tus propias palabras ('aquí no vi ...Cb4', 'me faltó plan en el flanco de dama') vale más que guardar 1.000 PGN sin comentarios.",
+    "Los Estudios de Lichess permiten sincronizar tu base de datos entre ordenador, tablet y móvil gratis.",
+    "Si juegas torneos presenciales o en casa, un tablero electrónico o cuaderno de planillas FIDE evita perder tus mejores partidas."
+  ],
+  "comparisonTable": {
+    "caption": "Herramientas recomendadas para crear tu base de datos personal",
+    "headers": [
+      "Herramienta",
+      "Coste",
+      "Plataforma",
+      "Ventaja principal",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Estudios de Lichess",
+        "Gratis",
+        "Web / Móvil (nube)",
+        "Sincronización instantánea y editor PGN integrado",
+        "90% de aficionados y clubes"
+      ],
+      [
+        "SCID vs PC / Lucas Chess",
+        "Gratis (Open Source)",
+        "Windows / Mac / Linux",
+        "Búsquedas rápidas por posición en miles de PGN",
+        "Estudio offline sin navegador"
+      ],
+      [
+        "ChessBase",
+        "De pago",
+        "Windows",
+        "Estándar profesional con referencias masivas",
+        "Jugadores de torneo +1900 ELO"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chessnut Pro – Tablero Electrónico con Memoria Interna de Partidas",
+      "badge": "Registro Automático",
+      "bestFor": "Guardar automáticamente en PGN todas las partidas presenciales que juegas en casa o club",
+      "sizeOrFormat": "55 × 55 cm (escaques 55 mm), madera",
+      "materialOrTech": "Sensores RFID + memoria interna + exportación PGN",
+      "levelOrStandard": "Torneo / Club / Estudio",
+      "priceRange": "550 - 650 €/$",
+      "keySpecs": [
+        "Almacena partidas jugadas sobre el tablero sin necesidad de tener el móvil conectado",
+        "Exporta archivos .pgn limpios listos para importar en Lichess o ChessBase",
+        "Permite reproducir y analizar partidas guardadas en madera real"
+      ],
+      "pros": [
+        "No vuelves a perder una gran partida jugada con amigos en casa",
+        "Ahorra el tiempo de teclear 60 jugadas manualmente",
+        "Tamaño oficial cómodo para análisis profundos"
+      ],
+      "cons": [
+        "Inversión alta para presupuesto doméstico",
+        "Requiere pasar las partidas vía app cuando se llena el historial"
+      ],
+      "analysis": "Uno de los mayores problemas al construir una base de datos propia es que muchas partidas instructivas ocurren sobre un tablero físico en casa o en el club y nunca llegan al ordenador. El Chessnut Pro elimina esa fricción registrando cada movimiento automáticamente para exportarlo a tu archivo PGN mensual.",
+      "queryES": "Chessnut Pro tablero ajedrez electronico",
+      "queryUS": "Chessnut Pro electronic chess board"
+    },
+    {
+      "name": "Cuaderno de Planillas / Partidas de Ajedrez FIDE (100 partidas)",
+      "badge": "Esencial de Torneo",
+      "bestFor": "Anotar tus partidas presenciales en club y pasarlas después a tu base digital",
+      "sizeOrFormat": "Formato A5 resistente con espacio para 80–100 jugadas por partida",
+      "materialOrTech": "Papel de alto gramaje con índice de rivales y resultados",
+      "levelOrStandard": "Torneos federados y clubes",
+      "priceRange": "10 - 16 €/$",
+      "keySpecs": [
+        "Índice inicial para catalogar ronda, rival, ELO y resultado",
+        "Columnas claras para notación algebraica y tiempo restante",
+        "Tapa semirrígida fácil de llevar en la funda del tablero"
+      ],
+      "pros": [
+        "Te obliga a anotar y pensar con orden durante torneos presenciales",
+        "Archivo físico duradero que no depende de baterías",
+        "Económico y aceptado en cualquier torneo oficial"
+      ],
+      "cons": [
+        "Debes transcribir manualmente la partida a tu base PGN al llegar a casa",
+        "Necesitas conocer notación algebraica básica"
+      ],
+      "analysis": "Transcribir tus propias planillas de torneo al ordenador esa misma noche es uno de los ejercicios más productivos que existen: al pasar jugada por jugada recuerdas exactamente qué estabas pensando en el momento crítico.",
+      "queryES": "cuaderno planillas partidas ajedrez FIDE",
+      "queryUS": "chess scorebook tournament FIDE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-de-cuatro-carpetas",
+      "heading": "La estructura mínima de 4 carpetas que sí vas a mantener",
+      "level": 2,
+      "paragraphs": [
+        "El error típico al crear una base de datos es diseñar veinte subcarpetas detalladas que abandonas a la tercera semana. Empieza con una estructura sencilla de cuatro estudios o archivos PGN separados: 1) Mis partidas con Blancas, 2) Mis partidas con Negras vs 1.e4, 3) Mis partidas con Negras vs 1.d4/1.c4/1.Cf3, y 4) Partidas modelo de maestros.",
+        "Guarda únicamente tus partidas de ritmo lento o rápidas serias (10+5 o más). Mezclar cientos de partidas de bullet de un minuto solo ensucia las estadísticas de tu repertorio real."
+      ],
+      "callout": {
+        "label": "Regla del comentario humano",
+        "text": "Antes de pasar el módulo por una partida guardada, escribe al menos tres comentarios en tus propias palabras sobre dónde dudaste y qué plan elegiste. Esa nota es la que te hará recordar la lección dentro de seis meses."
+      }
+    },
+    {
+      "id": "como-etiquetar-errores-recurrentes",
+      "heading": "Cómo etiquetar tus errores para detectar patrones cada mes",
+      "level": 2,
+      "paragraphs": [
+        "Al final de cada partida anotada, añade una etiqueta corta en el encabezado o en un comentario final: [Error apertura], [Blunder táctico], [Mala gestión de tiempo] o [Final perdido].",
+        "Cuando termine el mes, revisa tus diez o quince partidas guardadas. Si siete de ellas llevan la etiqueta [Final perdido], ya sabes exactamente qué estudiar el mes siguiente sin tener que adivinar."
+      ],
+      "bullets": [
+        "Guarda también tus victorias brillantes, no solo las derrotas: refuerza tus mejores planes.",
+        "Anota la primera jugada donde saliste de tu preparación teórica de apertura.",
+        "Haz una copia de seguridad exportando tus estudios en un archivo .pgn único cada trimestre."
+      ]
+    },
+    {
+      "id": "sincronizacion-estudio-aperturas",
+      "heading": "Conectar tu base de partidas con tu repertorio de aperturas",
+      "level": 2,
+      "paragraphs": [
+        "Con el tiempo, tu base de datos se convierte en el mejor profesor particular: puedes buscar qué línea de la Siciliana o de la Defensa Eslava te da peores resultados y abrir un estudio paralelo únicamente para corregir esa variante concreta.",
+        "En Lichess Studies o SCID vs PC puedes consultar el árbol de tus propias partidas y descubrir en segundos en qué jugada exacta suelen sorprenderte tus rivales de club."
+      ]
+    },
+    {
+      "id": "rutina-mensual-de-revision",
+      "heading": "Rutina mensual de 30 minutos para exprimir tu base de datos",
+      "level": 2,
+      "paragraphs": [
+        "Una base de datos no sirve de nada si solo acumula archivos. El primer domingo de cada mes, filtra tus partidas del mes anterior por color y abre únicamente las tres derrotas más dolorosas.",
+        "Comprueba si el error nació en la apertura (desconocimiento de una jugada concreta) o en el medio juego/final, y añade una breve conclusión escrita para ajustar tus sesiones de entrenamiento de las siguientes cuatro semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito comprar ChessBase para organizar mis partidas si soy jugador de club?",
+      "answer": "No es obligatorio. Los Estudios gratuitos de Lichess o el software gratuito SCID vs PC cubren perfectamente las necesidades de cualquier aficionado hasta 2000 ELO, incluyendo búsqueda por posición y exportación PGN."
+    },
+    {
+      "question": "¿Debo guardar también mis partidas perdidas por tiempo en blitz?",
+      "answer": "No conviene. Guarda solo las partidas rápidas (10+5, 15+10) y lentas de torneo donde hayas pensado de verdad; de lo contrario tu base de datos se llenará de ruido."
+    },
+    {
+      "question": "¿Cómo exporto todas mis partidas de Chess.com o Lichess de golpe?",
+      "answer": "En Lichess puedes ir a tu perfil y pulsar 'Exportar todas las partidas' en formato PGN. En Chess.com puedes ir al archivo de partidas, seleccionar las que quieras con el filtro de ritmo y descargar el archivo .pgn."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tableros-ajedrez-electronicos",
+    "dgt-centaur-analisis-opiniones",
+    "chessnut-air-analisis-opiniones",
+    "chessnut-air-vs-dgt-pegasus",
+    "mejores-tableros-ajedrez-madera"
+  ]
+}

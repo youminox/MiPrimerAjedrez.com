@@ -1,0 +1,201 @@
+{
+  "id": 54,
+  "slug": "como-configurar-reloj-ajedrez-dgt-leap",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "relojes-de-ajedrez",
+  "title": "Cómo Configurar un Reloj de Ajedrez Digital (Modos Blitz, Rápidas y FIDE)",
+  "metaDescription": "Guía práctica de los ajustes más usados en clubes y casas: 3+2, 5+0, 10+5, 15+10 y 90+30 sin pelearte con el manual.",
+  "primaryKeyword": "como configurar reloj ajedrez dgt y leap",
+  "secondaryKeywords": [
+    "como configurar reloj ajedrez dgt y leap paso a paso",
+    "como configurar reloj ajedrez dgt y leap ejemplos",
+    "como configurar reloj ajedrez dgt y leap principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español para resolver como configurar reloj ajedrez dgt y leap con ejemplos prácticos y guía paso a paso.",
+  "amazonBrandsModels": [
+    "DGT 2500",
+    "Leap PQ9907S"
+  ],
+  "chessSpecBadge": {
+    "boardOrSquareSize": "Incremento Fischer y Delay",
+    "kingHeightOrStandard": "Reglamento Oficial FIDE",
+    "levelOrAudience": "Clubes, Árbitros y Aficionados",
+    "techOrMaterial": "DGT 2500 / DGT 3000 / Leap"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1292,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar un reloj de ajedrez digital como el DGT 2500 o el Leap PQ9907S en menos de 30 segundos, enciéndelo y elige entre los preajustes de fábrica (números de opción del 01 al 30 según el modelo) o entra en modo manual manteniendo pulsado el botón Play/Pause durante 3 segundos. Selecciona primero el tiempo base (por ejemplo 3, 5, 10 o 15 minutos) y después el incremento Fischer por jugada (+2, +5 o +10 segundos).",
+  "verdictBullets": [
+    "Incremento Fischer (Bonus): suma segundos tras cada jugada (ej. 3+2 o 15+10); es el estándar oficial de la FIDE.",
+    "Ritmos predefinidos en DGT 2500: la mayoría de partidas de club ya vienen guardadas sin necesidad de programar manual.",
+    "Botón de bloqueo y sonido: recuerda desactivar el pitido en torneos silenciosos y activar la bandera de caída.",
+    "En Leap PQ9907S: mantén pulsado el botón central para editar horas, minutos, bonus y delay en orden secuencial."
+  ],
+  "comparisonTable": {
+    "caption": "Configuraciones estándar más usadas en clubes y torneos FIDE",
+    "headers": [
+      "Modalidad",
+      "Tiempo Base",
+      "Incremento Fischer",
+      "Nombre / Uso Habitual",
+      "Regla Clave"
+    ],
+    "rows": [
+      [
+        "Blitz Oficial",
+        "3 minutos",
+        "+2 segundos / jugada",
+        "3+2 (Mundial FIDE Blitz)",
+        "Si cae la bandera antes del mate, pierdes"
+      ],
+      [
+        "Blitz Clásico",
+        "5 minutos",
+        "0 segundos (finish)",
+        "5+0 (Partidas de café)",
+        "Sin incremento; el apuro final es decisivo"
+      ],
+      [
+        "Rápidas de Club",
+        "10 o 15 minutos",
+        "+5 o +10 segundos",
+        "10+5 / 15+10 (Estándar FIDE Rápidas)",
+        "Permite calcular finales sin perder por tiempo"
+      ],
+      [
+        "Clásica Torneo",
+        "90 minutos",
+        "+30 segundos desde jugada 1",
+        "90+30 (Torneos evaluados ELO FIDE)",
+        "Obligatorio anotar todas las jugadas en planilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DGT 2500",
+      "badge": "Estándar Oficial FIDE",
+      "bestFor": "Clubes y jugadores que quieren configurar ritmos FIDE con un clic",
+      "sizeOrFormat": "19.8 x 11 x 5.9 cm",
+      "materialOrTech": "Plástico ABS + pantalla LCD de alto contraste",
+      "levelOrStandard": "Homologado FIDE",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "30 opciones preprogramadas listas para usar al instante",
+        "Modo manual completo para crear cualquier ritmo con incremento o delay",
+        "Palanca basculante silenciosa y barra de bandera visible en pantalla"
+      ],
+      "pros": [
+        "Los ritmos 3+2, 5+0, 15+10 y 90+30 están disponibles directamente en la lista inicial",
+        "Pantalla muy clara que muestra décimas de segundo por debajo de los 20 segundos",
+        "Bajo consumo con solo 2 pilas AA"
+      ],
+      "cons": [
+        "Precio superior al de relojes genéricos",
+        "No tiene conexión por cable a tableros electrónicos DGT"
+      ],
+      "analysis": "El DGT 2500 sustituyó al histórico DGT 2010 simplificando precisamente la tarea de configuración. Al encenderlo por debajo, verás en pantalla el número de programa: con las flechas '+' y '-' recorres los modos más frecuentes del mundo del ajedrez sin tocar ajustes internos. Si necesitas un ritmo especial —por ejemplo 7+3 para un torneo social— basta con ir a las opciones manuales (opción 25 en adelante para Fischer único) y confirmar cada dígito con el botón de reproducción. Su tecla de pausa bloquea el conteo de inmediato si hay que llamar al árbitro.",
+      "queryES": "DGT 2500 reloj ajedrez oficial",
+      "queryUS": "DGT 2500 official FIDE chess clock"
+    },
+    {
+      "name": "Leap PQ9907S",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Aficionados y escolares que buscan un reloj económico con bonus y delay",
+      "sizeOrFormat": "14 x 8.8 x 4.5 cm",
+      "materialOrTech": "ABS ligero con pantalla digital compacta",
+      "levelOrStandard": "Club local / Hogar / Escuela",
+      "priceRange": "20 - 28 €/$",
+      "keySpecs": [
+        "Soporta modo cuenta atrás, incremento Fischer (Bonus) y retardo (Delay)",
+        "Botón central de inicio, pausa y programación directa",
+        "Alarma sonora opcional al agotarse el tiempo"
+      ],
+      "pros": [
+        "Muy fácil de transportar y programar en menos de un minuto",
+        "Permite asignar tiempos distintos a blancas y negras para partidas con ventaja",
+        "Excelente relación prestaciones-precio"
+      ],
+      "cons": [
+        "No memoriza múltiples perfiles complejos como el DGT 3000",
+        "Los botones laterales pueden resultar algo pequeños para manos grandes"
+      ],
+      "analysis": "El Leap PQ9907S es el reloj más habitual en mochilas de aficionados y colegios porque incluye todas las funciones esenciales por menos de treinta euros. Su lógica de programación es lineal: mantienes pulsado el botón central unos segundos hasta que parpadea el dígito de las horas del lado izquierdo, ajustas con '+' o '-', avanzas a minutos y segundos, y por último fijas el modo Bonus (incremento) o Delay (retardo). Un detalle práctico es que guarda automáticamente la última configuración utilizada aunque lo apagues, ahorrándote repetir el proceso en la siguiente partida.",
+      "queryES": "Leap PQ9907S reloj ajedrez digital",
+      "queryUS": "Leap PQ9907S digital chess clock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fischer-y-delay",
+      "heading": "Diferencia entre Incremento Fischer (Bonus) y Retardo (Delay)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar los botones del reloj, conviene distinguir los dos sistemas de tiempo añadido más comunes. En el incremento Fischer (Bonus), utilizado en casi todos los torneos FIDE y plataformas como Lichess o Chess.com, el reloj suma automáticamente X segundos a tu marcador cada vez que pulsas la palanca tras realizar tu jugada. Así, en un 3+2 puedes llegar a acumular más de 3 minutos si juegas muy rápido en la apertura.",
+        "En el retardo simple (Delay), usado con frecuencia en torneos de Estados Unidos, el reloj espera X segundos antes de empezar a descontar tu tiempo principal en cada turno, pero esos segundos no se acumulan si juegas más rápido."
+      ],
+      "callout": {
+        "label": "Dato FIDE",
+        "text": "El reloj debe colocarse siempre a la derecha del jugador que lleva las piezas negras, salvo que el reglamento del torneo o el jugador con negras indiquen lo contrario."
+      }
+    },
+    {
+      "id": "paso-a-paso-dgt",
+      "heading": "Configuración rápida paso a paso en relojes DGT (2500 y 3000)",
+      "level": 2,
+      "paragraphs": [
+        "1. Enciende el reloj con el interruptor inferior. Verás un número de opción parpadeando (por ejemplo, '01' para 5 minutos finish o '06' para 3+2). 2. Usa los botones '+' y '-' para elegir el número de opción deseado; en el DGT 2500 la tabla de opciones viene impresa en la base del propio reloj.",
+        "3. Pulsa el botón central Play/Pause para confirmar la selección. 4. Si quieres empezar la partida, asegúrate de que la palanca esté levantada en el lado de las blancas (para que al pulsar Play empiece a correr el tiempo de las blancas) y presiona Play de nuevo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-leap",
+      "heading": "Configuración manual paso a paso en el Leap PQ9907S",
+      "level": 2,
+      "paragraphs": [
+        "1. Enciende el reloj y mantén pulsado el botón central (Play/Pause) durante 3 segundos hasta que empiecen a parpadear los dígitos del reloj izquierdo. 2. Ajusta horas, minutos y segundos del lado izquierdo con '+' y '-', pasando de campo con un toque corto al botón central.",
+        "3. A continuación parpadeará el lado derecho: si quieres el mismo tiempo para ambos jugadores, simplemente confirma con toques cortos. 4. Al final aparecerán los parámetros 'Bonus' (incremento Fischer) y 'Delay': deja en 00 el que no vayas a usar y pon el incremento (por ejemplo 02 o 10) en Bonus. 5. Mantén pulsado el botón central 2 segundos para guardar y salir."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-pulsar",
+      "heading": "Errores frecuentes al configurar y usar el reloj en partida",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en principiantes es pulsar el reloj con una mano distinta a la que movió la pieza, algo prohibido por el reglamento oficial FIDE. Mueve la pieza y pulsa la palanca siempre con la misma mano.",
+        "Otro error habitual ocurre al olvidar desactivar el sonido en salas silenciosas o al confundir el símbolo de incremento con el de delay. Comprueba siempre en los primeros dos turnos tras arrancar que el reloj suma correctamente los segundos acordados al pulsar la palanca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo se configura un ritmo de 90 minutos más 30 segundos por jugada en DGT?",
+      "answer": "En el DGT 2500 y DGT 3000 este ritmo viene preprogramado de fábrica como una de las opciones rápidas FIDE (consulta la etiqueta inferior del reloj para ver el número exacto, habitualmente opción 14 o 15 según versión). Si lo haces manual, fija 01:30:00 en tiempo base y 00:30 en incremento Fischer."
+    },
+    {
+      "question": "¿Se puede poner más tiempo a un jugador que a otro para equilibrar partidas?",
+      "answer": "Sí. Tanto los modelos DGT como el Leap PQ9907S permiten configurar tiempos asimétricos en modo manual (por ejemplo, 5 minutos para el jugador avanzado frente a 10 minutos para el principiante) editando por separado la pantalla izquierda y la derecha."
+    },
+    {
+      "question": "¿Por qué mi reloj no muestra los segundos cuando empieza la partida?",
+      "answer": "Muchos relojes digitales muestran horas y minutos (H:MM) cuando falta más de 20 o 60 minutos para ahorrar espacio en pantalla. Al bajar de ese umbral, cambian automáticamente a minutos y segundos (MM:SS), y por debajo de 20 segundos muestran décimas de segundo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-relojes-ajedrez-digitales",
+    "dgt-3000-reloj-ajedrez-analisis",
+    "leap-pq9907s-reloj-ajedrez-analisis",
+    "dgt-2500-reloj-ajedrez-analisis",
+    "mejores-tableros-ajedrez-electronicos"
+  ]
+}
