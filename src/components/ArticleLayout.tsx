@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -303,64 +303,53 @@ export default function ArticleLayout({
               </nav>
             )}
 
-            {/* Above-the-fold Comparison Table */}
-            {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (
-              <section id="tabla-comparativa" className="scroll-mt-24">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#261810] sm:text-3xl">
-                  {article.comparisonTable.caption || "Tabla Comparativa Rápida"}
-                </h2>
-                <div className="mpa-table-wrap mt-4 shadow-xs">
-                  <table className="mpa-table">
-                    <thead>
-                      <tr>
-                        {article.comparisonTable.headers.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {article.comparisonTable.rows.map((row, rIdx) => (
-                        <tr key={rIdx}>
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261810]" : ""}>
-                              {cell}
-                            </td>
+            {/* Above-the-fold Comparison Table (Strict Hybrid Mode: strips static price columns) */}
+            {article.comparisonTable && article.comparisonTable.rows?.length > 0 && (() => {
+              const keepIndices = article.comparisonTable.headers
+                .map((h, i) => (/precio/i.test(h) ? -1 : i))
+                .filter((i) => i >= 0);
+              const filteredHeaders = keepIndices.map((i) => article.comparisonTable!.headers[i]);
+              const filteredRows = article.comparisonTable.rows.map((row) =>
+                keepIndices.map((i) => row[i] ?? "")
+              );
+              return (
+                <section id="tabla-comparativa" className="scroll-mt-24">
+                  <h2 className="font-display text-2xl font-black tracking-tight text-[#261810] sm:text-3xl">
+                    {article.comparisonTable.caption || "Tabla Comparativa Rápida"}
+                  </h2>
+                  <div className="mpa-table-wrap mt-4 shadow-xs">
+                    <table className="mpa-table">
+                      <thead>
+                        <tr>
+                          {filteredHeaders.map((h) => (
+                            <th key={h}>{h}</th>
                           ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
+                      </thead>
+                      <tbody>
+                        {filteredRows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {row.map((cell, cIdx) => (
+                              <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#261810]" : ""}>
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              );
+            })()}
 
-            {/* Recommended Amazon Products Block (Present in ALL articles: transactional & informational) */}
+            {/* Recommended Amazon Products Block (Live Creators API ES + Strict Hybrid Mode) */}
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <div>
-                  <h2 className="font-display text-2xl font-black tracking-tight text-[#261810] sm:text-3xl">
-                    {article.type === "transactional"
-                      ? article.transactionalSubtype === "single-product"
-                        ? "Ficha Técnica del Modelo y Alternativas en Amazon"
-                        : article.transactionalSubtype === "vs-comparison"
-                          ? "Modelos Enfrentados en Amazon"
-                          : "Mejores Modelos Seleccionados en Amazon"
-                      : "Equipamiento de Ajedrez Recomendado para Practicar"}
-                  </h2>
-                  <p className="mt-1.5 text-xs text-[#563d2d]">
-                    Los botones detectan automáticamente si compras desde España (Amazon.es) o Estados Unidos / Latinoamérica (Amazon.com).
-                  </p>
-                </div>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard
-                      key={`${prod.name}-${idx}`}
-                      product={prod}
-                      index={article.products.length > 1 ? idx : undefined}
-                    />
-                  ))}
-                </div>
-              </section>
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                articleType={article.type}
+                transactionalSubtype={article.transactionalSubtype}
+              />
             )}
 
             {/* Editorial Sections */}

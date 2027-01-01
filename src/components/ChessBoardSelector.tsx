@@ -413,9 +413,6 @@ export default function ChessBoardSelector({
                         <span className="rounded-full bg-[#e8c39e]/70 px-2.5 py-0.5 font-mono text-[10px] font-extrabold uppercase text-[#261810]">
                           {rec.tag}
                         </span>
-                        <span className="font-mono text-[11px] font-bold text-[#563d2d]">
-                          {rec.priceRange}
-                        </span>
                       </div>
                       <h3 className="mt-2 font-display text-lg font-black text-[#261810]">
                         {rec.name}

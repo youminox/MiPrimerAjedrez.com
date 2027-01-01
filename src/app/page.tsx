@@ -13,6 +13,7 @@ import InteractiveChessAcademy from "@/components/InteractiveChessAcademy";
 import ChessBoardSelector from "@/components/ChessBoardSelector";
 import StickyChessScrollSection from "@/components/home/StickyChessScrollSection";
 import EquipmentLineupShowcase from "@/components/home/EquipmentLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -114,6 +115,9 @@ export default function HomePage() {
 
       {/* 6. Juno 3-Line Equipment Showcase */}
       <EquipmentLineupShowcase />
+
+      {/* 6b. Live Amazon Creators API ES Flagship Chess Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 7. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
