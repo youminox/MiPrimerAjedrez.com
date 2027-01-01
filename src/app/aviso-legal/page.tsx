@@ -13,7 +13,8 @@ export const metadata: Metadata = {
 export default function AvisoLegalPage() {
   return (
     <article className="py-12 sm:py-16">
-      <div className="wrap max-w-4xl space-y-6 rounded-3xl border border-[#e5d2bf] bg-white p-7 sm:p-10 text-sm sm:text-[15px] leading-relaxed text-[#3a271c]">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-3xl border border-[#e5d2bf] bg-white p-5 sm:p-10 text-sm sm:text-[15px] leading-relaxed text-[#3a271c] break-words">
         <h1 className="font-display text-3xl font-black text-[#261810] sm:text-4xl">
           Aviso Legal y Contacto
         </h1>
@@ -42,6 +43,7 @@ export default function AvisoLegalPage() {
           </Link>
           .
         </p>
+      </div>
       </div>
     </article>
   );
